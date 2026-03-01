@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #B165FB; padding: 20pt 30pt;
+}
+h1 { color: #ffffff; font-size: 28pt; margin: 0; }
+.content {
+  padding: 30pt; flex: 1;
+}
+.workflow {
+  display: flex; align-items: center; justify-content: space-between; margin-top: 20pt;
+}
+.step {
+  flex: 1; text-align: center; padding: 0 10pt;
+}
+.step-num {
+  width: 50pt; height: 50pt; background: #40695B; border-radius: 50%;
+  display: flex; justify-content: center; align-items: center;
+  margin: 0 auto 15pt auto;
+}
+.num-text { color: #ffffff; font-size: 24pt; font-weight: bold; }
+.step-title { color: #B165FB; font-size: 16pt; font-weight: bold; margin-bottom: 8pt; }
+.step-desc { color: #cccccc; font-size: 13pt; line-height: 1.4; }
+.arrow { color: #40695B; font-size: 30pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>How It Works</h1>
+</div>
+<div class="content">
+  <div class="workflow">
+    <div class="step">
+      <div class="step-num"><p class="num-text">1</p></div>
+      <p class="step-title">Ask</p>
+      <p class="step-desc">Type your request in natural language</p>
+    </div>
+    <p class="arrow">→</p>
+    <div class="step">
+      <div class="step-num"><p class="num-text">2</p></div>
+      <p class="step-title">Analyze</p>
+      <p class="step-desc">AI understands context and intent</p>
+    </div>
+    <p class="arrow">→</p>
+    <div class="step">
+      <div class="step-num"><p class="num-text">3</p></div>
+      <p class="step-title">Execute</p>
+      <p class="step-desc">Uses tools to complete the task</p>
+    </div>
+    <p class="arrow">→</p>
+    <div class="step">
+      <div class="step-num"><p class="num-text">4</p></div>
+      <p class="step-title">Report</p>
+      <p class="step-desc">Shows results and explains actions</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

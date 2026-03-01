@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #1C2833;
+}
+.header {
+  background: #2E4053;
+  padding: 12pt 30pt;
+  display: flex; align-items: center; gap: 15pt;
+}
+.header-icon {
+  width: 35pt; height: 35pt;
+  background: #27AE60;
+  border-radius: 8pt;
+  display: flex; align-items: center; justify-content: center;
+}
+.header h1 {
+  color: #FFFFFF;
+  font-size: 20pt;
+  margin: 0;
+}
+.content {
+  flex: 1;
+  padding: 12pt 30pt;
+  display: flex;
+  flex-direction: column;
+}
+.title-section {
+  margin-bottom: 8pt;
+}
+.title-section h2 {
+  color: #27AE60;
+  font-size: 16pt;
+  margin: 0 0 4pt 0;
+}
+.title-section p {
+  color: #AAB7B8;
+  font-size: 10pt;
+  margin: 0;
+}
+.main-content {
+  display: flex;
+  gap: 20pt;
+  flex: 1;
+}
+.left-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.card {
+  background: #2E4053;
+  border-radius: 8pt;
+  padding: 10pt;
+  border-top: 3pt solid #27AE60;
+}
+.card h3 {
+  color: #FFFFFF;
+  font-size: 11pt;
+  margin: 0 0 6pt 0;
+}
+.card ul {
+  color: #AAB7B8;
+  font-size: 9pt;
+  margin: 0;
+  padding-left: 12pt;
+  line-height: 1.4;
+}
+.card li {
+  margin-bottom: 3pt;
+}
+.warning-card {
+  background: #4A3C2A;
+  border-radius: 8pt;
+  padding: 10pt;
+  border-left: 4pt solid #F39C12;
+}
+.warning-card h3 {
+  color: #F39C12;
+  font-size: 11pt;
+  margin: 0 0 6pt 0;
+}
+.warning-card ul {
+  color: #D5C4A1;
+  font-size: 9pt;
+  margin: 0;
+  padding-left: 12pt;
+  line-height: 1.4;
+}
+.warning-card li {
+  margin-bottom: 3pt;
+}
+.footer {
+  background: #2E4053;
+  padding: 8pt 30pt;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p {
+  color: #AAB7B8;
+  font-size: 9pt;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-icon">
+    <p style="color: #FFFFFF; font-size: 18pt; margin: 0;">?</p>
+  </div>
+  <h1>GitHub Copilot Ask模式 - 隐私安全机制</h1>
+</div>
+<div class="content">
+  <div class="title-section">
+    <h2>Ask Mode Privacy & Security</h2>
+    <p>通过对话方式获取代码解释和指导时的数据保护</p>
+  </div>
+  <div class="main-content">
+    <div class="left-col">
+      <div class="card">
+        <h3>数据收集与处理</h3>
+        <ul>
+          <li>当前编辑文件的代码片段会发送至服务器</li>
+          <li>上下文和提示词由AI模型处理</li>
+          <li>Business/Enterprise: 不用于模型训练</li>
+          <li>反馈数据仅用于产品改进</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>数据保护控制</h3>
+        <ul>
+          <li>内容排除设置：阻止特定文件发送</li>
+          <li>重复检测过滤器：知识产权保护</li>
+          <li>会话数据临时处理后删除</li>
+          <li>组织级隐私配置选项</li>
+        </ul>
+      </div>
+    </div>
+    <div class="right-col">
+      <div class="card">
+        <h3>合规保障</h3>
+        <ul>
+          <li>SOC 1/2/3 安全认证</li>
+          <li>ISO 合规标准</li>
+          <li>GitHub Trust Center 透明披露</li>
+          <li>企业级数据管理政策</li>
+        </ul>
+      </div>
+      <div class="warning-card">
+        <h3>潜在风险与最佳实践</h3>
+        <ul>
+          <li>避免在提示中包含敏感信息(API密钥、密码)</li>
+          <li>不要粘贴包含机密数据的代码片段</li>
+          <li>使用企业版以获得更强数据保护</li>
+          <li>定期审查Copilot隐私设置</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <p>来源: GitHub Copilot Trust Center | Security Boulevard</p>
+  <p>2/3</p>
+</div>
+</body>
+</html>

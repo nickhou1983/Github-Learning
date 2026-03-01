@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #1E1E2E; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #1E1E2E; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { margin: 8pt 18pt 0 18pt; }
+.main { margin: 4pt 18pt 0 18pt; display: flex; gap: 8pt; flex: 1; }
+.col { flex: 1; display: flex; flex-direction: column; gap: 3pt; }
+
+.row-item {
+  display: flex; align-items: center; gap: 4pt;
+  padding: 2pt 4pt;
+  background: rgba(49,50,68,0.5);
+  border-radius: 3pt;
+}
+.row-item p { margin: 0; }
+.label { width: 68pt; }
+.icon { width: 16pt; text-align: center; }
+.desc { flex: 1; }
+
+.footer { margin: 4pt 18pt 8pt 18pt; display: flex; gap: 8pt; }
+.foot-card { flex: 1; padding: 4pt 6pt; border-radius: 3pt; }
+.fc-cc { background: rgba(232,149,106,0.12); border-left: 3pt solid #E8956A; }
+.fc-cx { background: rgba(94,168,167,0.12); border-left: 3pt solid #5EA8A7; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1 style="color: #CDD6F4; font-size: 14pt; margin: 0;">Claude Code vs OpenAI Codex — Agent 能力对比</h1>
+  <p style="color: #585B70; font-size: 6.5pt; margin: 1pt 0 0 0;">基于 2026 年 2 月最新官方技术文档</p>
+</div>
+
+<div class="main">
+  <div class="col">
+    <div class="row-item" style="background: #2D2D44; border-radius: 3pt;">
+      <p style="color: #E8956A; font-size: 7pt; font-weight: bold; width: 68pt;">Agent 扩展</p>
+      <p style="color: #E8956A; font-size: 6pt; font-weight: bold; width: 16pt; text-align: center;">CC</p>
+      <p style="color: #5EA8A7; font-size: 6pt; font-weight: bold; width: 16pt; text-align: center;">CX</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">说明</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">Skills 技能</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">均 Markdown + 描述自动匹配</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">MCP 协议</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">Codex +HTTP/OAuth，可作 MCP Server</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">Hooks 拦截</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #F38BA8; font-size: 8pt; width: 16pt; text-align: center;">❌</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">PreToolUse/PostToolUse allow/deny</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">Plugin 市场</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #F38BA8; font-size: 8pt; width: 16pt; text-align: center;">❌</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">plugin.json + Marketplace</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">LSP 集成</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #F38BA8; font-size: 8pt; width: 16pt; text-align: center;">❌</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">通过 Plugin 配置语言服务器</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">Subagent</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">声明式 MD vs 编程式 SDK</p>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="row-item" style="background: #2D2D44; border-radius: 3pt;">
+      <p style="color: #E8956A; font-size: 7pt; font-weight: bold; width: 68pt;">协作与记忆</p>
+      <p style="color: #E8956A; font-size: 6pt; font-weight: bold; width: 16pt; text-align: center;">CC</p>
+      <p style="color: #5EA8A7; font-size: 6pt; font-weight: bold; width: 16pt; text-align: center;">CX</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">说明</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">Agent Team</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #F9E2AF; font-size: 8pt; width: 16pt; text-align: center;">⚠️</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">原生 P2P + 任务依赖；Codex 实验性</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">Handoff 移交</p>
+      <p style="color: #F38BA8; font-size: 8pt; width: 16pt; text-align: center;">❌</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">Agents SDK handoffs 机制</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">Agents SDK</p>
+      <p style="color: #F38BA8; font-size: 8pt; width: 16pt; text-align: center;">❌</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">Python SDK 编程编排多代理</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">Auto Memory</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #F38BA8; font-size: 8pt; width: 16pt; text-align: center;">❌</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">自动保存偏好 + 子代理记忆</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">会话分支/回滚</p>
+      <p style="color: #F38BA8; font-size: 8pt; width: 16pt; text-align: center;">❌</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">Codex fork + rollback</p>
+    </div>
+    <div class="row-item">
+      <p style="color: #BAC2DE; font-size: 7pt; font-weight: bold; width: 68pt;">项目指令文件</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #A6E3A1; font-size: 8pt; width: 16pt; text-align: center;">✅</p>
+      <p style="color: #9399B2; font-size: 6pt; flex: 1;">CLAUDE.md vs AGENTS.md 分层覆盖</p>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="foot-card fc-cc">
+    <p style="color: #E8956A; font-size: 7.5pt; font-weight: bold; margin: 0;">Claude Code 哲学</p>
+    <p style="color: #BAC2DE; font-size: 6.5pt; margin: 1pt 0 0 0;">声明式配置驱动 · Plugin 生态 · Hooks 深度拦截 · 原生 Team P2P</p>
+  </div>
+  <div class="foot-card fc-cx">
+    <p style="color: #5EA8A7; font-size: 7.5pt; font-weight: bold; margin: 0;">OpenAI Codex 哲学</p>
+    <p style="color: #BAC2DE; font-size: 6.5pt; margin: 1pt 0 0 0;">编程式 SDK 驱动 · Agents 编排 · Handoff 移交 · 会话分支回滚</p>
+  </div>
+</div>
+
+</body>
+</html>

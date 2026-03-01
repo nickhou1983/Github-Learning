@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #1C2833;
+}
+.header {
+  background: #2E4053;
+  padding: 12pt 30pt;
+  display: flex; align-items: center; gap: 15pt;
+}
+.header-icon {
+  width: 35pt; height: 35pt;
+  background: #4A90D9;
+  border-radius: 8pt;
+  display: flex; align-items: center; justify-content: center;
+}
+.header h1 {
+  color: #FFFFFF;
+  font-size: 20pt;
+  margin: 0;
+}
+.content {
+  flex: 1;
+  padding: 12pt 30pt;
+  display: flex;
+  flex-direction: column;
+}
+.title-section {
+  margin-bottom: 8pt;
+}
+.title-section h2 {
+  color: #4A90D9;
+  font-size: 16pt;
+  margin: 0 0 4pt 0;
+}
+.title-section p {
+  color: #AAB7B8;
+  font-size: 10pt;
+  margin: 0;
+}
+.features {
+  display: flex;
+  gap: 15pt;
+  flex: 1;
+}
+.feature-card {
+  flex: 1;
+  background: #2E4053;
+  border-radius: 8pt;
+  padding: 12pt;
+  border-left: 4pt solid #4A90D9;
+}
+.feature-card h3 {
+  color: #FFFFFF;
+  font-size: 11pt;
+  margin: 0 0 8pt 0;
+}
+.feature-card ul {
+  color: #AAB7B8;
+  font-size: 9pt;
+  margin: 0;
+  padding-left: 12pt;
+  line-height: 1.5;
+}
+.feature-card li {
+  margin-bottom: 4pt;
+}
+.footer {
+  background: #2E4053;
+  padding: 8pt 30pt;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p {
+  color: #AAB7B8;
+  font-size: 9pt;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-icon">
+    <p style="color: #FFFFFF; font-size: 18pt; margin: 0;">✎</p>
+  </div>
+  <h1>GitHub Copilot 代码补全模式 - 隐私安全机制</h1>
+</div>
+<div class="content">
+  <div class="title-section">
+    <h2>Code Completion Mode Privacy & Security</h2>
+    <p>在IDE中实时生成代码建议时的数据保护措施</p>
+  </div>
+  <div class="features">
+    <div class="feature-card">
+      <h3>数据处理机制</h3>
+      <ul>
+        <li>代码上下文通过安全代理传输至GitHub托管的Azure环境</li>
+        <li>Business/Enterprise版本：提示和建议不被保留</li>
+        <li>仅临时处理代码片段以生成建议</li>
+        <li>用户参与数据保留用于分析，但无法追溯代码内容</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h3>核心安全控制</h3>
+      <ul>
+        <li>私有仓库代码不用于训练AI模型</li>
+        <li>重复检测过滤器防止复制公开代码</li>
+        <li>组织可配置内容排除设置</li>
+        <li>毒性语言和恶意内容预检测</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h3>合规与认证</h3>
+      <ul>
+        <li>SOC 1 Type 2 认证</li>
+        <li>SOC 2 / SOC 3 合规</li>
+        <li>ISO 安全标准认证</li>
+        <li>Trust Center 透明度报告</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <p>来源: GitHub Copilot Trust Center | Microsoft Tech Community</p>
+  <p>1/3</p>
+</div>
+</body>
+</html>

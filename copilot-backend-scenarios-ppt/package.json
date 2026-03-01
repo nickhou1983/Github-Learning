@@ -1,0 +1,12 @@
+{
+  "name": "copilot-backend-scenarios-ppt",
+  "version": "1.0.0",
+  "description": "GitHub Copilot 后端开发应用场景 PPT",
+  "main": "create-ppt.js",
+  "scripts": {
+    "build": "node create-ppt.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}

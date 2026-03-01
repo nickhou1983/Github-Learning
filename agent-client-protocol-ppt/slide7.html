@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>与 MCP 的关系</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .slide {
+            width: 1200px;
+            height: 675px;
+            padding: 40px 50px;
+            position: relative;
+        }
+        h2 {
+            font-size: 44px;
+            margin-bottom: 35px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .comparison-container {
+            display: grid;
+            grid-template-columns: 1fr 80px 1fr;
+            gap: 20px;
+            height: calc(100% - 150px);
+            align-items: center;
+        }
+        .protocol-card {
+            padding: 30px;
+            border-radius: 20px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .acp-card {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.15), rgba(0, 212, 255, 0.05));
+            border: 2px solid rgba(0, 212, 255, 0.4);
+        }
+        .mcp-card {
+            background: linear-gradient(135deg, rgba(255, 165, 0, 0.15), rgba(255, 165, 0, 0.05));
+            border: 2px solid rgba(255, 165, 0, 0.4);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .card-icon {
+            font-size: 40px;
+        }
+        .card-title {
+            font-size: 24px;
+            font-weight: 700;
+        }
+        .acp-card .card-title { color: #00d4ff; }
+        .mcp-card .card-title { color: #ffa500; }
+        
+        .card-subtitle {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        .feature-list {
+            flex: 1;
+        }
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 15px;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+        .feature-icon {
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+        .feature-text {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.5;
+        }
+        .vs-divider {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        .vs-text {
+            font-size: 24px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.3);
+        }
+        .plus-icon {
+            font-size: 36px;
+            color: #22c55e;
+        }
+        .relationship-box {
+            position: absolute;
+            bottom: 30px;
+            left: 50px;
+            right: 50px;
+            padding: 20px 30px;
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.15), rgba(124, 58, 237, 0.05));
+            border: 1px solid rgba(124, 58, 237, 0.4);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .relationship-icon {
+            font-size: 36px;
+        }
+        .relationship-content {
+            flex: 1;
+        }
+        .relationship-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #a78bfa;
+            margin-bottom: 5px;
+        }
+        .relationship-desc {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h2>🔄 ACP 与 MCP 的关系</h2>
+        
+        <div class="comparison-container">
+            <div class="protocol-card acp-card">
+                <div class="card-header">
+                    <span class="card-icon">🔗</span>
+                    <div>
+                        <div class="card-title">ACP</div>
+                        <div class="card-subtitle">Agent Client Protocol</div>
+                    </div>
+                </div>
+                
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span class="feature-icon">🎯</span>
+                        <span class="feature-text">专注于编辑器与 AI Agent 的通信</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">💬</span>
+                        <span class="feature-text">提供丰富的 UX 元素（计划、diff 显示）</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📁</span>
+                        <span class="feature-text">Client 提供文件系统和终端能力</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔐</span>
+                        <span class="feature-text">内置权限控制和用户确认机制</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📊</span>
+                        <span class="feature-text">会话管理和实时状态更新</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="vs-divider">
+                <div class="plus-icon">+</div>
+                <div class="vs-text">协作</div>
+            </div>
+            
+            <div class="protocol-card mcp-card">
+                <div class="card-header">
+                    <span class="card-icon">🔌</span>
+                    <div>
+                        <div class="card-title">MCP</div>
+                        <div class="card-subtitle">Model Context Protocol</div>
+                    </div>
+                </div>
+                
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span class="feature-icon">🛠️</span>
+                        <span class="feature-text">专注于 LLM 与外部工具的连接</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🔧</span>
+                        <span class="feature-text">提供通用的工具调用接口</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📦</span>
+                        <span class="feature-text">Resources、Tools、Prompts 抽象</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🌐</span>
+                        <span class="feature-text">支持多种传输方式 (stdio/HTTP/SSE)</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🧩</span>
+                        <span class="feature-text">丰富的第三方工具生态系统</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="relationship-box">
+            <span class="relationship-icon">🤝</span>
+            <div class="relationship-content">
+                <div class="relationship-title">互补关系：ACP 复用 MCP 类型，Agent 可连接 MCP 服务器</div>
+                <div class="relationship-desc">
+                    ACP 尽可能复用 MCP 的 JSON 表示，确保集成者无需为常见数据类型构建新的表示。
+                    Client 可以将用户配置的 MCP 服务器信息传递给 Agent，让 Agent 直接连接并使用扩展工具。
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

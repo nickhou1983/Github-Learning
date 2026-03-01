@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #9B59B6; padding: 25pt 40pt; }
+.header-title { color: #F4F6F6; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; display: flex; gap: 25pt; }
+.card { flex: 1; background: white; padding: 18pt; border-radius: 8pt; box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); }
+.card-icon { font-size: 24pt; margin-bottom: 10pt; }
+.card-title { color: #1C2833; font-size: 15pt; font-weight: bold; margin-bottom: 10pt; }
+.card-desc { color: #2E4053; font-size: 12pt; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">3. 其他重要保护规则</h1>
+</div>
+<div class="content">
+  <div class="card">
+    <h3 class="card-title">要求对话解决</h3>
+    <p class="card-desc">PR 中的所有评论必须被解决后才能合并，确保所有反馈都得到处理</p>
+  </div>
+  <div class="card">
+    <h3 class="card-title">要求签名提交</h3>
+    <p class="card-desc">只允许经过签名验证的提交推送到分支，增强代码来源可信度</p>
+  </div>
+  <div class="card">
+    <h3 class="card-title">要求线性历史</h3>
+    <p class="card-desc">禁止合并提交，必须使用 squash 或 rebase 合并，便于回退更改</p>
+  </div>
+</div>
+</body>
+</html>

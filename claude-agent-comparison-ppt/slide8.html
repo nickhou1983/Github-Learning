@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #21262D;
+  padding: 15pt 40pt;
+}
+.header h1 {
+  color: #FFFFFF;
+  font-size: 24pt;
+  margin: 0;
+  font-weight: bold;
+}
+.content {
+  flex: 1;
+  padding: 30pt 40pt;
+  display: flex;
+  flex-direction: column;
+  gap: 20pt;
+}
+.summary-box {
+  background: #161B22;
+  border-radius: 10pt;
+  padding: 20pt 25pt;
+  display: flex;
+  align-items: center;
+  gap: 20pt;
+}
+.summary-icon {
+  width: 60pt;
+  height: 60pt;
+  border-radius: 10pt;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+.summary-icon p {
+  color: #FFFFFF;
+  font-size: 12pt;
+  font-weight: bold;
+  margin: 0;
+  text-align: center;
+}
+.summary-content h3 {
+  color: #FFFFFF;
+  font-size: 16pt;
+  margin: 0 0 8pt 0;
+}
+.summary-content p {
+  color: #AAB7B8;
+  font-size: 12pt;
+  margin: 0;
+  line-height: 1.5;
+}
+.highlight {
+  color: #D96932;
+  font-weight: bold;
+}
+.highlight-blue {
+  color: #3498DB;
+  font-weight: bold;
+}
+.bottom-note {
+  text-align: center;
+  margin-top: auto;
+}
+.bottom-note p {
+  color: #666666;
+  font-size: 11pt;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>总结</h1>
+</div>
+<div class="content">
+  <div class="summary-box">
+    <div class="summary-icon" style="background: #D96932;">
+      <p>Claude<br/>Agent</p>
+    </div>
+    <div class="summary-content">
+      <h3>VS Code 深度集成方案</h3>
+      <p>将 Claude 的核心能力 (<span class="highlight">记忆、钩子、子代理</span>) 整合到 VS Code 生态中。优势在于<span class="highlight">编辑器深度集成</span>、<span class="highlight">统一的 Copilot 订阅</span>、内置 PR 审查和安全审查功能。</p>
+    </div>
+  </div>
+  <div class="summary-box">
+    <div class="summary-icon" style="background: #3498DB;">
+      <p>Claude<br/>Code</p>
+    </div>
+    <div class="summary-content">
+      <h3>命令行灵活工具</h3>
+      <p>保持命令行工具的<span class="highlight-blue">灵活性和可编程性</span>。适合偏好终端工作流、需要<span class="highlight-blue">脚本自动化</span>、或在无 GUI 环境中工作的高级开发者。</p>
+    </div>
+  </div>
+  <div class="bottom-note">
+    <p>两者核心能力相同，选择取决于您的工作环境和偏好</p>
+  </div>
+</div>
+</body>
+</html>

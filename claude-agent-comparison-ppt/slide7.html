@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #21262D;
+  padding: 15pt 40pt;
+}
+.header h1 {
+  color: #FFFFFF;
+  font-size: 24pt;
+  margin: 0;
+  font-weight: bold;
+}
+.content {
+  flex: 1;
+  padding: 25pt 40pt;
+  display: flex;
+  gap: 25pt;
+}
+.column {
+  flex: 1;
+  background: #161B22;
+  border-radius: 10pt;
+  overflow: hidden;
+}
+.col-header {
+  padding: 15pt 20pt;
+  text-align: center;
+}
+.col-header p {
+  color: #FFFFFF;
+  font-size: 16pt;
+  font-weight: bold;
+  margin: 0;
+}
+.col-content {
+  padding: 15pt 20pt;
+}
+.scenario-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 12pt;
+}
+.scenario-icon {
+  width: 24pt;
+  height: 24pt;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10pt;
+  flex-shrink: 0;
+}
+.scenario-icon p {
+  color: #FFFFFF;
+  font-size: 12pt;
+  margin: 0;
+}
+.scenario-text {
+  color: #AAB7B8;
+  font-size: 11pt;
+  margin: 0;
+  line-height: 1.4;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>应用场景对比</h1>
+</div>
+<div class="content">
+  <div class="column">
+    <div class="col-header" style="background: #D96932;">
+      <p>推荐使用 Claude Agent</p>
+    </div>
+    <div class="col-content">
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #D96932;"><p>1</p></div>
+        <p class="scenario-text">已在使用 VS Code + GitHub Copilot，希望无缝集成</p>
+      </div>
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #D96932;"><p>2</p></div>
+        <p class="scenario-text">偏好图形化界面，直观的可视化操作体验</p>
+      </div>
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #D96932;"><p>3</p></div>
+        <p class="scenario-text">需要深度调试和测试集成功能</p>
+      </div>
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #D96932;"><p>4</p></div>
+        <p class="scenario-text">经常进行 PR 代码审查和安全审查</p>
+      </div>
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #D96932;"><p>5</p></div>
+        <p class="scenario-text">希望统一订阅计费，简化账户管理</p>
+      </div>
+    </div>
+  </div>
+  <div class="column">
+    <div class="col-header" style="background: #3498DB;">
+      <p>推荐使用 Claude Code</p>
+    </div>
+    <div class="col-content">
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #3498DB;"><p>1</p></div>
+        <p class="scenario-text">偏好命令行工作流，终端原生体验</p>
+      </div>
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #3498DB;"><p>2</p></div>
+        <p class="scenario-text">需要集成到 CI/CD 或自动化脚本中</p>
+      </div>
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #3498DB;"><p>3</p></div>
+        <p class="scenario-text">使用非 VS Code 的编辑器 (Vim/Emacs 等)</p>
+      </div>
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #3498DB;"><p>4</p></div>
+        <p class="scenario-text">在远程服务器或无 GUI 环境中工作</p>
+      </div>
+      <div class="scenario-item">
+        <div class="scenario-icon" style="background: #3498DB;"><p>5</p></div>
+        <p class="scenario-text">需要最大程度的自定义和配置控制</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

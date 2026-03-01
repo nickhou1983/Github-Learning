@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>为什么需要 ACP？</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .slide {
+            width: 1200px;
+            height: 675px;
+            padding: 50px;
+            position: relative;
+        }
+        h2 {
+            font-size: 48px;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            height: calc(100% - 100px);
+        }
+        .problem-section, .solution-section {
+            padding: 30px;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+        .problem-section {
+            background: linear-gradient(135deg, rgba(255, 107, 107, 0.15), rgba(255, 107, 107, 0.05));
+            border: 1px solid rgba(255, 107, 107, 0.3);
+        }
+        .solution-section {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.15), rgba(0, 212, 255, 0.05));
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+        .section-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .problem-section .section-title {
+            color: #ff6b6b;
+        }
+        .solution-section .section-title {
+            color: #00d4ff;
+        }
+        .item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+        }
+        .item-icon {
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+        .item-content h4 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        .item-content p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.5;
+        }
+        .bottom-note {
+            position: absolute;
+            bottom: 30px;
+            left: 50px;
+            right: 50px;
+            text-align: center;
+            padding: 15px;
+            background: rgba(124, 58, 237, 0.2);
+            border-radius: 12px;
+            border: 1px solid rgba(124, 58, 237, 0.3);
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        .highlight {
+            color: #00d4ff;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h2>🤔 为什么需要 ACP？</h2>
+        
+        <div class="content">
+            <div class="problem-section">
+                <div class="section-title">
+                    <span>❌</span>
+                    <span>当前问题</span>
+                </div>
+                
+                <div class="item">
+                    <span class="item-icon">🔧</span>
+                    <div class="item-content">
+                        <h4>集成开销巨大</h4>
+                        <p>每个新的智能体-编辑器组合都需要定制开发</p>
+                    </div>
+                </div>
+                
+                <div class="item">
+                    <span class="item-icon">🚫</span>
+                    <div class="item-content">
+                        <h4>兼容性有限</h4>
+                        <p>智能体只能与部分可用的编辑器配合工作</p>
+                    </div>
+                </div>
+                
+                <div class="item">
+                    <span class="item-icon">🔒</span>
+                    <div class="item-content">
+                        <h4>开发者被锁定</h4>
+                        <p>选择智能体往往意味着只能使用特定的界面</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="solution-section">
+                <div class="section-title">
+                    <span>✅</span>
+                    <span>ACP 解决方案</span>
+                </div>
+                
+                <div class="item">
+                    <span class="item-icon">🌐</span>
+                    <div class="item-content">
+                        <h4>统一标准协议</h4>
+                        <p>类似 LSP 对语言服务器的标准化作用</p>
+                    </div>
+                </div>
+                
+                <div class="item">
+                    <span class="item-icon">🔄</span>
+                    <div class="item-content">
+                        <h4>互操作性</h4>
+                        <p>实现 ACP 的智能体可与任何兼容编辑器配合</p>
+                    </div>
+                </div>
+                
+                <div class="item">
+                    <span class="item-icon">🚀</span>
+                    <div class="item-content">
+                        <h4>独立创新</h4>
+                        <p>双方可以独立创新，开发者自由选择最佳工具</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bottom-note">
+            💡 ACP 让 <span class="highlight">代码编辑器</span> 和 <span class="highlight">AI 智能体</span> 实现解耦，推动整个生态系统的发展
+        </div>
+    </div>
+</body>
+</html>

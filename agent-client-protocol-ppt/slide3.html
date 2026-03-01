@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACP 核心架构</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .slide {
+            width: 1200px;
+            height: 675px;
+            padding: 50px;
+            position: relative;
+        }
+        h2 {
+            font-size: 44px;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .architecture-diagram {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 450px;
+            padding: 20px;
+        }
+        .component {
+            width: 280px;
+            padding: 30px 25px;
+            border-radius: 20px;
+            text-align: center;
+            position: relative;
+        }
+        .client-box {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(0, 212, 255, 0.05));
+            border: 2px solid rgba(0, 212, 255, 0.5);
+        }
+        .agent-box {
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.2), rgba(124, 58, 237, 0.05));
+            border: 2px solid rgba(124, 58, 237, 0.5);
+        }
+        .mcp-box {
+            background: linear-gradient(135deg, rgba(255, 165, 0, 0.2), rgba(255, 165, 0, 0.05));
+            border: 2px solid rgba(255, 165, 0, 0.5);
+        }
+        .component-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+        .component-title {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        .client-box .component-title { color: #00d4ff; }
+        .agent-box .component-title { color: #a78bfa; }
+        .mcp-box .component-title { color: #ffa500; }
+        
+        .component-features {
+            text-align: left;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        .component-features li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            list-style: none;
+        }
+        .component-features li::before {
+            content: "•";
+            position: absolute;
+            left: 5px;
+            color: rgba(255, 255, 255, 0.5);
+        }
+        .connection {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        .arrow-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .arrow {
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(90deg, #00d4ff, #7c3aed);
+            position: relative;
+        }
+        .arrow-right::after {
+            content: "→";
+            position: absolute;
+            right: -15px;
+            top: -10px;
+            font-size: 20px;
+            color: #7c3aed;
+        }
+        .arrow-left::after {
+            content: "←";
+            position: absolute;
+            left: -15px;
+            top: -10px;
+            font-size: 20px;
+            color: #00d4ff;
+        }
+        .protocol-label {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .acp-label { color: #00d4ff; border: 1px solid rgba(0, 212, 255, 0.3); }
+        .mcp-label { color: #ffa500; border: 1px solid rgba(255, 165, 0, 0.3); }
+        
+        .design-principles {
+            position: absolute;
+            bottom: 30px;
+            left: 50px;
+            right: 50px;
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+        }
+        .principle {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 30px;
+            font-size: 14px;
+        }
+        .principle-icon {
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h2>🏗️ ACP 核心架构</h2>
+        
+        <div class="architecture-diagram">
+            <div class="component client-box">
+                <div class="component-icon">💻</div>
+                <div class="component-title">Client 客户端</div>
+                <ul class="component-features">
+                    <li>代码编辑器 / IDE</li>
+                    <li>提供文件系统访问</li>
+                    <li>提供终端执行能力</li>
+                    <li>用户界面交互</li>
+                    <li>权限控制与确认</li>
+                </ul>
+            </div>
+            
+            <div class="connection">
+                <div class="arrow-container">
+                    <div class="arrow arrow-right"></div>
+                    <div class="protocol-label acp-label">ACP (JSON-RPC)</div>
+                    <div class="arrow arrow-left"></div>
+                </div>
+                <div style="font-size: 12px; color: rgba(255,255,255,0.6); text-align: center;">
+                    stdio / HTTP<br/>双向通信
+                </div>
+            </div>
+            
+            <div class="component agent-box">
+                <div class="component-icon">🤖</div>
+                <div class="component-title">Agent 智能体</div>
+                <ul class="component-features">
+                    <li>AI 编程智能体</li>
+                    <li>调用语言模型 (LLM)</li>
+                    <li>自主代码修改</li>
+                    <li>工具调用执行</li>
+                    <li>会话状态管理</li>
+                </ul>
+            </div>
+            
+            <div class="connection">
+                <div class="arrow-container">
+                    <div class="arrow arrow-right"></div>
+                    <div class="protocol-label mcp-label">MCP Protocol</div>
+                    <div class="arrow arrow-left"></div>
+                </div>
+                <div style="font-size: 12px; color: rgba(255,255,255,0.6); text-align: center;">
+                    stdio / HTTP<br/>工具扩展
+                </div>
+            </div>
+            
+            <div class="component mcp-box">
+                <div class="component-icon">🔌</div>
+                <div class="component-title">MCP Servers</div>
+                <ul class="component-features">
+                    <li>外部工具服务</li>
+                    <li>数据库访问</li>
+                    <li>API 集成</li>
+                    <li>自定义工具</li>
+                    <li>扩展能力</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="design-principles">
+            <div class="principle">
+                <span class="principle-icon">🔧</span>
+                <span>MCP 友好 - 复用 MCP 类型</span>
+            </div>
+            <div class="principle">
+                <span class="principle-icon">🎨</span>
+                <span>UX 优先 - 专注用户体验</span>
+            </div>
+            <div class="principle">
+                <span class="principle-icon">🔐</span>
+                <span>可信赖 - 权限控制机制</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

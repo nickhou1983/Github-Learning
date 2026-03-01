@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #e94560; padding: 15pt 35pt; }
+.header-title { color: #FFFFFF; font-size: 22pt; margin: 0; font-weight: bold; }
+.content { padding: 12pt 35pt; flex: 1; }
+.step { display: flex; align-items: center; gap: 10pt; margin-bottom: 6pt; }
+.step-num { background: #e94560; color: white; font-size: 11pt; font-weight: bold; width: 20pt; height: 20pt; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.step-num-text { color: white; font-size: 11pt; font-weight: bold; margin: 0; }
+.step-box { background: white; padding: 8pt 12pt; border-radius: 4pt; flex: 1; }
+.step-title { color: #333333; font-size: 10pt; font-weight: bold; margin: 0 0 2pt 0; }
+.step-text { color: #666666; font-size: 8pt; margin: 0; }
+.note { background: white; padding: 8pt; border-radius: 4pt; margin-top: 6pt; border-left: 2pt solid #e94560; }
+.note-text { color: #666666; font-size: 8pt; margin: 0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">如何使用 Skills</h1>
+</div>
+<div class="content">
+  <div class="step">
+    <div class="step-num"><p class="step-num-text">1</p></div>
+    <div class="step-box">
+      <p class="step-title">安装 Claude Code</p>
+      <p class="step-text">打开终端，遵循 code.claude.com/docs 完成安装</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num"><p class="step-num-text">2</p></div>
+    <div class="step-box">
+      <p class="step-title">替换模型（可选）</p>
+      <p class="step-text">支持 GLM 4.7、Kimi K2 等国产模型</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num"><p class="step-num-text">3</p></div>
+    <div class="step-box">
+      <p class="step-title">安装 Skills</p>
+      <p class="step-text">发送安装命令或放入 ~/.claude/skills/</p>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-num"><p class="step-num-text">4</p></div>
+    <div class="step-box">
+      <p class="step-title">使用 Skills</p>
+      <p class="step-text">发送开始使用命令或自动匹配调用</p>
+    </div>
+  </div>
+  <div class="note">
+    <p class="note-text">Claude Code 不只是 Coding 工具，而是通用 Agent 框架</p>
+  </div>
+</div>
+</body>
+</html>

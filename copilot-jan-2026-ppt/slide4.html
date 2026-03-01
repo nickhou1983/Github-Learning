@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0d1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #2563eb; padding: 16pt 40pt;
+}
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.content {
+  padding: 20pt 40pt;
+}
+.grid {
+  display: flex; gap: 16pt; margin-bottom: 16pt;
+}
+.card {
+  flex: 1; background: #161b22; padding: 14pt; border-radius: 6pt;
+}
+.card h3 { color: #58a6ff; font-size: 12pt; margin: 0 0 8pt 0; }
+.card p { color: #8b949e; font-size: 10pt; line-height: 1.4; margin: 0; }
+.highlight {
+  background: #21262d; padding: 12pt; border-left: 4pt solid #2563eb;
+}
+.highlight h4 { color: #ffffff; font-size: 11pt; margin: 0 0 6pt 0; }
+.steps { color: #c9d1d9; font-size: 10pt; margin: 0; padding-left: 16pt; }
+.steps li { margin-bottom: 4pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>仓库 Agents 标签页</h1>
+</div>
+<div class="content">
+  <div class="grid">
+    <div class="card">
+      <h3>Mission Control 集成</h3>
+      <p>代理会话现在直接位于仓库中，与代码、PR 和 Issues 并列。无需离开代码库即可查看所有会话、创建新任务并切换上下文。</p>
+    </div>
+    <div class="card">
+      <h3>重新设计的会话日志</h3>
+      <p>相似工具调用自动分组，工具输出内联预览，文件变更以熟悉的 diff 视图展示，每个工具调用都有独特图标。</p>
+    </div>
+    <div class="card">
+      <h3>CLI 无缝衔接</h3>
+      <p>点击 "Continue in Copilot CLI"，复制命令即可在终端继续工作，完美衔接网页端与命令行。</p>
+    </div>
+  </div>
+  <div class="highlight">
+    <h4>如何开始使用</h4>
+    <ol class="steps">
+      <li>打开仓库页面</li>
+      <li>点击 Agents 标签</li>
+      <li>创建新任务</li>
+      <li>选择在 CLI 继续（可选）</li>
+    </ol>
+  </div>
+</div>
+</body>
+</html>

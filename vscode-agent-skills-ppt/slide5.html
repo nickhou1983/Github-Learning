@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #181B24; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header-bar {
+  background: #40695B; padding: 12pt 40pt; margin: 0;
+}
+.header-bar h1 {
+  color: #FFFFFF; font-size: 22pt; margin: 0;
+}
+.content {
+  padding: 15pt 40pt;
+}
+h2 {
+  color: #B165FB; font-size: 14pt; margin: 0 0 8pt 0;
+}
+.path-grid {
+  display: flex; gap: 15pt; margin-bottom: 12pt;
+}
+.path-box {
+  flex: 1; background: #252836; padding: 10pt; border-radius: 6pt;
+}
+.path-box h4 {
+  color: #FFFFFF; font-size: 12pt; margin: 0 0 6pt 0;
+}
+.path-box p {
+  color: #40695B; font-size: 11pt; margin: 0 0 3pt 0;
+  font-family: Courier New, monospace;
+}
+.note {
+  color: #888888; font-size: 10pt; margin: 0;
+  font-style: italic;
+}
+.structure-box {
+  background: #1E1E2E; padding: 10pt; border-radius: 6pt;
+  border: 1pt solid #40695B;
+}
+.structure-box p {
+  color: #B165FB; font-size: 11pt; margin: 0 0 4pt 0;
+  font-family: Courier New, monospace;
+}
+</style>
+</head>
+<body>
+<div class="header-bar">
+  <h1>如何创建 Skill</h1>
+</div>
+<div class="content">
+  <h2>存储位置</h2>
+  <div class="path-grid">
+    <div class="path-box">
+      <h4>📁 项目技能</h4>
+      <p>.github/skills/</p>
+      <p class="note">存储在仓库中，团队共享</p>
+    </div>
+    <div class="path-box">
+      <h4>👤 个人技能</h4>
+      <p>~/.copilot/skills/</p>
+      <p class="note">存储在用户配置中</p>
+    </div>
+  </div>
+  <h2>目录结构</h2>
+  <div class="structure-box">
+    <p>.github/skills/webapp-testing/</p>
+    <p>├── SKILL.md          # 技能说明</p>
+    <p>├── test-template.js  # 测试模板</p>
+    <p>└── examples/         # 示例目录</p>
+  </div>
+</div>
+</body>
+</html>

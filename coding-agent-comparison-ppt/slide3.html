@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #FFFFFF; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #B165FB;
+  padding: 14pt 30pt;
+  display: flex;
+  align-items: center;
+}
+.badge {
+  background: #FFFFFF;
+  color: #B165FB;
+  font-size: 10pt;
+  padding: 4pt 10pt;
+  border-radius: 12pt;
+  margin-right: 12pt;
+  font-weight: bold;
+}
+.badge p {
+  margin: 0;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 18pt;
+  margin: 0;
+  font-weight: bold;
+}
+.main {
+  flex: 1;
+  padding: 15pt 30pt;
+  display: flex;
+  gap: 18pt;
+}
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.feature-card {
+  background: #F8F9FA;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+  border: 1pt solid #E0E0E0;
+}
+.feature-card h3 {
+  color: #B165FB;
+  font-size: 10pt;
+  margin: 0 0 5pt 0;
+  font-weight: bold;
+}
+.feature-card p {
+  color: #555555;
+  font-size: 9pt;
+  margin: 0;
+  line-height: 1.4;
+}
+.config-box {
+  background: #181B24;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+}
+.config-box h3 {
+  color: #B165FB;
+  font-size: 9pt;
+  margin: 0 0 6pt 0;
+  font-weight: bold;
+}
+.config-box p {
+  color: #AAAAAA;
+  font-size: 8pt;
+  margin: 2pt 0;
+  font-family: Courier New, monospace;
+}
+.highlight {
+  background: #181B24;
+  border-radius: 6pt;
+  padding: 12pt;
+  text-align: center;
+}
+.highlight h3 {
+  color: #FFFFFF;
+  font-size: 9pt;
+  margin: 0 0 5pt 0;
+}
+.stat {
+  color: #B165FB;
+  font-size: 24pt;
+  margin: 0;
+  font-weight: bold;
+}
+.stat-label {
+  color: #AAAAAA;
+  font-size: 8pt;
+  margin: 3pt 0 0 0;
+}
+.warning-card {
+  background: #FFF3CD;
+  border: 1pt solid #FFCD39;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+}
+.warning-card h3 {
+  color: #856404;
+  font-size: 10pt;
+  margin: 0 0 5pt 0;
+  font-weight: bold;
+}
+.warning-card p {
+  color: #856404;
+  font-size: 9pt;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="badge"><p>方案一</p></div>
+  <h1>Claude Code + Azure Databricks Anthropic 模型</h1>
+</div>
+<div class="main">
+  <div class="col">
+    <div class="feature-card">
+      <h3>模型能力</h3>
+      <p>Claude 擅长复杂推理、长上下文处理（200K tokens），代码生成质量高</p>
+    </div>
+    <div class="feature-card">
+      <h3>集成方式</h3>
+      <p>Azure Databricks 提供 Foundation Model APIs，支持 Anthropic 模型托管</p>
+    </div>
+    <div class="feature-card">
+      <h3>企业合规</h3>
+      <p>数据保留在 Azure 区域内，通过 Unity Catalog 权限控制</p>
+    </div>
+    <div class="config-box">
+      <h3>配置示例</h3>
+      <p>claude config set api_base "https://..."</p>
+      <p>claude config set model "claude-3-5-sonnet"</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="highlight">
+      <h3>上下文窗口</h3>
+      <p class="stat">200K</p>
+      <p class="stat-label">tokens</p>
+    </div>
+    <div class="feature-card">
+      <h3>成本模式</h3>
+      <p>按 token 计费，通过 Databricks Unity Catalog 管理</p>
+    </div>
+    <div class="feature-card">
+      <h3>适用场景</h3>
+      <p>大型代码库重构、数据工程与 ML 工作流</p>
+    </div>
+    <div class="warning-card">
+      <h3>注意事项</h3>
+      <p>需要 Databricks 工作区（成本较高），区域可用性受限</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

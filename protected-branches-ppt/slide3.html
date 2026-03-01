@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #2E4053; padding: 25pt 40pt; }
+.header-title { color: #F4F6F6; font-size: 28pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; display: flex; gap: 25pt; }
+.column { flex: 1; }
+.section-title { color: #1C2833; font-size: 16pt; font-weight: bold; margin-bottom: 12pt; padding-bottom: 6pt; }
+.section-line { height: 2pt; background: #3498DB; margin-bottom: 10pt; }
+.item { color: #2E4053; font-size: 13pt; margin-bottom: 8pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">保护分支设置一览</h1>
+</div>
+<div class="content">
+  <div class="column">
+    <h2 class="section-title">合并前要求</h2>
+    <ul>
+      <li class="item">要求 Pull Request 审查</li>
+      <li class="item">要求状态检查通过</li>
+      <li class="item">要求对话解决</li>
+      <li class="item">要求签名提交</li>
+      <li class="item">要求线性历史</li>
+      <li class="item">要求合并队列</li>
+    </ul>
+  </div>
+  <div class="column">
+    <h2 class="section-title">访问控制</h2>
+    <ul>
+      <li class="item">要求部署成功</li>
+      <li class="item">锁定分支</li>
+      <li class="item">禁止绕过设置</li>
+      <li class="item">限制推送权限</li>
+      <li class="item">允许强制推送</li>
+      <li class="item">允许删除分支</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>

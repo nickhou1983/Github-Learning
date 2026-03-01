@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 14pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 { color: #FFFFFF; font-size: 20pt; margin: 0; }
+.header-num { color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0; }
+.content {
+  display: flex; flex: 1; padding: 8pt 28pt 4pt 28pt; gap: 16pt;
+}
+.col { flex: 1; display: flex; flex-direction: column; }
+.col-header {
+  background: rgba(0,201,167,0.1); border: 1pt solid rgba(0,201,167,0.3);
+  border-radius: 6pt; padding: 4pt 12pt; margin-bottom: 5pt; text-align: center;
+}
+.col-header p { color: #00C9A7; font-size: 11pt; margin: 0; }
+.card {
+  background: #161B22; border: 1pt solid rgba(255,255,255,0.08);
+  border-radius: 6pt; padding: 5pt 10pt; margin-bottom: 3pt;
+}
+.card-title { color: #00C9A7; font-size: 8pt; margin: 0 0 2pt 0; letter-spacing: 0.5pt; }
+.card p { color: #C9D1D9; font-size: 7.5pt; margin: 0 0 1pt 0; line-height: 1.25; }
+.highlight { color: #58A6FF; font-size: 7.5pt; margin: 0; }
+.badge-yes {
+  background: rgba(0,201,167,0.15); border-radius: 3pt; padding: 1pt 5pt;
+}
+.badge-no {
+  background: rgba(255,75,75,0.1); border-radius: 3pt; padding: 1pt 5pt;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">03</p>
+  <h2>Agent 扩展能力对比</h2>
+</div>
+<div class="content">
+  <div class="col">
+    <div class="col-header"><p>Claude Code</p></div>
+    <div class="card">
+      <p class="card-title">SKILLS 系统</p>
+      <p>.claude/skills/ 下的 SKILL.md</p>
+      <p>支持自动注入子代理上下文</p>
+      <p class="highlight">子代理 + Skills 深度联动</p>
+    </div>
+    <div class="card">
+      <p class="card-title">HOOKS 生命周期钩子</p>
+      <p>PreToolUse / PostToolUse / Stop</p>
+      <p>SubagentStart / SubagentStop</p>
+      <p>TeammateIdle / TaskCompleted</p>
+    </div>
+    <div class="card">
+      <p class="card-title">PLUGINS 市场</p>
+      <p>/plugin 浏览安装插件</p>
+      <p>插件包含 skills + hooks + subagents + MCP</p>
+    </div>
+    <div class="card">
+      <p class="card-title">MCP 服务器</p>
+      <p>claude mcp add 配置，可为子代理配专属 MCP</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="col-header"><p>Codex CLI</p></div>
+    <div class="card">
+      <p class="card-title">SKILLS 系统</p>
+      <p>.codex/skills/ 目录</p>
+      <p>支持自定义技能</p>
+      <p class="highlight">独立功能，不与 Agent 联动</p>
+    </div>
+    <div class="card">
+      <p class="card-title">RULES 规则系统</p>
+      <p>AGENTS.md 项目指令文件</p>
+      <p>通过 Rules 和 Sandbox 策略控制行为</p>
+      <p>无独立 Hooks 系统</p>
+    </div>
+    <div class="card">
+      <p class="card-title">PLUGINS 市场</p>
+      <p>无插件市场</p>
+      <p>通过 MCP 和配置文件扩展</p>
+    </div>
+    <div class="card">
+      <p class="card-title">MCP 服务器</p>
+      <p>配置文件管理 MCP，可在 requirements 中约束</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

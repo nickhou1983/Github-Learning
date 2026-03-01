@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 18pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 { color: #FFFFFF; font-size: 20pt; margin: 0; }
+.header-num { color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0; }
+.content {
+  flex: 1; padding: 14pt 28pt 10pt 28pt; display: flex; flex-direction: column;
+}
+.subtitle { color: #8B949E; font-size: 10pt; margin: 0 0 10pt 0; }
+.table-wrap { flex: 1; }
+.row {
+  display: flex; border-bottom: 1pt solid rgba(255,255,255,0.06);
+}
+.row-header {
+  display: flex; background: #161B22; border-bottom: 2pt solid rgba(0,201,167,0.3);
+}
+.cell-scene { width: 130pt; padding: 6pt 8pt; }
+.cell-rec { flex: 1; padding: 6pt 8pt; }
+.cell-reason { flex: 1.2; padding: 6pt 8pt; }
+.row-header p { color: #00C9A7; font-size: 9pt; margin: 0; }
+.cell-scene p { color: #FFFFFF; font-size: 8.5pt; margin: 0; }
+.cell-rec p { color: #C9D1D9; font-size: 8.5pt; margin: 0; }
+.cell-reason p { color: #8B949E; font-size: 8pt; margin: 0; }
+.claude-tag { color: #A78BFA; }
+.codex-tag { color: #34D399; }
+.both-tag { color: #FCD34D; }
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">09</p>
+  <h2>场景化选型建议</h2>
+</div>
+<div class="content">
+  <p class="subtitle">根据使用场景和团队规模，选择最适合的工具</p>
+  <div class="table-wrap">
+    <div class="row-header">
+      <div class="cell-scene"><p>使用场景</p></div>
+      <div class="cell-rec"><p>推荐选择</p></div>
+      <div class="cell-reason"><p>理由</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-scene"><p>轻度使用/个人项目</p></div>
+      <div class="cell-rec"><p class="claude-tag">Claude Pro $17/月</p></div>
+      <div class="cell-reason"><p>最低入门价，包含 Opus + Sonnet</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-scene"><p>日常中度开发</p></div>
+      <div class="cell-rec"><p class="claude-tag">Claude Max 5x $100/月</p></div>
+      <div class="cell-reason"><p>5x 用量，无消息计数焦虑</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-scene"><p>重度全天开发</p></div>
+      <div class="cell-rec"><p class="both-tag">两者均 $200/月</p></div>
+      <div class="cell-reason"><p>Claude 用量更大；Codex 有 Spark 快速模型</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-scene"><p>团队入门</p></div>
+      <div class="cell-rec"><p class="codex-tag">Codex Business $30/人</p></div>
+      <div class="cell-reason"><p>公开定价，SSO/MFA，门槛低</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-scene"><p>多代理复杂协作</p></div>
+      <div class="cell-rec"><p class="claude-tag">Claude Code</p></div>
+      <div class="cell-reason"><p>Agent Teams 独有，代理间通信和计划审批</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-scene"><p>CI/CD 自动化</p></div>
+      <div class="cell-rec"><p class="claude-tag">Claude Code API</p></div>
+      <div class="cell-reason"><p>--max-budget-usd 预算控制 + 多云</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-scene"><p>弹性超额</p></div>
+      <div class="cell-rec"><p class="codex-tag">Codex CLI</p></div>
+      <div class="cell-reason"><p>Credits 追加不中断，按需扩展</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-scene"><p>多云策略</p></div>
+      <div class="cell-rec"><p class="claude-tag">Claude Code</p></div>
+      <div class="cell-reason"><p>支持 Bedrock / Vertex / Foundry</p></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

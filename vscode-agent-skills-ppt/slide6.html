@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #181B24; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header-bar {
+  background: #B165FB; padding: 12pt 40pt; margin: 0;
+}
+.header-bar h1 {
+  color: #FFFFFF; font-size: 22pt; margin: 0;
+}
+.content {
+  padding: 12pt 40pt;
+}
+h2 {
+  color: #40695B; font-size: 13pt; margin: 0 0 8pt 0;
+}
+.code-block {
+  background: #0D1117; padding: 12pt; border-radius: 6pt;
+  border-left: 4pt solid #B165FB;
+}
+.code-block p {
+  color: #E6EDF3; font-size: 10pt; margin: 0 0 3pt 0;
+  font-family: Courier New, monospace;
+  line-height: 1.4;
+}
+.yaml-key { color: #79C0FF; }
+.yaml-value { color: #A5D6FF; }
+.comment { color: #8B949E; }
+.section-title { color: #FF7B72; }
+</style>
+</head>
+<body>
+<div class="header-bar">
+  <h1>SKILL.md 文件格式</h1>
+</div>
+<div class="content">
+  <h2>YAML 头部 + Markdown 正文</h2>
+  <div class="code-block">
+    <p><span class="comment">---</span></p>
+    <p><span class="yaml-key">name:</span> <span class="yaml-value">webapp-testing</span></p>
+    <p><span class="yaml-key">description:</span> <span class="yaml-value">Web应用测试技能，用于运行</span></p>
+    <p><span class="yaml-value">  端到端测试和生成测试报告</span></p>
+    <p><span class="comment">---</span></p>
+    <p></p>
+    <p><span class="section-title"># 技能指令</span></p>
+    <p></p>
+    <p><span class="comment">## 功能说明</span></p>
+    <p>这个技能帮助完成 Web 应用测试任务...</p>
+    <p></p>
+    <p><span class="comment">## 使用步骤</span></p>
+    <p>1. 运行测试脚本 [test.js](./test.js)</p>
+    <p>2. 分析测试结果...</p>
+  </div>
+</div>
+</body>
+</html>

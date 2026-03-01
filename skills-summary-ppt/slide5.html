@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PPTX Skill 实现逻辑</title>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.header {
+  width: 680pt;
+  text-align: center;
+  margin-top: 6pt;
+}
+.header h1 {
+  font-size: 18pt;
+  margin: 0;
+  color: #58A6FF;
+}
+.header p {
+  font-size: 8pt;
+  color: #A9B1C3;
+  margin: 2pt 0 0 0;
+}
+.main {
+  width: 680pt;
+  display: flex;
+  gap: 8pt;
+  margin-top: 6pt;
+}
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4pt;
+}
+.card {
+  background: #111827;
+  border-radius: 4pt;
+  padding: 5pt 8pt;
+}
+.card h3 {
+  font-size: 8pt;
+  margin: 0 0 3pt 0;
+  color: #7EE787;
+}
+.card p {
+  font-size: 6.5pt;
+  color: #C9D1D9;
+  margin: 0 0 2pt 0;
+  line-height: 1.2;
+}
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 6pt;
+}
+.card th {
+  text-align: left;
+  color: #58A6FF;
+  padding: 1pt 2pt;
+  border-bottom: 1pt solid #30363D;
+}
+.card td {
+  padding: 1pt 2pt;
+  color: #C9D1D9;
+  border-bottom: 1pt solid #21262D;
+}
+.card ul {
+  margin: 0;
+  padding-left: 8pt;
+  list-style: disc;
+}
+.card li {
+  font-size: 6pt;
+  color: #C9D1D9;
+  margin-bottom: 1pt;
+}
+.card li strong {
+  color: #E6EDF3;
+}
+.flow-box {
+  background: #1E3A5F;
+  border-radius: 3pt;
+  padding: 3pt 6pt;
+  margin-top: 2pt;
+}
+.flow-box p {
+  font-size: 6pt;
+  color: #79C0FF;
+  margin: 0;
+  text-align: center;
+}
+.arrow {
+  text-align: center;
+  color: #58A6FF;
+  font-size: 8pt;
+  margin: 1pt 0;
+}
+.highlight {
+  background: #1F3A5F;
+  border-left: 3pt solid #58A6FF;
+}
+.highlight p {
+  font-size: 6.5pt;
+  color: #E6EDF3;
+  margin: 0;
+  line-height: 1.2;
+}
+.footer {
+  width: 680pt;
+  margin-top: 4pt;
+  display: flex;
+  justify-content: space-between;
+  font-size: 5pt;
+  color: #6E7B94;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>PPTX Skill 实现逻辑解析</h1>
+  <p>Anthropic 官方文档处理技能的核心架构与工作流</p>
+</div>
+<div class="main">
+  <div class="col">
+    <div class="card">
+      <h3>技能定位</h3>
+      <p>PPTX Skill 是 Anthropic 官方提供的 PowerPoint 文档处理技能，支持创建、编辑、分析 .pptx 文件。</p>
+      <ul>
+        <li><strong>创建</strong>：从 HTML 生成全新演示文稿</li>
+        <li><strong>编辑</strong>：解包 OOXML，修改 XML 后重新打包</li>
+        <li><strong>分析</strong>：提取文本、缩略图、结构信息</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>核心工作流：HTML → PPTX</h3>
+      <div class="flow-box"><p>1. 设计 HTML 幻灯片 (720pt × 405pt)</p></div>
+      <p class="arrow">↓</p>
+      <div class="flow-box"><p>2. html2pptx.js 解析布局与样式</p></div>
+      <p class="arrow">↓</p>
+      <div class="flow-box"><p>3. Playwright 渲染计算元素位置</p></div>
+      <p class="arrow">↓</p>
+      <div class="flow-box"><p>4. PptxGenJS 生成 PPTX 文件</p></div>
+    </div>
+    <div class="card">
+      <h3>关键脚本</h3>
+      <table>
+        <tr><th>脚本</th><th>功能</th></tr>
+        <tr><td>html2pptx.js</td><td>HTML → PPTX 转换引擎</td></tr>
+        <tr><td>thumbnail.py</td><td>生成幻灯片缩略图网格</td></tr>
+        <tr><td>inventory.py</td><td>提取所有文本框位置与内容</td></tr>
+        <tr><td>replace.py</td><td>批量替换占位符文本</td></tr>
+        <tr><td>rearrange.py</td><td>复制、重排、删除幻灯片</td></tr>
+        <tr><td>unpack.py / pack.py</td><td>解包/打包 OOXML 结构</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <h3>OOXML 结构 (编辑模式)</h3>
+      <table>
+        <tr><th>路径</th><th>内容</th></tr>
+        <tr><td>ppt/presentation.xml</td><td>主元数据与幻灯片引用</td></tr>
+        <tr><td>ppt/slides/slide{N}.xml</td><td>单页幻灯片内容</td></tr>
+        <tr><td>ppt/notesSlides/</td><td>演讲者备注</td></tr>
+        <tr><td>ppt/slideLayouts/</td><td>版式模板</td></tr>
+        <tr><td>ppt/slideMasters/</td><td>母版模板</td></tr>
+        <tr><td>ppt/theme/</td><td>主题与配色方案</td></tr>
+        <tr><td>ppt/media/</td><td>图片与多媒体资源</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>HTML 支持的元素</h3>
+      <ul>
+        <li><strong>文本</strong>：p, h1-h6, ul, ol, li, b, i, u, span</li>
+        <li><strong>形状</strong>：div (background, border, border-radius, box-shadow)</li>
+        <li><strong>图片</strong>：img (需预渲染，不支持 CSS 渐变)</li>
+        <li><strong>占位符</strong>：class="placeholder" 预留图表区域</li>
+        <li><strong>布局</strong>：Flexbox 定位，margin 间距</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>依赖技术栈</h3>
+      <ul>
+        <li><strong>PptxGenJS</strong>：JavaScript PPTX 生成库</li>
+        <li><strong>Playwright</strong>：无头浏览器渲染 HTML</li>
+        <li><strong>Sharp</strong>：SVG/渐变预渲染为 PNG</li>
+        <li><strong>markitdown</strong>：PPTX 文本提取</li>
+        <li><strong>defusedxml</strong>：安全 XML 解析</li>
+        <li><strong>LibreOffice + Poppler</strong>：PDF/图片转换</li>
+      </ul>
+    </div>
+    <div class="card highlight">
+      <p>PPTX Skill 将"设计即代码"理念落地：用 HTML/CSS 描述视觉，由 AI 自动转换为标准 Office 格式，实现可版本控制、可复用的演示文稿工程化。</p>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <span>Anthropic Skills · pptx · Source-available</span>
+  <span>~/.claude/skills/pptx</span>
+</div>
+</body>
+</html>

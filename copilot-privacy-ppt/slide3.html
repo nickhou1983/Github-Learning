@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #1C2833;
+}
+.header {
+  background: #2E4053;
+  padding: 12pt 30pt;
+  display: flex; align-items: center; gap: 15pt;
+}
+.header-icon {
+  width: 35pt; height: 35pt;
+  background: #8E44AD;
+  border-radius: 8pt;
+  display: flex; align-items: center; justify-content: center;
+}
+.header h1 {
+  color: #FFFFFF;
+  font-size: 20pt;
+  margin: 0;
+}
+.content {
+  flex: 1;
+  padding: 10pt 25pt;
+  display: flex;
+  flex-direction: column;
+}
+.title-section {
+  margin-bottom: 8pt;
+}
+.title-section h2 {
+  color: #8E44AD;
+  font-size: 15pt;
+  margin: 0 0 4pt 0;
+}
+.title-section p {
+  color: #AAB7B8;
+  font-size: 9pt;
+  margin: 0;
+}
+.main-grid {
+  display: flex;
+  gap: 15pt;
+  flex: 1;
+}
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.card {
+  background: #2E4053;
+  border-radius: 8pt;
+  padding: 10pt;
+}
+.card-purple {
+  border-left: 4pt solid #8E44AD;
+}
+.card-green {
+  border-left: 4pt solid #27AE60;
+}
+.card-blue {
+  border-left: 4pt solid #3498DB;
+}
+.card h3 {
+  color: #FFFFFF;
+  font-size: 10pt;
+  margin: 0 0 6pt 0;
+}
+.card ul {
+  color: #AAB7B8;
+  font-size: 8pt;
+  margin: 0;
+  padding-left: 12pt;
+  line-height: 1.4;
+}
+.card li {
+  margin-bottom: 4pt;
+}
+.highlight-card {
+  background: #2C1F3D;
+  border-radius: 8pt;
+  padding: 10pt;
+  border: 1pt solid #8E44AD;
+}
+.highlight-card h3 {
+  color: #BB8FCE;
+  font-size: 10pt;
+  margin: 0 0 6pt 0;
+}
+.highlight-card ul {
+  color: #D2B4DE;
+  font-size: 8pt;
+  margin: 0;
+  padding-left: 12pt;
+  line-height: 1.4;
+}
+.highlight-card li {
+  margin-bottom: 4pt;
+}
+.footer {
+  background: #2E4053;
+  padding: 8pt 30pt;
+  display: flex;
+  justify-content: space-between;
+}
+.footer p {
+  color: #AAB7B8;
+  font-size: 9pt;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-icon">
+    <p style="color: #FFFFFF; font-size: 18pt; margin: 0;">⚙</p>
+  </div>
+  <h1>GitHub Copilot Agent模式 - 隐私安全机制</h1>
+</div>
+<div class="content">
+  <div class="title-section">
+    <h2>Agent Mode Privacy & Security</h2>
+    <p>自动化编码代理执行任务时的安全防护体系 (2024-2025)</p>
+  </div>
+  <div class="main-grid">
+    <div class="col">
+      <div class="card card-purple">
+        <h3>自动安全验证</h3>
+        <ul>
+          <li>CodeQL 自动检测代码漏洞</li>
+          <li>GitHub Advisory Database 依赖检查</li>
+          <li>Secret Scanning 密钥泄露检测</li>
+          <li>自动代码审查修复安全问题</li>
+        </ul>
+      </div>
+      <div class="card card-green">
+        <h3>人工审批机制</h3>
+        <ul>
+          <li>所有更改通过 Pull Request 提交</li>
+          <li>需人工审核批准后才能合并</li>
+          <li>分支保护规则强制执行</li>
+          <li>异步执行确保完全可控</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card card-blue">
+        <h3>隔离与权限控制</h3>
+        <ul>
+          <li>沙盒化 GitHub Actions 环境执行</li>
+          <li>最小权限原则限制 Agent 访问</li>
+          <li>严格出口流量控制</li>
+          <li>完整审计日志追踪</li>
+        </ul>
+      </div>
+      <div class="card card-purple">
+        <h3>数据保护</h3>
+        <ul>
+          <li>Business/Enterprise 代码不用于训练</li>
+          <li>提示和补全不被持久保留</li>
+          <li>第三方模型同样不使用客户数据</li>
+          <li>SOC 1 Type 2+ 合规认证</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col">
+      <div class="highlight-card">
+        <h3>已知风险与缓解措施</h3>
+        <ul>
+          <li>Rules File Backdoor 攻击: 审查配置文件</li>
+          <li>供应链风险: 验证依赖来源</li>
+          <li>密钥泄露: 启用 Secret Scanning</li>
+          <li>不安全建议: 人工代码审查</li>
+          <li>权限过度: 定期审计 Agent 权限</li>
+        </ul>
+      </div>
+      <div class="card card-green">
+        <h3>企业最佳实践</h3>
+        <ul>
+          <li>实施 "Safe Mode" 安全框架</li>
+          <li>配置环境隔离与沙盒</li>
+          <li>启用所有安全扫描功能</li>
+          <li>培训开发者安全使用</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <p>来源: GitHub Docs | GitHub Blog | Pillar Security Research</p>
+  <p>3/3</p>
+</div>
+</body>
+</html>

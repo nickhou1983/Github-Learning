@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工具调用与权限控制</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .slide {
+            width: 1200px;
+            height: 675px;
+            padding: 40px 50px;
+            position: relative;
+        }
+        h2 {
+            font-size: 44px;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .main-content {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 30px;
+            height: calc(100% - 90px);
+        }
+        .tool-flow {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 16px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .flow-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #00d4ff;
+        }
+        .flow-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        .step-number {
+            width: 28px;
+            height: 28px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .step-content {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 12px 15px;
+            border-radius: 10px;
+        }
+        .step-label {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: rgba(255, 255, 255, 0.95);
+        }
+        .step-detail {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.4;
+        }
+        .step-method {
+            display: inline-block;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 11px;
+            background: rgba(0, 212, 255, 0.2);
+            color: #00d4ff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-top: 5px;
+        }
+        .tool-kinds {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #a78bfa;
+        }
+        .kind-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .kind-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            font-size: 13px;
+        }
+        .kind-icon {
+            font-size: 18px;
+        }
+        .status-section {
+            margin-top: 15px;
+        }
+        .status-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            margin-bottom: 8px;
+            font-size: 13px;
+        }
+        .status-badge {
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+        .status-pending { background: rgba(255, 193, 7, 0.3); color: #ffc107; }
+        .status-progress { background: rgba(0, 212, 255, 0.3); color: #00d4ff; }
+        .status-succeeded { background: rgba(34, 197, 94, 0.3); color: #22c55e; }
+        .status-failed { background: rgba(239, 68, 68, 0.3); color: #ef4444; }
+        
+        .permission-box {
+            margin-top: 15px;
+            padding: 15px;
+            background: linear-gradient(135deg, rgba(255, 165, 0, 0.1), rgba(255, 165, 0, 0.02));
+            border: 1px solid rgba(255, 165, 0, 0.3);
+            border-radius: 12px;
+        }
+        .permission-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #ffa500;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .permission-outcomes {
+            display: flex;
+            gap: 10px;
+        }
+        .outcome {
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 12px;
+        }
+        .outcome-granted { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
+        .outcome-denied { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+        .outcome-cancelled { background: rgba(156, 163, 175, 0.2); color: #9ca3af; }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h2>🛠️ 工具调用与权限控制</h2>
+        
+        <div class="main-content">
+            <div class="tool-flow">
+                <div class="flow-title">📋 工具调用流程</div>
+                
+                <div class="flow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <div class="step-label">Agent 报告工具调用</div>
+                        <div class="step-detail">LLM 请求执行工具，Agent 通知 Client</div>
+                        <div class="step-method">session/update → tool_call</div>
+                    </div>
+                </div>
+                
+                <div class="flow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <div class="step-label">请求执行权限 (可选)</div>
+                        <div class="step-detail">Agent 向用户请求执行敏感操作的权限</div>
+                        <div class="step-method">session/request_permission</div>
+                    </div>
+                </div>
+                
+                <div class="flow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <div class="step-label">用户授权响应</div>
+                        <div class="step-detail">用户决定是否允许执行该操作</div>
+                        <div class="step-method">granted / denied / cancelled</div>
+                    </div>
+                </div>
+                
+                <div class="flow-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <div class="step-label">执行并报告进度</div>
+                        <div class="step-detail">Agent 执行工具并实时报告状态</div>
+                        <div class="step-method">session/update → tool_call_update</div>
+                    </div>
+                </div>
+                
+                <div class="flow-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <div class="step-label">返回结果</div>
+                        <div class="step-detail">工具执行完成，结果发送回 LLM 继续处理</div>
+                        <div class="step-method">status: succeeded / failed</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tool-kinds">
+                <div>
+                    <div class="section-title">🏷️ 工具类型 (kind)</div>
+                    <div class="kind-grid">
+                        <div class="kind-item"><span class="kind-icon">📖</span> read</div>
+                        <div class="kind-item"><span class="kind-icon">✏️</span> edit</div>
+                        <div class="kind-item"><span class="kind-icon">🗑️</span> delete</div>
+                        <div class="kind-item"><span class="kind-icon">🔍</span> search</div>
+                        <div class="kind-item"><span class="kind-icon">▶️</span> execute</div>
+                        <div class="kind-item"><span class="kind-icon">🧠</span> think</div>
+                        <div class="kind-item"><span class="kind-icon">🌐</span> fetch</div>
+                        <div class="kind-item"><span class="kind-icon">📦</span> other</div>
+                    </div>
+                </div>
+                
+                <div class="status-section">
+                    <div class="section-title">📊 执行状态</div>
+                    <div class="status-item">
+                        <span class="status-badge status-pending">pending</span>
+                        <span>等待执行</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-badge status-progress">in_progress</span>
+                        <span>正在执行</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-badge status-succeeded">succeeded</span>
+                        <span>执行成功</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-badge status-failed">failed</span>
+                        <span>执行失败</span>
+                    </div>
+                </div>
+                
+                <div class="permission-box">
+                    <div class="permission-title">
+                        <span>🔐</span>
+                        <span>权限响应结果</span>
+                    </div>
+                    <div class="permission-outcomes">
+                        <div class="outcome outcome-granted">✅ granted</div>
+                        <div class="outcome outcome-denied">❌ denied</div>
+                        <div class="outcome outcome-cancelled">⏹️ cancelled</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

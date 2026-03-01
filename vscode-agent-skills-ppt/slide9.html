@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #181B24; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header-bar {
+  background: #40695B; padding: 12pt 40pt; margin: 0;
+}
+.header-bar h1 {
+  color: #FFFFFF; font-size: 22pt; margin: 0;
+}
+.content {
+  padding: 12pt 40pt;
+}
+h2 {
+  color: #B165FB; font-size: 14pt; margin: 0 0 10pt 0;
+}
+.repo-grid {
+  display: flex; gap: 15pt; margin-bottom: 12pt;
+}
+.repo-card {
+  flex: 1; background: #252836; padding: 12pt; border-radius: 6pt;
+  border-bottom: 2pt solid #B165FB;
+}
+.repo-card h3 {
+  color: #FFFFFF; font-size: 12pt; margin: 0 0 5pt 0;
+}
+.repo-card p {
+  color: #AAAAAA; font-size: 10pt; margin: 0 0 5pt 0;
+  line-height: 1.3;
+}
+.repo-url {
+  color: #40695B; font-size: 10pt; font-family: Courier New, monospace;
+}
+.steps-box {
+  background: #1A1F2E; padding: 10pt; border-radius: 6pt;
+}
+.steps-box p {
+  color: #DDDDDD; font-size: 11pt; margin: 0 0 5pt 0;
+}
+</style>
+</head>
+<body>
+<div class="header-bar">
+  <h1>使用共享技能</h1>
+</div>
+<div class="content">
+  <h2>社区技能库</h2>
+  <div class="repo-grid">
+    <div class="repo-card">
+      <h3>📚 awesome-copilot</h3>
+      <p>社区精选的技能、自定义代理、指令和提示词集合</p>
+      <p class="repo-url">github/awesome-copilot</p>
+    </div>
+    <div class="repo-card">
+      <h3>🔧 anthropics/skills</h3>
+      <p>参考技能实现，提供最佳实践示例</p>
+      <p class="repo-url">anthropics/skills</p>
+    </div>
+  </div>
+  <h2>使用步骤</h2>
+  <div class="steps-box">
+    <p>1️⃣ 浏览仓库中的可用技能 → 2️⃣ 复制到 .github/skills/ 文件夹</p>
+    <p>3️⃣ 根据需要自定义 SKILL.md → 4️⃣ 安全审查后开始使用</p>
+  </div>
+</div>
+</body>
+</html>

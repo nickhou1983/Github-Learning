@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #1C2833; padding: 20pt 35pt; display: flex; align-items: center;
+}
+.header-bar {
+  width: 6pt; height: 30pt; background: #BF9A4A; margin-right: 15pt;
+}
+h1 {
+  color: #ffffff; font-size: 26pt; margin: 0;
+}
+.content {
+  padding: 25pt 35pt; display: flex; gap: 25pt; flex: 1;
+}
+.column {
+  flex: 1; background: #ffffff; border-radius: 8pt; padding: 20pt;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+.column-title {
+  color: #1C2833; font-size: 16pt; font-weight: bold; margin: 0 0 15pt 0;
+}
+.title-line {
+  height: 3pt; background: #BF9A4A; margin-bottom: 15pt;
+}
+.step {
+  color: #2E4053; font-size: 11pt; margin: 0 0 12pt 0; line-height: 1.4;
+}
+.vs-badge {
+  margin-top: 15pt; text-align: center;
+}
+.vs-badge-inner {
+  background: #1C2833; padding: 8pt 15pt; border-radius: 20pt;
+}
+.badge-text {
+  color: #BF9A4A; font-size: 12pt; font-weight: bold; margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-bar"></div>
+  <h1>许可管理方案对比</h1>
+</div>
+<div class="content">
+  <div class="column">
+    <p class="column-title">方案一：单Enterprise模式</p>
+    <div class="title-line"></div>
+    <p class="step"><b>1.</b> 企业管理员维护单个 GitHub Enterprise</p>
+    <p class="step"><b>2.</b> Azure AD 账户同步到 Enterprise People</p>
+    <p class="step"><b>3.</b> 创建多个组织，分配独立管理员</p>
+    <p class="step"><b>4.</b> 管理员将用户添加到组织并分配许可</p>
+    <div class="vs-badge">
+      <div class="vs-badge-inner"><p class="badge-text">✓ 集中管理 | 统一治理</p></div>
+    </div>
+  </div>
+  <div class="column">
+    <p class="column-title">方案二：多Enterprise模式</p>
+    <div class="title-line"></div>
+    <p class="step"><b>1.</b> 创建多个 GitHub Enterprise</p>
+    <p class="step"><b>2.</b> 每个 Enterprise 由独立管理员负责</p>
+    <p class="step"><b>3.</b> Azure AD 分别同步到不同 Enterprise</p>
+    <p class="step"><b>4.</b> 各组织管理员独立分配许可</p>
+    <div class="vs-badge">
+      <div class="vs-badge-inner"><p class="badge-text">✓ 完全隔离 | 独立计费</p></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

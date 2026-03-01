@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F6F8FA; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #8250DF; padding: 20pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 24pt; margin: 0; font-weight: bold; }
+.content { padding: 18pt 40pt; flex: 1; }
+.desc { color: #24292F; font-size: 13pt; line-height: 1.4; margin-bottom: 12pt; }
+.conclusion-grid { display: flex; flex-wrap: wrap; gap: 10pt; }
+.conclusion-box { background: white; padding: 10pt 14pt; border-radius: 6pt; width: 145pt; }
+.conclusion-name { font-family: Courier New, monospace; font-size: 10pt; font-weight: bold; margin-bottom: 4pt; }
+.conclusion-desc { color: #57606A; font-size: 9pt; line-height: 1.2; }
+.success { color: #238636; }
+.failure { color: #CF222E; }
+.neutral { color: #57606A; }
+.warning { color: #BF8700; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">检查结论 (Conclusions)</h1>
+</div>
+<div class="content">
+  <p class="desc">当检查状态为 completed 时，会有一个结论来描述检查的最终结果。</p>
+  <div class="conclusion-grid">
+    <div class="conclusion-box">
+      <p class="conclusion-name success">success</p>
+      <p class="conclusion-desc">检查成功完成</p>
+    </div>
+    <div class="conclusion-box">
+      <p class="conclusion-name failure">failure</p>
+      <p class="conclusion-desc">检查失败</p>
+    </div>
+    <div class="conclusion-box">
+      <p class="conclusion-name neutral">neutral</p>
+      <p class="conclusion-desc">中性结果，视为成功</p>
+    </div>
+    <div class="conclusion-box">
+      <p class="conclusion-name neutral">skipped</p>
+      <p class="conclusion-desc">检查被跳过，视为成功</p>
+    </div>
+    <div class="conclusion-box">
+      <p class="conclusion-name warning">cancelled</p>
+      <p class="conclusion-desc">检查被取消</p>
+    </div>
+    <div class="conclusion-box">
+      <p class="conclusion-name failure">timed_out</p>
+      <p class="conclusion-desc">检查超时</p>
+    </div>
+    <div class="conclusion-box">
+      <p class="conclusion-name warning">action_required</p>
+      <p class="conclusion-desc">需要采取操作</p>
+    </div>
+    <div class="conclusion-box">
+      <p class="conclusion-name neutral">stale</p>
+      <p class="conclusion-desc">因耗时过长被标记过期</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

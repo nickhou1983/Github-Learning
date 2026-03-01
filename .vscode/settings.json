@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd /Users/qifenghou/Codes/Github-Learning/protected-branches-ppt && node create-ppt\\.js$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

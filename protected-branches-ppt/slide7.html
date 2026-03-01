@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #E67E22; padding: 25pt 40pt; }
+.header-title { color: #F4F6F6; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; }
+.description { color: #2E4053; font-size: 14pt; line-height: 1.5; margin-bottom: 20pt; }
+.benefits { display: flex; gap: 20pt; }
+.benefit { flex: 1; background: white; padding: 15pt; border-radius: 6pt; border-bottom: 3pt solid #E67E22; }
+.benefit-title { color: #1C2833; font-size: 14pt; font-weight: bold; margin-bottom: 8pt; }
+.benefit-text { color: #2E4053; font-size: 12pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">4. 合并队列 (Merge Queue)</h1>
+</div>
+<div class="content">
+  <p class="description">合并队列通过自动化 Pull Request 合并来提高开发效率，确保分支永远不会被不兼容的更改破坏。特别适用于每天有大量 PR 需要合并的繁忙分支。</p>
+  <div class="benefits">
+    <div class="benefit">
+      <h3 class="benefit-title">自动排队</h3>
+      <p class="benefit-text">PR 通过所有检查后可被添加到队列，自动按顺序合并</p>
+    </div>
+    <div class="benefit">
+      <h3 class="benefit-title">验证兼容性</h3>
+      <p class="benefit-text">确保 PR 更改在应用到最新版本时仍能通过所有状态检查</p>
+    </div>
+    <div class="benefit">
+      <h3 class="benefit-title">减少冲突</h3>
+      <p class="benefit-text">自动处理队列中 PR 之间的潜在冲突</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

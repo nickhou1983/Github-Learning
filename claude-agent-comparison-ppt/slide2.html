@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #D96932;
+  padding: 15pt 40pt;
+}
+.header h1 {
+  color: #FFFFFF;
+  font-size: 24pt;
+  margin: 0;
+  font-weight: bold;
+}
+.content {
+  flex: 1;
+  padding: 20pt 40pt;
+  display: flex;
+  gap: 25pt;
+}
+.left-col {
+  flex: 1;
+}
+.right-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.intro-text {
+  color: #FFFFFF;
+  font-size: 12pt;
+  line-height: 1.5;
+  margin: 0 0 15pt 0;
+}
+.feature-box {
+  background: #161B22;
+  border-radius: 6pt;
+  padding: 12pt;
+  border-left: 3pt solid #D96932;
+}
+.feature-title {
+  color: #D96932;
+  font-size: 12pt;
+  margin: 0 0 6pt 0;
+  font-weight: bold;
+}
+.feature-list {
+  color: #AAB7B8;
+  font-size: 10pt;
+  margin: 0;
+  padding-left: 15pt;
+  line-height: 1.4;
+}
+.feature-list li {
+  margin-bottom: 3pt;
+}
+.small-box {
+  background: #161B22;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+  border-left: 3pt solid #D96932;
+}
+.small-box h3 {
+  color: #D96932;
+  font-size: 11pt;
+  margin: 0 0 4pt 0;
+}
+.small-box p {
+  color: #AAB7B8;
+  font-size: 10pt;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Claude Agent (VS Code) 概述</h1>
+</div>
+<div class="content">
+  <div class="left-col">
+    <p class="intro-text">Claude Agent 是集成在 VS Code 中的第三方代理，基于 Anthropic Claude Agent SDK 构建，可自主规划、执行和迭代编码任务。</p>
+    <div class="feature-box">
+      <p class="feature-title">核心特性</p>
+      <ul class="feature-list">
+        <li>自主编码代理能力</li>
+        <li>深度 VS Code 编辑器集成</li>
+        <li>支持本地和云端会话</li>
+        <li>通过 GitHub Copilot 订阅认证</li>
+      </ul>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="small-box">
+      <h3>运行环境</h3>
+      <p>VS Code 编辑器图形化聊天界面</p>
+    </div>
+    <div class="small-box">
+      <h3>启动方式</h3>
+      <p>Chat 视图 → 选择 Claude 会话类型</p>
+    </div>
+    <div class="small-box">
+      <h3>计费方式</h3>
+      <p>通过 GitHub Copilot 统一订阅计费</p>
+    </div>
+    <div class="small-box">
+      <h3>适用场景</h3>
+      <p>日常开发、团队协作、图形化操作</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

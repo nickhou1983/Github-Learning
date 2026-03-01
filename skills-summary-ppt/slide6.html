@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PPTX Skill SKILL.md 深度解析</title>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.header {
+  width: 680pt;
+  text-align: center;
+  margin-top: 6pt;
+}
+.header h1 {
+  font-size: 18pt;
+  margin: 0;
+  color: #58A6FF;
+}
+.header p {
+  font-size: 8pt;
+  color: #A9B1C3;
+  margin: 2pt 0 0 0;
+}
+.main {
+  width: 680pt;
+  display: flex;
+  gap: 8pt;
+  margin-top: 6pt;
+}
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4pt;
+}
+.card {
+  background: #111827;
+  border-radius: 4pt;
+  padding: 5pt 8pt;
+}
+.card h3 {
+  font-size: 8pt;
+  margin: 0 0 3pt 0;
+  color: #7EE787;
+}
+.card table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 5.5pt;
+}
+.card th {
+  text-align: left;
+  color: #58A6FF;
+  padding: 1pt 2pt;
+  border-bottom: 1pt solid #30363D;
+}
+.card td {
+  padding: 1pt 2pt;
+  color: #C9D1D9;
+  border-bottom: 1pt solid #21262D;
+}
+.card ul {
+  margin: 0;
+  padding-left: 8pt;
+  list-style: disc;
+}
+.card li {
+  font-size: 5.5pt;
+  color: #C9D1D9;
+  margin-bottom: 1pt;
+}
+.card li strong {
+  color: #E6EDF3;
+}
+.flow {
+  display: flex;
+  gap: 3pt;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.flow-step {
+  background: #1E3A5F;
+  border-radius: 3pt;
+  padding: 2pt 5pt;
+  font-size: 5.5pt;
+  color: #79C0FF;
+}
+.flow-arrow {
+  color: #58A6FF;
+  font-size: 8pt;
+}
+.highlight {
+  background: #1F3A5F;
+  border-left: 3pt solid #58A6FF;
+}
+.highlight p {
+  font-size: 6.5pt;
+  color: #E6EDF3;
+  margin: 0;
+  line-height: 1.2;
+}
+.footer {
+  width: 680pt;
+  margin-top: 4pt;
+  display: flex;
+  justify-content: space-between;
+  font-size: 5pt;
+  color: #6E7B94;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>PPTX Skill 的 SKILL.md 深度解析</h1>
+  <p>~484 行指令文件的结构、工作流与设计亮点</p>
+</div>
+<div class="main">
+  <div class="col">
+    <div class="card">
+      <h3>文件结构 (484 行)</h3>
+      <table>
+        <tr><th>章节</th><th>内容</th></tr>
+        <tr><td>Frontmatter</td><td>name / description / license 元数据</td></tr>
+        <tr><td>Reading</td><td>markitdown 文本提取 + OOXML 解包分析</td></tr>
+        <tr><td>Creating (无模板)</td><td>html2pptx 工作流 + 18 套配色方案</td></tr>
+        <tr><td>Editing</td><td>unpack → 编辑 XML → validate → pack</td></tr>
+        <tr><td>Creating (有模板)</td><td>7 步模板复用流程</td></tr>
+        <tr><td>Utilities</td><td>thumbnail / image export / dependencies</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>三种核心工作流</h3>
+      <table>
+        <tr><th>场景</th><th>方法</th><th>关键步骤</th></tr>
+        <tr><td>从零创建</td><td>html2pptx</td><td>HTML → Playwright → PptxGenJS</td></tr>
+        <tr><td>编辑现有</td><td>OOXML</td><td>unpack → edit XML → pack</td></tr>
+        <tr><td>基于模板</td><td>Template</td><td>inventory → rearrange → replace</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>html2pptx 链路</h3>
+      <div class="flow">
+        <span class="flow-step">1. 读 html2pptx.md</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">2. 编写 HTML (720×405pt)</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">3. JS 调用 html2pptx()</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">4. 缩略图验证</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>内置设计资产</h3>
+      <ul>
+        <li><strong>18 套配色</strong>：Classic Blue / Teal&Coral / Black&Gold / Retro Rainbow…</li>
+        <li><strong>几何图案</strong>：对角分隔、非对称列宽、旋转标题</li>
+        <li><strong>边框处理</strong>：单侧粗边框、L 形、下划线装饰</li>
+        <li><strong>排版手法</strong>：极端尺寸对比、全大写、等宽字体</li>
+        <li><strong>背景处理</strong>：色块分割、渐变填充、负空间</li>
+      </ul>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <h3>OOXML 关键路径</h3>
+      <table>
+        <tr><th>路径</th><th>内容</th></tr>
+        <tr><td>ppt/presentation.xml</td><td>主元数据、幻灯片引用</td></tr>
+        <tr><td>ppt/slides/slide{N}.xml</td><td>单页内容</td></tr>
+        <tr><td>ppt/notesSlides/</td><td>演讲者备注</td></tr>
+        <tr><td>ppt/slideLayouts/</td><td>版式模板</td></tr>
+        <tr><td>ppt/slideMasters/</td><td>母版</td></tr>
+        <tr><td>ppt/theme/theme1.xml</td><td>配色 + 字体方案</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>模板复用 7 步流程</h3>
+      <div class="flow">
+        <span class="flow-step">markitdown</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">thumbnail</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">inventory</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">outline</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">rearrange</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">replace</span>
+        <span class="flow-arrow">→</span>
+        <span class="flow-step">output</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>关键脚本</h3>
+      <table>
+        <tr><th>脚本</th><th>功能</th></tr>
+        <tr><td>html2pptx.js</td><td>HTML → PPTX 转换引擎</td></tr>
+        <tr><td>thumbnail.py</td><td>生成缩略图网格</td></tr>
+        <tr><td>inventory.py</td><td>提取文本框位置与内容</td></tr>
+        <tr><td>replace.py</td><td>批量替换占位符文本</td></tr>
+        <tr><td>rearrange.py</td><td>复制/重排/删除幻灯片</td></tr>
+        <tr><td>unpack/pack.py</td><td>OOXML 解包/打包</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>依赖技术栈</h3>
+      <ul>
+        <li><strong>PptxGenJS</strong>：PPTX 生成</li>
+        <li><strong>Playwright</strong>：无头浏览器渲染</li>
+        <li><strong>Sharp</strong>：SVG/渐变预渲染 PNG</li>
+        <li><strong>markitdown</strong>：文本提取</li>
+        <li><strong>LibreOffice + Poppler</strong>：PDF/图片转换</li>
+      </ul>
+    </div>
+    <div class="card highlight">
+      <p>SKILL.md 是 AI 的"操作手册"：不仅定义能力边界，还内置设计品味（18 套配色 + 视觉规范），让 AI 产出既符合格式又有美感。</p>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <span>Anthropic Skills · pptx/SKILL.md · 484 lines</span>
+  <span>~/.claude/skills/pptx</span>
+</div>
+</body>
+</html>

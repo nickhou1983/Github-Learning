@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #FFFFFF;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1C2833;
+  padding: 18pt 30pt;
+}
+.header-title {
+  color: #FFFFFF;
+  font-size: 22pt;
+  font-weight: bold;
+  margin: 0;
+}
+.content {
+  display: flex;
+  flex-direction: row;
+  padding: 12pt 30pt;
+  gap: 25pt;
+  flex: 1;
+}
+.left-col {
+  flex: 1;
+}
+.right-col {
+  flex: 1;
+}
+.model-card {
+  border-radius: 8pt;
+  padding: 12pt;
+  margin-bottom: 10pt;
+}
+.openai-card {
+  background: #E8F6F6;
+  border-left: 6pt solid #5EA8A7;
+}
+.anthropic-card {
+  background: #FFEBEB;
+  border-left: 6pt solid #FE4447;
+}
+.model-label {
+  font-size: 10pt;
+  color: #666666;
+  margin: 0 0 5pt 0;
+  text-transform: uppercase;
+  letter-spacing: 1pt;
+}
+.model-name {
+  font-size: 16pt;
+  font-weight: bold;
+  color: #1C2833;
+  margin: 0 0 10pt 0;
+}
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5pt;
+}
+.spec-label {
+  font-size: 10pt;
+  color: #666666;
+  margin: 0;
+}
+.spec-value {
+  font-size: 10pt;
+  color: #1C2833;
+  font-weight: bold;
+  margin: 0;
+}
+.comparison-table {
+  background: #F4F6F6;
+  border-radius: 8pt;
+  padding: 12pt;
+}
+.table-title {
+  font-size: 11pt;
+  font-weight: bold;
+  color: #1C2833;
+  margin: 0 0 8pt 0;
+}
+.table-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6pt 0;
+  border-bottom: 1pt solid #E0E0E0;
+}
+.table-row-last {
+  display: flex;
+  justify-content: space-between;
+  padding: 6pt 0;
+}
+.row-label {
+  font-size: 10pt;
+  color: #666666;
+  margin: 0;
+}
+.row-openai {
+  font-size: 10pt;
+  color: #277884;
+  font-weight: bold;
+  margin: 0;
+}
+.row-anthropic {
+  font-size: 10pt;
+  color: #FE4447;
+  font-weight: bold;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-title">模型基础信息对比</p>
+</div>
+<div class="content">
+  <div class="left-col">
+    <div class="model-card openai-card">
+      <p class="model-label">OpenAI</p>
+      <p class="model-name">GPT-5.2 Codex (xhigh)</p>
+      <div class="spec-row">
+        <p class="spec-label">发布时间</p>
+        <p class="spec-value">2025年12月</p>
+      </div>
+      <div class="spec-row">
+        <p class="spec-label">上下文窗口</p>
+        <p class="spec-value">400K tokens</p>
+      </div>
+      <div class="spec-row">
+        <p class="spec-label">图像输入</p>
+        <p class="spec-value">支持</p>
+      </div>
+      <div class="spec-row">
+        <p class="spec-label">开源权重</p>
+        <p class="spec-value">否 (闭源)</p>
+      </div>
+    </div>
+    <div class="model-card anthropic-card">
+      <p class="model-label">Anthropic</p>
+      <p class="model-name">Claude Opus 4.5 (Reasoning)</p>
+      <div class="spec-row">
+        <p class="spec-label">发布时间</p>
+        <p class="spec-value">2025年11月</p>
+      </div>
+      <div class="spec-row">
+        <p class="spec-label">上下文窗口</p>
+        <p class="spec-value">200K tokens</p>
+      </div>
+      <div class="spec-row">
+        <p class="spec-label">图像输入</p>
+        <p class="spec-value">支持</p>
+      </div>
+      <div class="spec-row">
+        <p class="spec-label">开源权重</p>
+        <p class="spec-value">否 (闭源)</p>
+      </div>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="comparison-table">
+      <p class="table-title">关键指标速览</p>
+      <div class="table-row">
+        <p class="row-label">智能指数</p>
+        <p class="row-openai">49</p>
+        <p class="row-anthropic">50</p>
+      </div>
+      <div class="table-row">
+        <p class="row-label">输出速度 (tokens/s)</p>
+        <p class="row-openai">137</p>
+        <p class="row-anthropic">84</p>
+      </div>
+      <div class="table-row">
+        <p class="row-label">价格 ($/1M tokens)</p>
+        <p class="row-openai">$4.80</p>
+        <p class="row-anthropic">$10.00</p>
+      </div>
+      <div class="table-row">
+        <p class="row-label">端到端响应时间</p>
+        <p class="row-openai">28.2s</p>
+        <p class="row-anthropic">31.5s</p>
+      </div>
+      <div class="table-row-last">
+        <p class="row-label">首Token延迟</p>
+        <p class="row-openai">24.5s</p>
+        <p class="row-anthropic">25.5s</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

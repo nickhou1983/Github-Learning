@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.top-bar { background: #00C9A7; height: 6pt; width: 100%; }
+.main {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  flex: 1; padding: 40pt;
+}
+h1 {
+  color: #FFFFFF; font-size: 28pt; margin: 0 0 20pt 0; text-align: center;
+}
+.summary-row { display: flex; gap: 20pt; margin-bottom: 20pt; }
+.summary-card {
+  background: #161B22; border: 1pt solid rgba(255,255,255,0.08);
+  border-radius: 8pt; padding: 14pt 18pt; width: 180pt; text-align: center;
+}
+.summary-card p { color: #C9D1D9; font-size: 9pt; margin: 0 0 3pt 0; }
+.card-num { color: #00C9A7; font-size: 20pt; margin: 0 0 4pt 0; text-align: center; }
+.card-label { color: #8B949E; font-size: 8pt; margin: 0; text-align: center; }
+.bottom-text { color: #484F58; font-size: 9pt; margin: 0; text-align: center; }
+.highlight-text { color: #00C9A7; font-size: 11pt; margin: 0 0 8pt 0; text-align: center; }
+</style>
+</head>
+<body>
+<div class="top-bar"></div>
+<div class="main">
+  <h1>总结与要点</h1>
+  <p class="highlight-text">两款 AI Coding Agent 各有所长，按需选择</p>
+  <div class="summary-row">
+    <div class="summary-card">
+      <p class="card-num">3</p>
+      <p class="card-label">Claude Code 扩展层</p>
+      <p>Skills + Hooks + Plugins</p>
+    </div>
+    <div class="summary-card">
+      <p class="card-num">2</p>
+      <p class="card-label">Claude Code 多代理层</p>
+      <p>Subagents + Agent Teams</p>
+    </div>
+    <div class="summary-card">
+      <p class="card-num">1</p>
+      <p class="card-label">Codex CLI 多代理层</p>
+      <p>单层扇出并行模式</p>
+    </div>
+  </div>
+  <div class="summary-row">
+    <div class="summary-card">
+      <p class="card-num">$17</p>
+      <p class="card-label">最低入门</p>
+      <p>Claude Pro 年付</p>
+    </div>
+    <div class="summary-card">
+      <p class="card-num">$30</p>
+      <p class="card-label">最低团队入门</p>
+      <p>Codex Business/人/月</p>
+    </div>
+    <div class="summary-card">
+      <p class="card-num">$200</p>
+      <p class="card-label">高端对齐价位</p>
+      <p>Claude Max 20x = Codex Pro</p>
+    </div>
+  </div>
+  <p class="bottom-text">数据来源：claude.com · developers.openai.com · 2026年2月</p>
+</div>
+</body>
+</html>

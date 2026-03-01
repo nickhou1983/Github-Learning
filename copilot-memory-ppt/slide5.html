@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #B165FB; padding: 20pt 40pt;
+}
+h1 { color: #ffffff; font-size: 28pt; margin: 0; }
+.content {
+  padding: 25pt 40pt; flex: 1; display: flex; gap: 40pt;
+}
+.left { flex: 1; }
+.right { flex: 1; }
+h2 { color: #40695B; font-size: 18pt; margin: 0 0 15pt 0; }
+ul { color: #ffffff; font-size: 13pt; margin: 0; padding-left: 18pt; }
+li { margin-bottom: 12pt; line-height: 1.4; }
+.note {
+  background: #2a2f3a; padding: 15pt; border-radius: 6pt; margin-top: 15pt;
+}
+.note p { color: #aaaaaa; font-size: 11pt; margin: 0; font-style: italic; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Where It's Used & Availability</h1>
+</div>
+<div class="content">
+  <div class="left">
+    <h2>Current Usage</h2>
+    <ul>
+      <li>Copilot Coding Agent on pull requests</li>
+      <li>Copilot Code Review on GitHub website</li>
+      <li>Copilot CLI</li>
+    </ul>
+    <div class="note">
+      <p>Note: Feature is in public preview. Agentic memory will extend to other Copilot features in future releases.</p>
+    </div>
+  </div>
+  <div class="right">
+    <h2>Who Can Use It</h2>
+    <ul>
+      <li><b>Enterprise/Organization:</b> Copilot Enterprise or Business plan</li>
+      <li><b>Individual:</b> Copilot Pro or Pro+ plan</li>
+    </ul>
+    <h2 style="margin-top: 25pt;">Enabling Memory</h2>
+    <ul>
+      <li>Off by default — enable in settings</li>
+      <li>Granted to users, not repositories</li>
+      <li>Repository owners can review/delete memories</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>

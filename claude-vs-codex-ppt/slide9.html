@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 18pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 { color: #FFFFFF; font-size: 20pt; margin: 0; }
+.header-num { color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0; }
+.content {
+  flex: 1; padding: 14pt 28pt 10pt 28pt; display: flex; flex-direction: column; gap: 10pt;
+}
+.subtitle { color: #8B949E; font-size: 10pt; margin: 0 0 6pt 0; }
+.row-cards { display: flex; gap: 14pt; }
+.card {
+  flex: 1; background: #161B22; border: 1pt solid rgba(255,255,255,0.08);
+  border-radius: 8pt; padding: 12pt 14pt;
+}
+.card-accent {
+  flex: 1; background: rgba(0,201,167,0.06); border: 1pt solid rgba(0,201,167,0.25);
+  border-radius: 8pt; padding: 12pt 14pt;
+}
+.card-title { color: #FFFFFF; font-size: 10pt; margin: 0 0 6pt 0; }
+.card p { color: #C9D1D9; font-size: 8.5pt; margin: 0 0 3pt 0; line-height: 1.35; }
+.card-accent p { color: #C9D1D9; font-size: 8.5pt; margin: 0 0 3pt 0; line-height: 1.35; }
+.highlight { color: #58A6FF; font-size: 8.5pt; margin: 0; }
+.metric-row { display: flex; gap: 14pt; margin-bottom: 6pt; }
+.metric-box {
+  flex: 1; background: #161B22; border: 1pt solid rgba(255,255,255,0.08);
+  border-radius: 6pt; padding: 8pt 12pt; text-align: center;
+}
+.metric-value { color: #00C9A7; font-size: 18pt; margin: 0; }
+.metric-label { color: #8B949E; font-size: 8pt; margin: 2pt 0 0 0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">08</p>
+  <h2>成本优化与计费差异</h2>
+</div>
+<div class="content">
+  <div class="metric-row">
+    <div class="metric-box">
+      <p class="metric-value">~$6</p>
+      <p class="metric-label">Claude Code API 日均成本/开发者</p>
+    </div>
+    <div class="metric-box">
+      <p class="metric-value">4x</p>
+      <p class="metric-label">Codex Mini 模型用量倍率</p>
+    </div>
+    <div class="metric-box">
+      <p class="metric-value">~5 / ~25</p>
+      <p class="metric-label">Codex Credits 本地/云端 每条消息</p>
+    </div>
+  </div>
+  <div class="row-cards">
+    <div class="card-accent">
+      <p class="card-title"><b>Claude Code 成本优化</b></p>
+      <p>Haiku 低成本子代理（探索推荐）</p>
+      <p>Prompt Caching 自动降费</p>
+      <p>上下文压缩 /compact 减少 token</p>
+      <p>--max-budget-usd 运行预算控制</p>
+      <p>子代理隔离上下文，仅返回摘要</p>
+      <p class="highlight">支持 Bedrock / Vertex / Foundry 多云账单</p>
+    </div>
+    <div class="card">
+      <p class="card-title"><b>Codex CLI 成本优化</b></p>
+      <p>GPT-5.1-Codex-Mini 约 4x 更多消息</p>
+      <p>精简 AGENTS.md 减少上下文</p>
+      <p>限制 MCP 服务器数量</p>
+      <p>Credits 弹性追加，超限不中断</p>
+      <p>model_reasoning_effort 推理力度调低</p>
+      <p class="highlight">消息计数制，/status 实时查看剩余</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #FFFFFF;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1C2833;
+  padding: 18pt 30pt;
+}
+.header-title {
+  color: #FFFFFF;
+  font-size: 22pt;
+  font-weight: bold;
+  margin: 0;
+}
+.content {
+  padding: 20pt 30pt;
+  flex: 1;
+}
+.subtitle {
+  font-size: 11pt;
+  color: #666666;
+  margin: 0 0 15pt 0;
+}
+.eval-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10pt;
+}
+.eval-item {
+  width: calc(33.33% - 8pt);
+  background: #F4F6F6;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+}
+.eval-name {
+  font-size: 9pt;
+  color: #333333;
+  font-weight: bold;
+  margin: 0 0 8pt 0;
+}
+.score-bar {
+  display: flex;
+  align-items: center;
+  gap: 6pt;
+  margin-bottom: 4pt;
+}
+.bar-label {
+  font-size: 8pt;
+  color: #666666;
+  width: 20pt;
+  margin: 0;
+}
+.bar-container {
+  flex: 1;
+  height: 8pt;
+  background: #E0E0E0;
+  border-radius: 4pt;
+  overflow: hidden;
+}
+.bar-fill-openai {
+  height: 100%;
+  background: #5EA8A7;
+  border-radius: 4pt;
+}
+.bar-fill-anthropic {
+  height: 100%;
+  background: #FE4447;
+  border-radius: 4pt;
+}
+.bar-value {
+  font-size: 8pt;
+  font-weight: bold;
+  width: 28pt;
+  text-align: right;
+  margin: 0;
+}
+.openai-value {
+  color: #277884;
+}
+.anthropic-value {
+  color: #FE4447;
+}
+.legend {
+  display: flex;
+  gap: 20pt;
+  margin-top: 15pt;
+  justify-content: center;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6pt;
+}
+.legend-dot-openai {
+  width: 10pt;
+  height: 10pt;
+  background: #5EA8A7;
+  border-radius: 50%;
+}
+.legend-dot-anthropic {
+  width: 10pt;
+  height: 10pt;
+  background: #FE4447;
+  border-radius: 50%;
+}
+.legend-text {
+  font-size: 9pt;
+  color: #333333;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-title">分项评估详情</p>
+</div>
+<div class="content">
+  <p class="subtitle">各项基准测试得分对比 (分数越高越好)</p>
+  <div class="eval-grid">
+    <div class="eval-item">
+      <p class="eval-name">Terminal-Bench Hard (代理编码)</p>
+      <div class="score-bar">
+        <p class="bar-label">GPT</p>
+        <div class="bar-container"><div class="bar-fill-openai" style="width: 37%;"></div></div>
+        <p class="bar-value openai-value">37%</p>
+      </div>
+      <div class="score-bar">
+        <p class="bar-label">Claude</p>
+        <div class="bar-container"><div class="bar-fill-anthropic" style="width: 47%;"></div></div>
+        <p class="bar-value anthropic-value">47%</p>
+      </div>
+    </div>
+    <div class="eval-item">
+      <p class="eval-name">SciCode (编程能力)</p>
+      <div class="score-bar">
+        <p class="bar-label">GPT</p>
+        <div class="bar-container"><div class="bar-fill-openai" style="width: 55%;"></div></div>
+        <p class="bar-value openai-value">55%</p>
+      </div>
+      <div class="score-bar">
+        <p class="bar-label">Claude</p>
+        <div class="bar-container"><div class="bar-fill-anthropic" style="width: 50%;"></div></div>
+        <p class="bar-value anthropic-value">50%</p>
+      </div>
+    </div>
+    <div class="eval-item">
+      <p class="eval-name">GPQA Diamond (科学推理)</p>
+      <div class="score-bar">
+        <p class="bar-label">GPT</p>
+        <div class="bar-container"><div class="bar-fill-openai" style="width: 90%;"></div></div>
+        <p class="bar-value openai-value">90%</p>
+      </div>
+      <div class="score-bar">
+        <p class="bar-label">Claude</p>
+        <div class="bar-container"><div class="bar-fill-anthropic" style="width: 87%;"></div></div>
+        <p class="bar-value anthropic-value">87%</p>
+      </div>
+    </div>
+    <div class="eval-item">
+      <p class="eval-name">AA-LCR (长上下文推理)</p>
+      <div class="score-bar">
+        <p class="bar-label">GPT</p>
+        <div class="bar-container"><div class="bar-fill-openai" style="width: 76%;"></div></div>
+        <p class="bar-value openai-value">76%</p>
+      </div>
+      <div class="score-bar">
+        <p class="bar-label">Claude</p>
+        <div class="bar-container"><div class="bar-fill-anthropic" style="width: 74%;"></div></div>
+        <p class="bar-value anthropic-value">74%</p>
+      </div>
+    </div>
+    <div class="eval-item">
+      <p class="eval-name">IFBench (指令遵循)</p>
+      <div class="score-bar">
+        <p class="bar-label">GPT</p>
+        <div class="bar-container"><div class="bar-fill-openai" style="width: 78%;"></div></div>
+        <p class="bar-value openai-value">78%</p>
+      </div>
+      <div class="score-bar">
+        <p class="bar-label">Claude</p>
+        <div class="bar-container"><div class="bar-fill-anthropic" style="width: 58%;"></div></div>
+        <p class="bar-value anthropic-value">58%</p>
+      </div>
+    </div>
+    <div class="eval-item">
+      <p class="eval-name">Humanity's Last Exam (推理知识)</p>
+      <div class="score-bar">
+        <p class="bar-label">GPT</p>
+        <div class="bar-container"><div class="bar-fill-openai" style="width: 33.5%;"></div></div>
+        <p class="bar-value openai-value">33.5%</p>
+      </div>
+      <div class="score-bar">
+        <p class="bar-label">Claude</p>
+        <div class="bar-container"><div class="bar-fill-anthropic" style="width: 28.4%;"></div></div>
+        <p class="bar-value anthropic-value">28.4%</p>
+      </div>
+    </div>
+  </div>
+  <div class="legend">
+    <div class="legend-item">
+      <div class="legend-dot-openai"></div>
+      <p class="legend-text">GPT-5.2 Codex</p>
+    </div>
+    <div class="legend-item">
+      <div class="legend-dot-anthropic"></div>
+      <p class="legend-text">Claude Opus 4.5</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

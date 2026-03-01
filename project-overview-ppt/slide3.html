@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #161B22; padding: 15pt 30pt;
+  border-bottom: 2pt solid #30363D;
+}
+.header h1 {
+  color: #58A6FF; font-size: 22pt; margin: 0;
+}
+.content {
+  flex: 1; padding: 20pt 30pt; display: flex; gap: 20pt;
+}
+.card {
+  flex: 1; background: #161B22; border-radius: 10pt;
+  padding: 18pt; display: flex; flex-direction: column;
+}
+.card-icon {
+  width: 40pt; height: 40pt; background: #238636; border-radius: 8pt;
+  display: flex; justify-content: center; align-items: center;
+  margin-bottom: 12pt;
+}
+.card-icon p {
+  color: #FFFFFF; font-size: 20pt; margin: 0;
+}
+.card h2 {
+  color: #FFFFFF; font-size: 14pt; margin: 0 0 8pt 0;
+}
+.card p.desc {
+  color: #8B949E; font-size: 10pt; margin: 0 0 12pt 0; line-height: 1.5;
+}
+.slides-count {
+  color: #3FB950; font-size: 11pt; margin-top: auto;
+}
+.card2 .card-icon { background: #58A6FF; }
+.card3 .card-icon { background: #F78166; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>GitHub 工作流管理</h1>
+</div>
+<div class="content">
+  <div class="card">
+    <div class="card-icon">
+      <p>🔒</p>
+    </div>
+    <h2>protected-branches-ppt</h2>
+    <p class="desc">GitHub 保护分支规则详解，包括分支保护设置、合并要求、代码审查策略等最佳实践。</p>
+    <p class="slides-count">10 张幻灯片</p>
+  </div>
+  <div class="card card2">
+    <div class="card-icon">
+      <p>✓</p>
+    </div>
+    <h2>status-checks-ppt</h2>
+    <p class="desc">GitHub 状态检查功能讲解，介绍 CI/CD 集成、自动化测试、代码质量检查等核心功能。</p>
+    <p class="slides-count">10 张幻灯片</p>
+  </div>
+  <div class="card card3">
+    <div class="card-icon">
+      <p>📊</p>
+    </div>
+    <h2>copilot-memory-summary</h2>
+    <p class="desc">GitHub Blog 文章翻译总结，详细介绍 Copilot 跨代理记忆系统的技术实现。</p>
+    <p class="slides-count">Markdown 文档</p>
+  </div>
+</div>
+</body>
+</html>

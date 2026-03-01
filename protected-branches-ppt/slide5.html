@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #3498DB; padding: 25pt 40pt; }
+.header-title { color: #F4F6F6; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; }
+.description { color: #2E4053; font-size: 14pt; line-height: 1.5; margin-bottom: 18pt; }
+.modes { display: flex; gap: 20pt; margin-top: 15pt; }
+.mode-box { flex: 1; background: white; padding: 15pt; border-radius: 6pt; }
+.mode-strict { border-top: 4pt solid #E74C3C; }
+.mode-loose { border-top: 4pt solid #F39C12; }
+.mode-title { color: #1C2833; font-size: 14pt; font-weight: bold; margin-bottom: 8pt; }
+.mode-desc { color: #2E4053; font-size: 11pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">2. 要求状态检查通过</h1>
+</div>
+<div class="content">
+  <p class="description">在协作者更改保护分支之前，所有必需的状态检查必须通过。状态检查可以是 CI/CD 流水线、代码质量检查等。</p>
+  <div class="modes">
+    <div class="mode-box mode-strict">
+      <h3 class="mode-title">严格模式 (Strict)</h3>
+      <p class="mode-desc">分支必须与基础分支保持最新才能合并。这需要更多构建，但确保合并后代码兼容性。</p>
+    </div>
+    <div class="mode-box mode-loose">
+      <h3 class="mode-title">宽松模式 (Loose)</h3>
+      <p class="mode-desc">分支不需要与基础分支保持最新。减少构建次数，但可能在合并后出现不兼容问题。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

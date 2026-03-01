@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #1C2833; padding: 25pt 40pt; }
+.header-title { color: #F4F6F6; font-size: 28pt; margin: 0; font-weight: bold; }
+.content { padding: 30pt 40pt; flex: 1; }
+.intro-text { color: #2E4053; font-size: 16pt; line-height: 1.6; margin-bottom: 25pt; }
+.key-points { margin-top: 20pt; }
+.point-item { color: #1C2833; font-size: 15pt; margin-bottom: 12pt; line-height: 1.5; }
+.highlight { background: #3498DB; color: white; padding: 2pt 6pt; border-radius: 3pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">什么是保护分支？</h1>
+</div>
+<div class="content">
+  <p class="intro-text">保护分支 (Protected Branches) 是 GitHub 提供的一项功能，允许仓库管理员为重要分支设置保护规则，以确保代码质量和安全性。</p>
+  <ul class="key-points">
+    <li class="point-item">通过保护规则，定义协作者能否删除或强制推送到分支</li>
+    <li class="point-item">设置推送到分支的要求，如必须通过状态检查或线性提交历史</li>
+    <li class="point-item">默认禁用强制推送和分支删除</li>
+    <li class="point-item">可选择性地将限制应用于管理员</li>
+  </ul>
+</div>
+</body>
+</html>

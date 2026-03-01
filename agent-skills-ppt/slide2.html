@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #0098FF; padding: 20pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 20pt 40pt; flex: 1; }
+.intro-text { color: #1E1E1E; font-size: 14pt; line-height: 1.5; margin-bottom: 18pt; }
+.benefits { display: flex; gap: 15pt; }
+.benefit-card { flex: 1; background: white; padding: 14pt; border-radius: 8pt; box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); }
+.benefit-title { color: #0098FF; font-size: 13pt; font-weight: bold; margin-bottom: 8pt; }
+.benefit-desc { color: #424242; font-size: 11pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">什么是 Agent Skills？</h1>
+</div>
+<div class="content">
+  <p class="intro-text">Agent Skills 是包含指令、脚本和资源的文件夹，GitHub Copilot 可以在相关任务时加载这些技能来执行专门的任务。这是一个开放标准，可跨多个 AI 代理工作。</p>
+  <div class="benefits">
+    <div class="benefit-card">
+      <h3 class="benefit-title">专业化 Copilot</h3>
+      <p class="benefit-desc">为特定领域任务定制能力，无需重复上下文</p>
+    </div>
+    <div class="benefit-card">
+      <h3 class="benefit-title">减少重复</h3>
+      <p class="benefit-desc">创建一次，自动在所有对话中使用</p>
+    </div>
+    <div class="benefit-card">
+      <h3 class="benefit-title">组合能力</h3>
+      <p class="benefit-desc">结合多个技能构建复杂工作流</p>
+    </div>
+    <div class="benefit-card">
+      <h3 class="benefit-title">高效加载</h3>
+      <p class="benefit-desc">只在需要时将相关内容加载到上下文</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "claude-agent-comparison-ppt",
+  "version": "1.0.0",
+  "description": "Claude Agent vs Claude Code Comparison Presentation",
+  "main": "create-pptx.js",
+  "scripts": {
+    "build": "node create-pptx.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0",
+    "playwright": "^1.40.0",
+    "sharp": "^0.33.0"
+  }
+}

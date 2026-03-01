@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #e94560; padding: 15pt 35pt; }
+.header-title { color: #FFFFFF; font-size: 22pt; margin: 0; font-weight: bold; }
+.content { padding: 15pt 35pt; flex: 1; display: flex; gap: 15pt; }
+.column { flex: 1; }
+.col-title-mcp { color: #4fc3f7; font-size: 12pt; font-weight: bold; margin-bottom: 8pt; text-align: center; }
+.col-title-skill { color: #e94560; font-size: 12pt; font-weight: bold; margin-bottom: 8pt; text-align: center; }
+.item { background: white; padding: 8pt; border-radius: 4pt; margin-bottom: 6pt; }
+.item-text { color: #333333; font-size: 9pt; margin: 0; }
+.vs-box { display: flex; align-items: center; padding: 0 8pt; }
+.vs-text { color: #999999; font-size: 14pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">Skills vs MCP</h1>
+</div>
+<div class="content">
+  <div class="column">
+    <p class="col-title-mcp">MCP</p>
+    <div class="item"><p class="item-text">开放标准的协议</p></div>
+    <div class="item"><p class="item-text">AI 如何调用外部工具</p></div>
+    <div class="item"><p class="item-text">不定义任务逻辑</p></div>
+    <div class="item"><p class="item-text">类比：USB 接口标准</p></div>
+  </div>
+  <div class="vs-box">
+    <p class="vs-text">VS</p>
+  </div>
+  <div class="column">
+    <p class="col-title-skill">Agent Skills</p>
+    <div class="item"><p class="item-text">完整的能力扩展包</p></div>
+    <div class="item"><p class="item-text">教 Agent 完成特定工作</p></div>
+    <div class="item"><p class="item-text">封装执行方法与知识</p></div>
+    <div class="item"><p class="item-text">类比：工作交接 SOP</p></div>
+  </div>
+</div>
+</body>
+</html>

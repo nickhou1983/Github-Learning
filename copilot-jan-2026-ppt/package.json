@@ -1,0 +1,11 @@
+{
+  "name": "copilot-jan-2026-ppt",
+  "version": "1.0.0",
+  "description": "GitHub Copilot January 2026 Updates Presentation",
+  "main": "create-pptx.js",
+  "scripts": {
+    "build": "node create-pptx.js"
+  },
+  "author": "GitHub Copilot",
+  "license": "MIT"
+}

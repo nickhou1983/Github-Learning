@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #16A085; padding: 25pt 40pt; }
+.header-title { color: #F4F6F6; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; }
+.intro { color: #2E4053; font-size: 14pt; line-height: 1.5; margin-bottom: 18pt; }
+.patterns { display: flex; gap: 15pt; flex-wrap: wrap; }
+.pattern { background: white; padding: 12pt 18pt; border-radius: 6pt; border-left: 3pt solid #16A085; }
+.pattern-code { color: #1C2833; font-size: 14pt; font-weight: bold; font-family: Courier New, monospace; }
+.pattern-desc { color: #2E4053; font-size: 11pt; margin-top: 4pt; }
+.note { background: #D5F5E3; padding: 12pt; border-radius: 4pt; margin-top: 20pt; }
+.note-text { color: #1E8449; font-size: 12pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">6. 分支名称模式匹配</h1>
+</div>
+<div class="content">
+  <p class="intro">使用 fnmatch 语法创建匹配多个分支的保护规则，灵活管理分支保护策略。</p>
+  <div class="patterns">
+    <div class="pattern">
+      <p class="pattern-code">main</p>
+      <p class="pattern-desc">仅匹配 main 分支</p>
+    </div>
+    <div class="pattern">
+      <p class="pattern-code">*release*</p>
+      <p class="pattern-desc">匹配包含 release 的分支</p>
+    </div>
+    <div class="pattern">
+      <p class="pattern-code">feature/*</p>
+      <p class="pattern-desc">匹配 feature/ 开头的分支</p>
+    </div>
+    <div class="pattern">
+      <p class="pattern-code">v[0-9]*</p>
+      <p class="pattern-desc">匹配版本号分支</p>
+    </div>
+  </div>
+  <div class="note">
+    <p class="note-text">提示：每次只能应用一个保护规则。如需更复杂的规则管理，可考虑使用 Rulesets 功能。</p>
+  </div>
+</div>
+</body>
+</html>

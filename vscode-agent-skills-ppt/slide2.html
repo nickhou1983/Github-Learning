@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #181B24; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header-bar {
+  background: #B165FB; padding: 20pt 40pt; margin: 0;
+}
+.header-bar h1 {
+  color: #FFFFFF; font-size: 28pt; margin: 0;
+}
+.content {
+  display: flex; flex: 1; padding: 30pt 40pt;
+}
+.left-col {
+  flex: 1; padding-right: 30pt;
+}
+.right-col {
+  flex: 1; padding-left: 30pt;
+  border-left: 3pt solid #40695B;
+}
+h2 {
+  color: #B165FB; font-size: 20pt; margin: 0 0 15pt 0;
+}
+p {
+  color: #DDDDDD; font-size: 14pt; margin: 0 0 15pt 0;
+  line-height: 1.6;
+}
+.highlight-box {
+  background: #252836; padding: 15pt; border-radius: 6pt;
+  margin-top: 10pt;
+}
+.highlight-box p {
+  color: #FFFFFF; font-size: 13pt; margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header-bar">
+  <h1>什么是 Agent Skills？</h1>
+</div>
+<div class="content">
+  <div class="left-col">
+    <h2>定义</h2>
+    <p>Agent Skills 是包含指令、脚本和资源的文件夹，GitHub Copilot 在需要时加载它们来执行专业任务。</p>
+    <div class="highlight-box">
+      <p>💡 这是一个开放标准，可跨多个 AI 代理工作</p>
+    </div>
+  </div>
+  <div class="right-col">
+    <h2>核心组件</h2>
+    <p>📄 SKILL.md - 技能说明文件</p>
+    <p>📁 脚本文件 - 自动化任务</p>
+    <p>📋 示例代码 - 参考模板</p>
+    <p>📚 资源文档 - 补充说明</p>
+  </div>
+</div>
+</body>
+</html>

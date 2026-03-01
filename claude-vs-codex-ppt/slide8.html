@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 18pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 { color: #FFFFFF; font-size: 20pt; margin: 0; }
+.header-num { color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0; }
+.content {
+  flex: 1; padding: 14pt 28pt 10pt 28pt; display: flex; flex-direction: column;
+}
+.subtitle { color: #8B949E; font-size: 10pt; margin: 0 0 10pt 0; }
+.table-wrap { flex: 1; }
+.row {
+  display: flex; border-bottom: 1pt solid rgba(255,255,255,0.06);
+}
+.row-header {
+  display: flex; background: #161B22; border-bottom: 2pt solid rgba(0,201,167,0.3);
+}
+.cell-plan { width: 120pt; padding: 6pt 8pt; }
+.cell-price { width: 90pt; padding: 6pt 8pt; }
+.cell-feat { flex: 1; padding: 6pt 8pt; }
+.row-header p { color: #00C9A7; font-size: 9pt; margin: 0; }
+.cell-plan p { color: #FFFFFF; font-size: 9pt; margin: 0; }
+.cell-price p { color: #00C9A7; font-size: 9pt; margin: 0; }
+.cell-feat p { color: #C9D1D9; font-size: 8pt; margin: 0; line-height: 1.35; }
+.section-divider {
+  display: flex; background: rgba(0,201,167,0.06); margin-top: 4pt;
+}
+.section-divider p { color: #00C9A7; font-size: 9pt; margin: 0; padding: 4pt 8pt; }
+.note { color: #484F58; font-size: 7.5pt; margin: 4pt 0 0 0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">07</p>
+  <h2>订阅计划与定价对比</h2>
+</div>
+<div class="content">
+  <div class="table-wrap">
+    <div class="section-divider"><p>CLAUDE CODE (Anthropic)</p></div>
+    <div class="row-header">
+      <div class="cell-plan"><p>计划</p></div>
+      <div class="cell-price"><p>价格</p></div>
+      <div class="cell-feat"><p>核心特性</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-plan"><p>Pro</p></div>
+      <div class="cell-price"><p>$17-20/月</p></div>
+      <div class="cell-feat"><p>Sonnet 4.6 + Opus 4.6 · 基础 Claude Code · 年付 $200</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-plan"><p>Max 5x</p></div>
+      <div class="cell-price"><p>$100/月</p></div>
+      <div class="cell-feat"><p>Pro 的 5 倍用量 · 适合日常开发</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-plan"><p>Max 20x</p></div>
+      <div class="cell-price"><p>$200/月</p></div>
+      <div class="cell-feat"><p>Pro 的 20 倍用量 · 高流量优先 · 提前体验高级功能</p></div>
+    </div>
+    <div class="section-divider"><p>CODEX CLI (OpenAI)</p></div>
+    <div class="row">
+      <div class="cell-plan"><p>Plus</p></div>
+      <div class="cell-price"><p>$20/月</p></div>
+      <div class="cell-feat"><p>GPT-5.3-Codex · 本地 45-225 条/5h · 云端 10-60 条/5h</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-plan"><p>Pro</p></div>
+      <div class="cell-price"><p>$200/月</p></div>
+      <div class="cell-feat"><p>6x 更高限额 · GPT-5.3-Codex-Spark · 优先处理</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-plan"><p>Business</p></div>
+      <div class="cell-price"><p>$30/人/月</p></div>
+      <div class="cell-feat"><p>SSO + MFA · 更大 VM · 不训练业务数据</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-plan"><p>Enterprise</p></div>
+      <div class="cell-price"><p>联系销售</p></div>
+      <div class="cell-feat"><p>SCIM · RBAC · 审计日志 · 数据留存/驻留 · 合规 API</p></div>
+    </div>
+  </div>
+  <p class="note">两者均支持 API Key 按量付费模式，Claude Code 支持第三方云平台（Bedrock/Vertex/Foundry）</p>
+</div>
+</body>
+</html>

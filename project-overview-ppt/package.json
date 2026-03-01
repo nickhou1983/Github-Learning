@@ -1,0 +1,17 @@
+{
+  "name": "project-overview-ppt",
+  "version": "1.0.0",
+  "description": "GitHub Learning 项目概览演示文稿",
+  "main": "create-pptx.js",
+  "scripts": {
+    "build": "node create-pptx.js"
+  },
+  "keywords": ["github", "copilot", "pptx", "presentation"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.58.0",
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.34.5"
+  }
+}

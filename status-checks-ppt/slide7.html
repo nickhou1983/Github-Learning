@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F6F8FA; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #BF8700; padding: 25pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; }
+.desc { color: #24292F; font-size: 14pt; line-height: 1.6; margin-bottom: 20pt; }
+.features { display: flex; gap: 20pt; }
+.feature-card { flex: 1; background: white; padding: 18pt; border-radius: 8pt; box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.08); }
+.feature-title { color: #0D1117; font-size: 14pt; font-weight: bold; margin-bottom: 10pt; }
+.feature-desc { color: #57606A; font-size: 12pt; line-height: 1.5; }
+.feature-list { margin-top: 8pt; }
+.feature-item { color: #24292F; font-size: 11pt; margin-bottom: 6pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">Checks Tab 功能</h1>
+</div>
+<div class="content">
+  <p class="desc">Pull Request 有一个专门的 Checks 标签页，用于查看详细的构建输出和重新运行失败的检查。</p>
+  <div class="features">
+    <div class="feature-card">
+      <h3 class="feature-title">详细构建输出</h3>
+      <p class="feature-desc">查看检查的完整日志和输出信息</p>
+      <ul class="feature-list">
+        <li class="feature-item">实时查看构建进度</li>
+        <li class="feature-item">错误和警告详情</li>
+        <li class="feature-item">步骤执行时间</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h3 class="feature-title">代码行级注释</h3>
+      <p class="feature-desc">在 Files 标签页查看导致失败的具体代码行</p>
+      <ul class="feature-list">
+        <li class="feature-item">精确定位问题位置</li>
+        <li class="feature-item">显示失败、警告或通知</li>
+        <li class="feature-item">快速导航到问题代码</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h3 class="feature-title">重新运行检查</h3>
+      <p class="feature-desc">方便地重新运行失败的检查</p>
+      <ul class="feature-list">
+        <li class="feature-item">单独重新运行失败的作业</li>
+        <li class="feature-item">重新运行所有检查</li>
+        <li class="feature-item">切换不同提交的检查</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>

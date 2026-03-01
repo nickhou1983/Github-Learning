@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #e94560; padding: 15pt 35pt; }
+.header-title { color: #FFFFFF; font-size: 22pt; margin: 0; font-weight: bold; }
+.content { padding: 12pt 35pt; flex: 1; display: flex; gap: 12pt; }
+.main { flex: 1; }
+.sidebar { width: 130pt; }
+.step { background: white; padding: 10pt; border-radius: 5pt; margin-bottom: 6pt; }
+.step-title { color: #e94560; font-size: 9pt; font-weight: bold; margin: 0 0 4pt 0; }
+.step-text { color: #666666; font-size: 8pt; margin: 0; line-height: 1.3; }
+.tip { background: white; padding: 10pt; border-radius: 5pt; }
+.tip-title { color: #4fc3f7; font-size: 9pt; font-weight: bold; margin: 0 0 6pt 0; }
+.tip-text { color: #666666; font-size: 7pt; margin: 3pt 0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">如何制作 Skill</h1>
+</div>
+<div class="content">
+  <div class="main">
+    <div class="step">
+      <p class="step-title">1. 安装 skill-creator</p>
+      <p class="step-text">地址：github.com/anthropics/skills</p>
+    </div>
+    <div class="step">
+      <p class="step-title">2. 描述需求，自动创建</p>
+      <p class="step-text">例如：创建 skill，能将 PDF 转换为 Word</p>
+    </div>
+    <div class="step">
+      <p class="step-title">3. 安装生成的 Skill</p>
+      <p class="step-text">生成的 .skill 文件指定地址安装</p>
+    </div>
+  </div>
+  <div class="sidebar">
+    <div class="tip">
+      <p class="tip-title">进阶参考</p>
+      <p class="tip-text">agentskills.io/specification</p>
+      <p class="tip-text">github.com/anthropics/skills</p>
+      <p class="tip-text">skillsmp.com</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
