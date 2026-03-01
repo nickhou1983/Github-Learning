@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #1a1a2e;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding: 25pt 30pt;
+  box-sizing: border-box;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 26pt;
+  margin: 0 0 8pt 0;
+  font-weight: bold;
+  text-align: center;
+  letter-spacing: 1pt;
+}
+.subtitle {
+  color: #94a3b8;
+  font-size: 12pt;
+  text-align: center;
+  margin: 0 0 15pt 0;
+}
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  gap: 12pt;
+  flex: 1;
+}
+.phase {
+  flex: 1;
+  background: rgba(255,255,255,0.05);
+  border-radius: 10pt;
+  padding: 12pt 14pt;
+  display: flex;
+  flex-direction: column;
+  border-top: 4pt solid;
+}
+.phase1 { border-top-color: #3b82f6; }
+.phase2 { border-top-color: #8b5cf6; }
+.phase3 { border-top-color: #f59e0b; }
+
+.phase-header {
+  margin-bottom: 8pt;
+}
+.phase-num {
+  font-size: 10pt;
+  color: #94a3b8;
+  margin: 0 0 3pt 0;
+}
+.phase-title {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #fff;
+  margin: 0 0 3pt 0;
+}
+.phase-period {
+  font-size: 9pt;
+  color: #64748b;
+  margin: 0;
+}
+.keyword-box {
+  background: rgba(255,255,255,0.1);
+  border-radius: 6pt;
+  padding: 6pt 10pt;
+  margin: 6pt 0;
+}
+.keyword-label {
+  font-size: 8pt;
+  color: #94a3b8;
+  margin: 0 0 2pt 0;
+}
+.keyword-text {
+  font-size: 11pt;
+  font-weight: bold;
+  margin: 0;
+}
+.phase1 .keyword-text { color: #60a5fa; }
+.phase2 .keyword-text { color: #a78bfa; }
+.phase3 .keyword-text { color: #fbbf24; }
+
+.tools-section {
+  flex: 1;
+}
+.tools-label {
+  font-size: 9pt;
+  color: #94a3b8;
+  margin: 0 0 5pt 0;
+}
+.tool-tag {
+  display: inline-block;
+  padding: 4pt 8pt;
+  border-radius: 4pt;
+  font-size: 9pt;
+  font-weight: bold;
+  color: #fff;
+  margin: 2pt 2pt 2pt 0;
+}
+.phase1 .tool-tag { background: #2563eb; }
+.phase2 .tool-tag { background: #7c3aed; }
+.phase3 .tool-tag { background: #d97706; }
+
+.focus-text {
+  font-size: 9pt;
+  color: #cbd5e1;
+  margin: 8pt 0 0 0;
+  line-height: 1.4;
+}
+.footer {
+  text-align: center;
+  margin-top: 10pt;
+}
+.footer-text {
+  font-size: 9pt;
+  color: #64748b;
+  margin: 0;
+}
+</style>
+</head>
+<body>
+<h1>AI Coding 发展的三个阶段</h1>
+<p class="subtitle">从辅助编程到自主智能体的演进之路</p>
+
+<div class="timeline">
+  <!-- 阶段1 -->
+  <div class="phase phase1">
+    <div class="phase-header">
+      <p class="phase-num">PHASE 1</p>
+      <p class="phase-title">辅助编程阶段</p>
+      <p class="phase-period">2021 - 2024</p>
+    </div>
+    <div class="keyword-box">
+      <p class="keyword-label">核心关键词</p>
+      <p class="keyword-text">提速 / 补全</p>
+    </div>
+    <div class="tools-section">
+      <p class="tools-label">代表工具</p>
+      <span class="tool-tag">GitHub Copilot</span>
+      <span class="tool-tag">Tabnine</span>
+      <span class="tool-tag">OpenAI Codex</span>
+    </div>
+    <p class="focus-text">行内补全、代码片段生成<br/>减少重复劳动，提升编码效率</p>
+  </div>
+
+  <!-- 阶段2 -->
+  <div class="phase phase2">
+    <div class="phase-header">
+      <p class="phase-num">PHASE 2</p>
+      <p class="phase-title">深度融合阶段</p>
+      <p class="phase-period">2024 - 2025</p>
+    </div>
+    <div class="keyword-box">
+      <p class="keyword-label">核心关键词</p>
+      <p class="keyword-text">上下文 / 原生</p>
+    </div>
+    <div class="tools-section">
+      <p class="tools-label">代表工具</p>
+      <span class="tool-tag">Cursor</span>
+      <span class="tool-tag">Windsurf</span>
+      <span class="tool-tag">Claude 3.5/4</span>
+    </div>
+    <p class="focus-text">全库语义索引、跨文件重构<br/>AI 原生编辑器深度理解代码库</p>
+  </div>
+
+  <!-- 阶段3 -->
+  <div class="phase phase3">
+    <div class="phase-header">
+      <p class="phase-num">PHASE 3</p>
+      <p class="phase-title">自主智能体阶段</p>
+      <p class="phase-period">2025 - 2026+</p>
+    </div>
+    <div class="keyword-box">
+      <p class="keyword-label">核心关键词</p>
+      <p class="keyword-text">自主 / 委托</p>
+    </div>
+    <div class="tools-section">
+      <p class="tools-label">代表工具</p>
+      <span class="tool-tag">Claude Code</span>
+      <span class="tool-tag">Devin</span>
+      <span class="tool-tag">Antigravity</span>
+    </div>
+    <p class="focus-text">任务委托、多智能体编排<br/>端到端自动交付，开发者为"指挥官"</p>
+  </div>
+</div>
+
+<div class="footer">
+  <p class="footer-text">从"辅助"到"交付"— 开发范式正在转向 Context Engineering | 2026年1月</p>
+</div>
+</body>
+</html>

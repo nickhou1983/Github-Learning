@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #1C2833; padding: 15pt 35pt; display: flex; align-items: center;
+}
+.header-bar {
+  width: 6pt; height: 25pt; background: #BF9A4A; margin-right: 15pt;
+}
+h1 {
+  color: #ffffff; font-size: 24pt; margin: 0;
+}
+.content {
+  padding: 20pt 35pt; display: flex; gap: 25pt; flex: 1;
+}
+.plan-card {
+  flex: 1; background: #ffffff; border-radius: 8pt; padding: 15pt;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex; flex-direction: column;
+}
+.plan-header {
+  background: #1C2833; border-radius: 6pt; padding: 10pt; margin-bottom: 12pt;
+}
+.plan-title {
+  color: #ffffff; font-size: 14pt; font-weight: bold; margin: 0; text-align: center;
+}
+.enterprise-header {
+  background: #BF9A4A;
+}
+.enterprise-title {
+  color: #1C2833;
+}
+.feature-text {
+  color: #2E4053; font-size: 11pt; margin: 0 0 8pt 0;
+}
+.quota-box {
+  background: #F4F6F6; border-radius: 6pt; padding: 10pt; margin-top: auto;
+  text-align: center;
+}
+.quota-num {
+  color: #1C2833; font-size: 26pt; font-weight: bold; margin: 0;
+}
+.quota-label {
+  color: #666666; font-size: 9pt; margin: 3pt 0 0 0;
+}
+.note-box {
+  background: #1C2833; border-radius: 6pt; padding: 10pt 20pt;
+  margin: 12pt 35pt 15pt 35pt;
+}
+.note-text {
+  color: #ffffff; font-size: 10pt; margin: 0; text-align: center;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-bar"></div>
+  <h1>Copilot Business vs Enterprise</h1>
+</div>
+<div class="content">
+  <div class="plan-card">
+    <div class="plan-header">
+      <p class="plan-title">Copilot Business</p>
+    </div>
+    <p class="feature-text">✓ 代码补全与建议</p>
+    <p class="feature-text">✓ 多IDE支持</p>
+    <p class="feature-text">✓ 企业级安全</p>
+    <p class="feature-text">✓ 无许可数量上限</p>
+    <div class="quota-box">
+      <p class="quota-num">300</p>
+      <p class="quota-label">高级请求/用户/月</p>
+    </div>
+  </div>
+  <div class="plan-card">
+    <div class="plan-header enterprise-header">
+      <p class="plan-title enterprise-title">Copilot Enterprise</p>
+    </div>
+    <p class="feature-text">✓ 所有 Business 功能</p>
+    <p class="feature-text">✓ 代码库知识索引</p>
+    <p class="feature-text">✓ Copilot Chat 增强</p>
+    <p class="feature-text">✓ 更高配额限制</p>
+    <div class="quota-box">
+      <p class="quota-num">1000</p>
+      <p class="quota-label">高级请求/用户/月</p>
+    </div>
+  </div>
+</div>
+<div class="note-box">
+  <p class="note-text">两种许可模式可混合使用，为不同用户分配不同许可类型</p>
+</div>
+</body>
+</html>

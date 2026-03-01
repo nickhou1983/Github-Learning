@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #0098FF; padding: 20pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 18pt 40pt; flex: 1; }
+.section-title { color: #1E1E1E; font-size: 14pt; font-weight: bold; margin-bottom: 15pt; }
+.agents-container { display: flex; gap: 15pt; }
+.agent-box { flex: 1; background: white; padding: 15pt; border-radius: 8pt; box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.08); text-align: center; }
+.agent-icon { font-size: 30pt; margin-bottom: 8pt; }
+.agent-title { color: #1E1E1E; font-size: 13pt; font-weight: bold; margin-bottom: 6pt; }
+.agent-desc { color: #666666; font-size: 10pt; line-height: 1.4; }
+.badge { display: inline-block; background: #0098FF; color: white; padding: 3pt 8pt; border-radius: 10pt; font-size: 8pt; margin-top: 8pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">支持的 AI 代理</h1>
+</div>
+<div class="content">
+  <h2 class="section-title">技能可应用于以下 Copilot 环境</h2>
+  <div class="agents-container">
+    <div class="agent-box">
+      <p class="agent-icon">💻</p>
+      <p class="agent-title">VS Code Agent</p>
+      <p class="agent-desc">在编辑器中使用 Agent 模式交互</p>
+      <p class="badge">完全支持</p>
+    </div>
+    <div class="agent-box">
+      <p class="agent-icon">⌨️</p>
+      <p class="agent-title">GitHub CLI</p>
+      <p class="agent-desc">通过命令行使用 gh copilot</p>
+      <p class="badge">完全支持</p>
+    </div>
+    <div class="agent-box">
+      <p class="agent-icon">🤖</p>
+      <p class="agent-title">Coding Agent</p>
+      <p class="agent-desc">自动化编码任务代理</p>
+      <p class="badge">完全支持</p>
+    </div>
+    <div class="agent-box">
+      <p class="agent-icon">🌐</p>
+      <p class="agent-title">GitHub.com</p>
+      <p class="agent-desc">网页端 Copilot 交互</p>
+      <p class="badge">部分支持</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

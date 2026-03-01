@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Atlas Calendar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="title-block">
+          <p class="eyebrow">Atlas Calendar</p>
+          <h1>Plan your month with clarity.</h1>
+          <p class="subhead">
+            A calm, structured view of the days that matter. Add quick notes and
+            keep everything on one screen.
+          </p>
+        </div>
+        <div class="month-controls" aria-label="Month controls">
+          <button class="btn ghost" id="prevBtn" type="button">Prev</button>
+          <div class="month-label" id="monthLabel" aria-live="polite"></div>
+          <button class="btn ghost" id="nextBtn" type="button">Next</button>
+          <button class="btn" id="todayBtn" type="button">Today</button>
+        </div>
+      </header>
+      <main class="layout">
+        <section class="calendar-card" aria-label="Monthly calendar">
+          <div class="weekdays">
+            <span>Mon</span>
+            <span>Tue</span>
+            <span>Wed</span>
+            <span>Thu</span>
+            <span>Fri</span>
+            <span>Sat</span>
+            <span>Sun</span>
+          </div>
+          <div class="days-grid" id="daysGrid"></div>
+        </section>
+        <aside class="side-panel" aria-label="Selected day details">
+          <div class="selected-date" id="selectedDate"></div>
+          <div class="events" aria-live="polite">
+            <h2>Events</h2>
+            <ul class="event-list" id="eventList"></ul>
+          </div>
+          <form class="event-form" id="eventForm">
+            <h2>Add event</h2>
+            <label class="field">
+              <span>Title</span>
+              <input id="eventTitle" name="title" type="text" required />
+            </label>
+            <div class="form-row">
+              <label class="field">
+                <span>Time</span>
+                <input id="eventTime" name="time" type="time" />
+              </label>
+              <label class="field">
+                <span>Location</span>
+                <input id="eventLocation" name="location" type="text" />
+              </label>
+            </div>
+            <label class="field">
+              <span>Notes</span>
+              <textarea id="eventNotes" name="notes" rows="3"></textarea>
+            </label>
+            <button class="btn" type="submit">Add to day</button>
+          </form>
+        </aside>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

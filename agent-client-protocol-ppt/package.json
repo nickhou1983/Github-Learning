@@ -1,0 +1,13 @@
+{
+  "name": "agent-client-protocol-ppt",
+  "version": "1.0.0",
+  "description": "Agent Client Protocol (ACP) 介绍 PPT",
+  "main": "create-pptx.js",
+  "scripts": {
+    "build": "node create-pptx.js"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "pptxgenjs": "^3.12.0"
+  }
+}

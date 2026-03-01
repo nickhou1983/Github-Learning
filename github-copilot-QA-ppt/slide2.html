@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #1C2833; padding: 20pt 35pt; display: flex; align-items: center;
+}
+.header-bar {
+  width: 6pt; height: 30pt; background: #BF9A4A; margin-right: 15pt;
+}
+h1 {
+  color: #ffffff; font-size: 26pt; margin: 0;
+}
+.content {
+  padding: 30pt 40pt; display: flex; flex-direction: column; flex: 1;
+}
+.question {
+  color: #1C2833; font-size: 16pt; font-weight: bold; margin: 0 0 15pt 0;
+}
+.box {
+  background: #ffffff; border-radius: 8pt; padding: 20pt 25pt; margin-bottom: 15pt;
+  border-left: 5pt solid #BF9A4A; box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+.point {
+  color: #2E4053; font-size: 13pt; margin: 0 0 10pt 0; line-height: 1.5;
+}
+.highlight {
+  background: #1C2833; color: #ffffff; padding: 15pt 20pt; border-radius: 6pt;
+  margin-top: 10pt;
+}
+.highlight-text {
+  color: #ffffff; font-size: 13pt; margin: 0;
+}
+.accent {
+  color: #BF9A4A;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-bar"></div>
+  <h1>许可管理平台概述</h1>
+</div>
+<div class="content">
+  <p class="question">Q: GitHub Copilot许可管理是在Azure还是M365平台？</p>
+  <div class="box">
+    <p class="point"><b>独立管理平台</b> - GitHub 许可管理独立运行，不在 Azure AD 或 M365 中进行</p>
+    <p class="point"><b>管理控制台</b> - 需在 GitHub 组织设置中进行许可分配和管理</p>
+    <p class="point"><b>账户同步</b> - 用户账户从 Azure AD 同步，但许可管理保持独立</p>
+  </div>
+  <div class="highlight">
+    <p class="highlight-text">💡 <b>关键点：</b>管理员需登录 GitHub 组织设置 → Copilot 许可管理选项进行操作</p>
+  </div>
+</div>
+</body>
+</html>

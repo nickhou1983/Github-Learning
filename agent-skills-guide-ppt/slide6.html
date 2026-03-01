@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #e94560; padding: 15pt 35pt; }
+.header-title { color: #FFFFFF; font-size: 22pt; margin: 0; font-weight: bold; }
+.content { padding: 12pt 35pt; flex: 1; }
+.level { display: flex; align-items: center; gap: 10pt; margin-bottom: 6pt; }
+.level-badge { background: #e94560; padding: 8pt; border-radius: 4pt; min-width: 70pt; text-align: center; }
+.level-badge-text { color: white; font-size: 9pt; font-weight: bold; margin: 0; }
+.level-box { background: white; padding: 8pt 12pt; border-radius: 4pt; flex: 1; }
+.level-title { color: #333333; font-size: 10pt; font-weight: bold; margin: 0 0 2pt 0; }
+.level-text { color: #666666; font-size: 8pt; margin: 0; }
+.arrow { color: #e94560; font-size: 10pt; text-align: center; margin: 2pt 0 2pt 30pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">核心机制：渐进式披露</h1>
+</div>
+<div class="content">
+  <div class="level">
+    <div class="level-badge">
+      <p class="level-badge-text">Level 1 始终加载</p>
+    </div>
+    <div class="level-box">
+      <p class="level-title">元数据（约100 tokens）</p>
+      <p class="level-text">SKILL.md 内的 name + description</p>
+    </div>
+  </div>
+  <p class="arrow">↓</p>
+  <div class="level">
+    <div class="level-badge">
+      <p class="level-badge-text">Level 2 触发加载</p>
+    </div>
+    <div class="level-box">
+      <p class="level-title">指令正文（建议小于5000 tokens）</p>
+      <p class="level-text">SKILL.md 完整内容，匹配成功后加载</p>
+    </div>
+  </div>
+  <p class="arrow">↓</p>
+  <div class="level">
+    <div class="level-badge">
+      <p class="level-badge-text">Level 3 按需加载</p>
+    </div>
+    <div class="level-box">
+      <p class="level-title">资源文件（无大小限制）</p>
+      <p class="level-text">脚本、参考文档等，仅必需时读取</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

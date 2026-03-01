@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #0098FF; padding: 20pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 18pt 40pt; flex: 1; display: flex; gap: 25pt; }
+.left { flex: 1.2; }
+.right { flex: 1; }
+.section-title { color: #1E1E1E; font-size: 14pt; font-weight: bold; margin-bottom: 12pt; }
+.feature-box { background: white; padding: 12pt; border-radius: 8pt; margin-bottom: 10pt; box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.08); }
+.feature-title { color: #0098FF; font-size: 12pt; font-weight: bold; margin-bottom: 4pt; }
+.feature-desc { color: #424242; font-size: 10pt; line-height: 1.4; }
+.code-box { background: #1E1E1E; padding: 15pt; border-radius: 8pt; }
+.code-comment { color: #6A9955; font-family: Courier New, monospace; font-size: 9pt; margin-bottom: 6pt; }
+.code-line { color: #9CDCFE; font-family: Courier New, monospace; font-size: 9pt; margin-bottom: 4pt; }
+.code-string { color: #CE9178; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">使用共享技能</h1>
+</div>
+<div class="content">
+  <div class="left">
+    <h2 class="section-title">社区共享资源</h2>
+    <div class="feature-box">
+      <p class="feature-title">GitHub 技能仓库</p>
+      <p class="feature-desc">发现和安装其他用户创建的实用技能包</p>
+    </div>
+    <div class="feature-box">
+      <p class="feature-title">安装方式</p>
+      <p class="feature-desc">克隆到个人技能目录即可立即使用</p>
+    </div>
+    <div class="feature-box">
+      <p class="feature-title">团队协作</p>
+      <p class="feature-desc">在组织内部共享和统一技能标准</p>
+    </div>
+  </div>
+  <div class="right">
+    <h2 class="section-title">安装示例</h2>
+    <div class="code-box">
+      <p class="code-comment"># 克隆共享技能</p>
+      <p class="code-line">git clone &lt;skill-repo&gt;</p>
+      <p class="code-line">  ~/.copilot/skills/</p>
+      <p class="code-line"></p>
+      <p class="code-comment"># 或项目级别</p>
+      <p class="code-line">git clone &lt;skill-repo&gt;</p>
+      <p class="code-line">  .github/skills/</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

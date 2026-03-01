@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Client Protocol (ACP) 介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            overflow: hidden;
+        }
+        .slide {
+            width: 1200px;
+            height: 675px;
+            padding: 60px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .protocol-icon {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            border-radius: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 60px;
+            box-shadow: 0 20px 60px rgba(0, 212, 255, 0.3);
+        }
+        h1 {
+            font-size: 72px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed, #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+        .subtitle {
+            font-size: 28px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+        .tagline {
+            font-size: 22px;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 800px;
+            line-height: 1.6;
+        }
+        .badges {
+            display: flex;
+            gap: 20px;
+            margin-top: 50px;
+        }
+        .badge {
+            padding: 12px 24px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            font-size: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+        .decorative-line {
+            position: absolute;
+            width: 200px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #00d4ff, transparent);
+            bottom: 100px;
+        }
+        .corner-decoration {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border: 2px solid rgba(0, 212, 255, 0.3);
+            border-radius: 20px;
+        }
+        .top-left {
+            top: 30px;
+            left: 30px;
+            border-right: none;
+            border-bottom: none;
+        }
+        .bottom-right {
+            bottom: 30px;
+            right: 30px;
+            border-left: none;
+            border-top: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <div class="corner-decoration top-left"></div>
+        <div class="corner-decoration bottom-right"></div>
+        
+        <div class="logo-container">
+            <div class="protocol-icon">🔗</div>
+        </div>
+        
+        <h1>Agent Client Protocol</h1>
+        <div class="subtitle">代码编辑器与 AI 编程智能体的标准化通信协议</div>
+        
+        <div class="tagline">
+            ACP 是一种开放标准协议，用于规范代码编辑器/IDE 与 AI 编程智能体之间的通信，
+            类似于语言服务器协议 (LSP) 对语言服务器集成的标准化作用
+        </div>
+        
+        <div class="badges">
+            <div class="badge">🌐 JSON-RPC 2.0</div>
+            <div class="badge">🔄 双向通信</div>
+            <div class="badge">🛠️ MCP 兼容</div>
+            <div class="badge">📦 开放标准</div>
+        </div>
+        
+        <div class="decorative-line"></div>
+    </div>
+</body>
+</html>

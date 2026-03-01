@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #181B24; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header-bar {
+  background: #B165FB; padding: 20pt 40pt; margin: 0;
+}
+.header-bar h1 {
+  color: #FFFFFF; font-size: 28pt; margin: 0;
+}
+.content {
+  padding: 25pt 40pt;
+}
+.comparison-table {
+  display: flex; gap: 20pt;
+}
+.column {
+  flex: 1; background: #252836; border-radius: 8pt; padding: 20pt;
+}
+.column-header {
+  background: #40695B; margin: -20pt -20pt 15pt -20pt;
+  padding: 12pt 20pt; border-radius: 8pt 8pt 0 0;
+}
+.column-header h3 {
+  color: #FFFFFF; font-size: 16pt; margin: 0; text-align: center;
+}
+.column.skills .column-header {
+  background: #B165FB;
+}
+ul {
+  color: #CCCCCC; font-size: 12pt; margin: 0; padding-left: 18pt;
+  line-height: 1.8;
+}
+li {
+  margin-bottom: 8pt;
+}
+</style>
+</head>
+<body>
+<div class="header-bar">
+  <h1>Agent Skills vs 自定义指令</h1>
+</div>
+<div class="content">
+  <div class="comparison-table">
+    <div class="column skills">
+      <div class="column-header">
+        <h3>Agent Skills</h3>
+      </div>
+      <ul>
+        <li>教授专业能力和工作流程</li>
+        <li>跨 VS Code、CLI、Coding Agent 工作</li>
+        <li>包含指令、脚本、示例和资源</li>
+        <li>按需加载特定任务</li>
+        <li>开放标准 (agentskills.io)</li>
+      </ul>
+    </div>
+    <div class="column">
+      <div class="column-header">
+        <h3>自定义指令</h3>
+      </div>
+      <ul>
+        <li>定义编码标准和指南</li>
+        <li>仅限 VS Code 和 GitHub.com</li>
+        <li>仅包含指令内容</li>
+        <li>始终应用或通过 glob 模式</li>
+        <li>VS Code 特有</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>

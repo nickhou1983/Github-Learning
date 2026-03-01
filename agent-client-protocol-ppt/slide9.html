@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>如何使用 ACP</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .slide {
+            width: 1200px;
+            height: 675px;
+            padding: 40px 50px;
+            position: relative;
+        }
+        h2 {
+            font-size: 44px;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .usage-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            height: calc(100% - 90px);
+        }
+        .usage-card {
+            padding: 25px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .card-icon {
+            font-size: 32px;
+        }
+        .card-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #00d4ff;
+        }
+        .step-list {
+            list-style: none;
+        }
+        .step-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 12px;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+        }
+        .step-num {
+            width: 24px;
+            height: 24px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 12px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        .step-text {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.5;
+        }
+        .code-example {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 10px;
+            padding: 15px;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 11px;
+            line-height: 1.5;
+            overflow: auto;
+            margin-top: 15px;
+        }
+        .code-comment { color: #6b7280; }
+        .code-key { color: #00d4ff; }
+        .code-string { color: #22c55e; }
+        .code-bool { color: #fbbf24; }
+        .code-number { color: #a78bfa; }
+        
+        .sdk-badges {
+            display: flex;
+            gap: 10px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+        .sdk-badge {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 8px;
+            font-size: 13px;
+        }
+        .sdk-icon {
+            font-size: 16px;
+        }
+        .resources-section {
+            margin-top: 15px;
+            padding: 15px;
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(124, 58, 237, 0.02));
+            border: 1px solid rgba(124, 58, 237, 0.3);
+            border-radius: 12px;
+        }
+        .resources-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #a78bfa;
+            margin-bottom: 10px;
+        }
+        .resource-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 8px;
+        }
+        .resource-link:last-child {
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h2>📘 如何使用 ACP</h2>
+        
+        <div class="usage-grid">
+            <!-- 作为用户使用 -->
+            <div class="usage-card">
+                <div class="card-header">
+                    <span class="card-icon">👤</span>
+                    <span class="card-title">作为用户使用</span>
+                </div>
+                
+                <ul class="step-list">
+                    <li class="step-item">
+                        <span class="step-num">1</span>
+                        <span class="step-text">选择支持 ACP 的代码编辑器（如 Zed Editor）</span>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-num">2</span>
+                        <span class="step-text">安装或配置支持 ACP 的 Agent（如 Claude Code、Copilot CLI）</span>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-num">3</span>
+                        <span class="step-text">在编辑器中启动 Agent 会话</span>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-num">4</span>
+                        <span class="step-text">通过自然语言与 Agent 交互，完成编码任务</span>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-num">5</span>
+                        <span class="step-text">审核 Agent 的操作请求，授予或拒绝权限</span>
+                    </li>
+                </ul>
+                
+                <div class="sdk-badges">
+                    <div class="sdk-badge">
+                        <span class="sdk-icon">⚡</span>
+                        <span>Zed Editor</span>
+                    </div>
+                    <div class="sdk-badge">
+                        <span class="sdk-icon">🧠</span>
+                        <span>Claude Code</span>
+                    </div>
+                    <div class="sdk-badge">
+                        <span class="sdk-icon">🐙</span>
+                        <span>GitHub Copilot</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 作为开发者集成 -->
+            <div class="usage-card">
+                <div class="card-header">
+                    <span class="card-icon">🛠️</span>
+                    <span class="card-title">作为开发者集成</span>
+                </div>
+                
+                <ul class="step-list">
+                    <li class="step-item">
+                        <span class="step-num">1</span>
+                        <span class="step-text">阅读 ACP 规范文档，理解协议结构</span>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-num">2</span>
+                        <span class="step-text">选择 SDK：Rust / TypeScript / Python</span>
+                    </li>
+                    <li class="step-item">
+                        <span class="step-num">3</span>
+                        <span class="step-text">实现 Client 或 Agent 端的协议处理</span>
+                    </li>
+                </ul>
+                
+                <div class="code-example">
+<span class="code-comment">// TypeScript SDK 示例</span>
+<span class="code-key">import</span> { AcpAgent } <span class="code-key">from</span> <span class="code-string">'@acp/sdk'</span>;
+
+<span class="code-key">const</span> agent = <span class="code-key">new</span> AcpAgent({
+  <span class="code-key">name</span>: <span class="code-string">"my-agent"</span>,
+  <span class="code-key">version</span>: <span class="code-string">"1.0.0"</span>,
+  <span class="code-key">capabilities</span>: {
+    <span class="code-key">promptCapabilities</span>: { <span class="code-key">image</span>: <span class="code-bool">true</span> }
+  }
+});
+                </div>
+                
+                <div class="sdk-badges">
+                    <div class="sdk-badge">
+                        <span class="sdk-icon">🦀</span>
+                        <span>Rust SDK</span>
+                    </div>
+                    <div class="sdk-badge">
+                        <span class="sdk-icon">📘</span>
+                        <span>TypeScript SDK</span>
+                    </div>
+                    <div class="sdk-badge">
+                        <span class="sdk-icon">🐍</span>
+                        <span>Python SDK</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 资源链接 -->
+            <div class="usage-card" style="grid-column: span 2;">
+                <div class="card-header">
+                    <span class="card-icon">📚</span>
+                    <span class="card-title">开发资源</span>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+                    <div class="resources-section">
+                        <div class="resources-title">📖 文档</div>
+                        <div class="resource-link">
+                            <span>🌐</span>
+                            <span>agentclientprotocol.com</span>
+                        </div>
+                        <div class="resource-link">
+                            <span>📋</span>
+                            <span>Protocol Schema</span>
+                        </div>
+                    </div>
+                    
+                    <div class="resources-section">
+                        <div class="resources-title">💻 代码仓库</div>
+                        <div class="resource-link">
+                            <span>🐙</span>
+                            <span>github.com/agentclientprotocol</span>
+                        </div>
+                        <div class="resource-link">
+                            <span>⚡</span>
+                            <span>zed-industries/agent-client-protocol</span>
+                        </div>
+                    </div>
+                    
+                    <div class="resources-section">
+                        <div class="resources-title">🧪 示例项目</div>
+                        <div class="resource-link">
+                            <span>📦</span>
+                            <span>SDK Examples</span>
+                        </div>
+                        <div class="resource-link">
+                            <span>🔧</span>
+                            <span>Reference Implementations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

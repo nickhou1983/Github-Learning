@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 18pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 { color: #FFFFFF; font-size: 20pt; margin: 0; }
+.header-num { color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0; }
+.content {
+  flex: 1; padding: 14pt 28pt 10pt 28pt; display: flex; flex-direction: column;
+}
+.subtitle {
+  color: #8B949E; font-size: 10pt; margin: 0 0 10pt 0;
+}
+.flow-row {
+  display: flex; gap: 12pt; margin-bottom: 12pt;
+}
+.flow-card {
+  flex: 1; background: #161B22; border: 1pt solid rgba(255,255,255,0.08);
+  border-radius: 8pt; padding: 10pt 12pt;
+}
+.flow-card-highlight {
+  flex: 1; background: rgba(0,201,167,0.06); border: 1pt solid rgba(0,201,167,0.25);
+  border-radius: 8pt; padding: 10pt 12pt;
+}
+.flow-title { color: #FFFFFF; font-size: 10pt; margin: 0 0 5pt 0; }
+.flow-card p { color: #C9D1D9; font-size: 8.5pt; margin: 0 0 2pt 0; line-height: 1.35; }
+.flow-card-highlight p { color: #C9D1D9; font-size: 8.5pt; margin: 0 0 2pt 0; line-height: 1.35; }
+.highlight { color: #58A6FF; font-size: 8.5pt; margin: 0; }
+.section-label {
+  color: #00C9A7; font-size: 9pt; margin: 0 0 6pt 0; letter-spacing: 1pt;
+}
+.arrow-text { color: #484F58; font-size: 16pt; margin: 0; text-align: center; line-height: 1; }
+.arrow-col { display: flex; align-items: center; justify-content: center; width: 20pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">05</p>
+  <h2>Agent Teams（Claude Code 独有）</h2>
+</div>
+<div class="content">
+  <p class="subtitle">Agent Teams 是 Claude Code 独有的重量级协作框架，Codex CLI 无对应功能</p>
+  <div class="flow-row">
+    <div class="flow-card-highlight">
+      <p class="flow-title"><b>Team Lead 协调者</b></p>
+      <p>拆分任务并创建共享任务列表</p>
+      <p>可审批 Teammate 的实施计划</p>
+      <p>直接与任何 Teammate 对话/重定向</p>
+      <p class="highlight">TeammateIdle / TaskCompleted 钩子</p>
+    </div>
+    <div class="arrow-col"><p class="arrow-text">&harr;</p></div>
+    <div class="flow-card-highlight">
+      <p class="flow-title"><b>Teammates 队友</b></p>
+      <p>独立 Claude 实例，各自工作区</p>
+      <p>完成后自动认领下一个任务</p>
+      <p>可互相发消息、挑战对方理论</p>
+      <p class="highlight">文件锁保证无竞争写入</p>
+    </div>
+  </div>
+  <div class="flow-row">
+    <div class="flow-card">
+      <p class="flow-title"><b>共享任务列表</b></p>
+      <p>pending / in-progress / completed 三态</p>
+      <p>支持任务依赖关系</p>
+    </div>
+    <div class="flow-card">
+      <p class="flow-title"><b>显示模式</b></p>
+      <p>In-process 单终端 (Shift+Down 切换)</p>
+      <p>Split panes (tmux/iTerm2 分屏)</p>
+    </div>
+    <div class="flow-card">
+      <p class="flow-title"><b>开销提醒</b></p>
+      <p>每个 Teammate 是独立 Claude 实例</p>
+      <p>约 7x 标准会话 token 开销</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

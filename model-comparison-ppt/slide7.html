@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #1C2833;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #2E4053;
+  padding: 12pt 30pt;
+}
+.header-title {
+  color: #FFFFFF;
+  font-size: 20pt;
+  font-weight: bold;
+  margin: 0;
+}
+.content {
+  padding: 15pt 30pt;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12pt;
+}
+.summary-grid {
+  display: flex;
+  gap: 15pt;
+}
+.summary-card {
+  flex: 1;
+  border-radius: 8pt;
+  padding: 12pt;
+}
+.openai-bg { background: #5EA8A7; }
+.anthropic-bg { background: #FE4447; }
+.summary-name {
+  font-size: 12pt;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin: 0 0 8pt 0;
+}
+.advantage-list {
+  margin: 0;
+  padding-left: 12pt;
+}
+.advantage-list li {
+  color: #FFFFFF;
+  font-size: 9pt;
+  margin-bottom: 4pt;
+  line-height: 1.3;
+}
+.conclusion-box {
+  background: #2E4053;
+  border-radius: 8pt;
+  padding: 12pt;
+}
+.conclusion-title {
+  font-size: 12pt;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin: 0 0 10pt 0;
+}
+.recommendation {
+  display: flex;
+  gap: 12pt;
+}
+.rec-card {
+  flex: 1;
+  background: rgba(255,255,255,0.1);
+  border-radius: 6pt;
+  padding: 10pt;
+}
+.rec-title {
+  font-size: 9pt;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin: 0 0 4pt 0;
+}
+.rec-text {
+  font-size: 8pt;
+  color: #AAB7B8;
+  margin: 0;
+  line-height: 1.3;
+}
+.rec-model {
+  font-size: 10pt;
+  font-weight: bold;
+  margin: 6pt 0 0 0;
+}
+.openai-rec { color: #5EA8A7; }
+.anthropic-rec { color: #FE4447; }
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-title">总结与选型建议</p>
+</div>
+<div class="content">
+  <div class="summary-grid">
+    <div class="summary-card openai-bg">
+      <p class="summary-name">GPT-5.2 Codex 优势</p>
+      <ul class="advantage-list">
+        <li>速度快 63% (137 vs 84 tokens/s)</li>
+        <li>价格便宜 50% ($4.8 vs $10/1M)</li>
+        <li>上下文窗口大 2x (400K vs 200K)</li>
+        <li>指令遵循强 (78% vs 58%)</li>
+      </ul>
+    </div>
+    <div class="summary-card anthropic-bg">
+      <p class="summary-name">Claude Opus 4.5 优势</p>
+      <ul class="advantage-list">
+        <li>智能指数略高 (50 vs 49)</li>
+        <li>代理编码能力强 (47% vs 37%)</li>
+        <li>知识准确性高，幻觉率低</li>
+        <li>复杂推理任务稳定</li>
+      </ul>
+    </div>
+  </div>
+  <div class="conclusion-box">
+    <p class="conclusion-title">选型建议</p>
+    <div class="recommendation">
+      <div class="rec-card">
+        <p class="rec-title">追求性价比 / 高吞吐量</p>
+        <p class="rec-text">大量请求、控制成本、超长代码上下文</p>
+        <p class="rec-model openai-rec">推荐: GPT-5.2 Codex</p>
+      </div>
+      <div class="rec-card">
+        <p class="rec-title">追求最高质量 / 复杂代理任务</p>
+        <p class="rec-text">代理编码、知识准确性、复杂推理</p>
+        <p class="rec-model anthropic-rec">推荐: Claude Opus 4.5</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

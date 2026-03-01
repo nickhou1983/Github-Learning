@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #B165FB; padding: 20pt 30pt;
+}
+h1 { color: #ffffff; font-size: 28pt; margin: 0; }
+.content {
+  padding: 30pt; flex: 1; display: flex; gap: 30pt;
+}
+.left-col { flex: 1; }
+.right-col { flex: 1; }
+.section-title {
+  color: #B165FB; font-size: 18pt; font-weight: bold; margin-bottom: 15pt;
+}
+ul {
+  color: #ffffff; font-size: 15pt; line-height: 1.8; margin: 0; padding-left: 20pt;
+}
+li { margin-bottom: 8pt; }
+.code-box {
+  background: #2a2e3a; border-radius: 6pt; padding: 15pt; margin-top: 20pt;
+  border: 1pt solid #40695B;
+}
+.code-text {
+  color: #40695B; font-family: Courier New, monospace; font-size: 12pt;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Key Features</h1>
+</div>
+<div class="content">
+  <div class="left-col">
+    <p class="section-title">Capabilities</p>
+    <ul>
+      <li>Execute shell commands</li>
+      <li>Read and edit files</li>
+      <li>Search codebase with grep/glob</li>
+      <li>Run tests and builds</li>
+      <li>Git operations</li>
+      <li>Web search for docs</li>
+    </ul>
+  </div>
+  <div class="right-col">
+    <p class="section-title">Example Usage</p>
+    <div class="code-box">
+      <p class="code-text">$ gh copilot</p>
+      <p class="code-text">> Find all TODO comments</p>
+      <p class="code-text">> Create a new React component</p>
+      <p class="code-text">> Fix the failing tests</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #181B24; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #181B24; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header-bar {
+  background: #40695B; padding: 12pt 40pt; margin: 0;
+}
+.header-bar h1 {
+  color: #FFFFFF; font-size: 22pt; margin: 0;
+}
+.content {
+  padding: 15pt 40pt;
+}
+.intro-text {
+  color: #CCCCCC; font-size: 12pt; margin: 0 0 15pt 0;
+}
+.levels {
+  display: flex; gap: 12pt;
+}
+.level-card {
+  flex: 1; background: #252836; border-radius: 8pt; padding: 12pt;
+}
+.level-number {
+  background: #B165FB; padding: 3pt 8pt; border-radius: 4pt;
+  display: inline-block; margin-bottom: 8pt;
+}
+.level-number p {
+  color: #FFFFFF; font-size: 11pt; margin: 0; font-weight: bold;
+}
+.level-card h3 {
+  color: #FFFFFF; font-size: 13pt; margin: 0 0 8pt 0;
+}
+.level-card p {
+  color: #AAAAAA; font-size: 10pt; margin: 0;
+  line-height: 1.4;
+}
+.arrow {
+  display: flex; align-items: center; color: #40695B; font-size: 20pt;
+}
+</style>
+</head>
+<body>
+<div class="header-bar">
+  <h1>Copilot 如何使用 Skills</h1>
+</div>
+<div class="content">
+  <p class="intro-text">渐进式加载：仅在需要时高效加载内容</p>
+  <div class="levels">
+    <div class="level-card">
+      <div class="level-number"><p>Level 1</p></div>
+      <h3>技能发现</h3>
+      <p>Copilot 通过读取 YAML 元数据了解可用技能的名称和描述</p>
+    </div>
+    <div class="arrow"><p>→</p></div>
+    <div class="level-card">
+      <div class="level-number"><p>Level 2</p></div>
+      <h3>指令加载</h3>
+      <p>当请求匹配技能描述时，加载 SKILL.md 正文内容</p>
+    </div>
+    <div class="arrow"><p>→</p></div>
+    <div class="level-card">
+      <div class="level-number"><p>Level 3</p></div>
+      <h3>资源访问</h3>
+      <p>按需访问技能目录中的脚本、示例和文档</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

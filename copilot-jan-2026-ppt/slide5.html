@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0d1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #059669; padding: 16pt 40pt;
+}
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.content {
+  padding: 16pt 40pt;
+}
+h2 { color: #10b981; font-size: 13pt; margin: 0 0 10pt 0; }
+.grid {
+  display: flex; gap: 14pt; margin-bottom: 14pt;
+}
+.card {
+  flex: 1; background: #161b22; padding: 12pt; border-radius: 6pt;
+}
+.card h3 { color: #ffffff; font-size: 11pt; margin: 0 0 6pt 0; }
+.card p { color: #8b949e; font-size: 9pt; line-height: 1.3; margin: 0 0 6pt 0; }
+.code { color: #58a6ff; font-family: monospace; font-size: 9pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Copilot CLI 重大更新</h1>
+</div>
+<div class="content">
+  <h2>Plan Mode · 先规划后执行</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Plan Mode [NEW]</h3>
+      <p>按 Shift+Tab 进入规划模式。Copilot 会分析请求、提出澄清问题、确认假设，然后构建结构化实现计划。</p>
+      <p class="code">Shift + Tab 切换</p>
+    </div>
+    <div class="card">
+      <h3>实时引导对话</h3>
+      <p>在 Copilot 思考时发送后续消息，或排队额外指令。拒绝权限请求时可提供内联反馈。</p>
+    </div>
+    <div class="card">
+      <h3>后台委托</h3>
+      <p>用 &amp; 前缀将任务委托给云端 coding agent 异步执行，释放终端处理其他工作。</p>
+      <p class="code">&amp; "fix all tests"</p>
+    </div>
+  </div>
+  <h2>Context · 上下文管理</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>自动压缩</h3>
+      <p>达到 95% token 限制时自动压缩历史，实现无限长会话。</p>
+      <p class="code">/compact</p>
+    </div>
+    <div class="card">
+      <h3>代码审查</h3>
+      <p>新增 /review 命令直接在 CLI 分析代码变更，提交前快速检查。</p>
+      <p class="code">/review</p>
+    </div>
+    <div class="card">
+      <h3>仓库记忆</h3>
+      <p>Copilot 可跨会话记住代码库的约定、模式和偏好。</p>
+    </div>
+    <div class="card">
+      <h3>可视化</h3>
+      <p>查看 token 使用详情。</p>
+      <p class="code">/context</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

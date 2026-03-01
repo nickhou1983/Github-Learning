@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #238636; padding: 15pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 20pt; margin: 0; font-weight: bold; }
+.header-num { color: #8FD68F; font-size: 12pt; margin-top: 3pt; }
+.content { padding: 12pt 40pt; flex: 1; display: flex; gap: 15pt; }
+.left { flex: 1; }
+.right { flex: 1; background: #1E1E1E; border-radius: 6pt; padding: 10pt; overflow: hidden; }
+.scenario { background: white; padding: 10pt; border-radius: 6pt; margin-bottom: 8pt; box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1); }
+.scenario-title { color: #238636; font-size: 12pt; font-weight: bold; margin-bottom: 4pt; }
+.scenario-desc { color: #424242; font-size: 9pt; line-height: 1.4; }
+.copilot-way { background: #E6F4EA; padding: 8pt; border-radius: 5pt; border-left: 3pt solid #238636; }
+.copilot-title { color: #238636; font-size: 10pt; font-weight: bold; margin-bottom: 4pt; }
+.copilot-list { color: #1E1E1E; font-size: 8pt; line-height: 1.4; margin: 0; padding-left: 12pt; }
+.copilot-list li { margin-bottom: 1pt; }
+.code { font-family: Consolas, monospace; font-size: 8pt; color: #D4D4D4; line-height: 1.4; }
+.comment { color: #6A9955; }
+.keyword { color: #569CD6; }
+.string { color: #CE9178; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">场景1：需求生成设计文档</h1>
+  <p class="header-num">支持 PPT、Word、Excel、PDF 等格式</p>
+</div>
+<div class="content">
+  <div class="left">
+    <div class="scenario">
+      <h3 class="scenario-title">📋 场景描述</h3>
+      <p class="scenario-desc">根据用户提供的系统需求文档，自动分析并生成标准格式的软件设计文档（如系统架构图、模块划分、接口定义、表结构等）</p>
+    </div>
+    <div class="copilot-way">
+      <h3 class="copilot-title">🤖 Copilot 解决方案</h3>
+      <ul class="copilot-list">
+        <li>使用 Agent Mode 分析需求文档</li>
+        <li>自动提取关键业务实体和关系</li>
+        <li>生成 Mermaid 架构图和流程图</li>
+        <li>结合 Skills 生成 PPT/Word 文档</li>
+        <li>支持 Markdown 转多种格式</li>
+      </ul>
+    </div>
+  </div>
+  <div class="right">
+    <p class="code"><span class="comment">// 使用 Copilot Chat 生成设计文档</span><br><br><span class="keyword">提示词示例：</span><br><br><span class="string">"请根据以下需求描述，生成系统<br>设计文档，包括：<br>1. 系统架构图 (Mermaid)<br>2. 模块划分说明<br>3. 数据库表结构设计<br>4. API 接口清单"</span></p>
+  </div>
+</div>
+</body>
+</html>

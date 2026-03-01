@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 18pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 { color: #FFFFFF; font-size: 20pt; margin: 0; }
+.header-num { color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0; }
+.content {
+  flex: 1; padding: 16pt 28pt 12pt 28pt; display: flex; flex-direction: column; gap: 10pt;
+}
+.section-title {
+  color: #00C9A7; font-size: 12pt; margin: 0 0 4pt 0; letter-spacing: 0.5pt;
+}
+.arch-row {
+  display: flex; gap: 16pt; flex: 1;
+}
+.arch-box {
+  flex: 1; background: #161B22; border: 1pt solid rgba(255,255,255,0.08);
+  border-radius: 8pt; padding: 12pt 14pt;
+  display: flex; flex-direction: column;
+}
+.arch-box-title {
+  color: #FFFFFF; font-size: 11pt; margin: 0 0 6pt 0;
+}
+.arch-box p {
+  color: #C9D1D9; font-size: 8.5pt; margin: 0 0 3pt 0; line-height: 1.4;
+}
+.highlight { color: #58A6FF; font-size: 8.5pt; margin: 0 0 3pt 0; }
+.layer-badge {
+  background: rgba(0,201,167,0.12); border: 1pt solid rgba(0,201,167,0.3);
+  border-radius: 4pt; padding: 3pt 8pt; display: inline-block; margin-bottom: 6pt;
+}
+.layer-badge p {
+  color: #00C9A7; font-size: 8pt; margin: 0;
+}
+.single-badge {
+  background: rgba(255,165,0,0.12); border: 1pt solid rgba(255,165,0,0.3);
+  border-radius: 4pt; padding: 3pt 8pt; display: inline-block; margin-bottom: 6pt;
+}
+.single-badge p {
+  color: #FFA500; font-size: 8pt; margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">04</p>
+  <h2>多代理架构差异：体系设计</h2>
+</div>
+<div class="content">
+  <div class="arch-row">
+    <div class="arch-box">
+      <div class="layer-badge"><p>双层架构</p></div>
+      <p class="arch-box-title">Claude Code 多代理体系</p>
+      <p><b>第一层：Subagents（子代理）</b></p>
+      <p>轻量级委托，Markdown 定义，丰富配置</p>
+      <p>支持 Hooks / Skills 注入 / 持久化记忆 / MCP</p>
+      <p class="highlight">前台/后台运行 · Worktree 隔离 · 子代理恢复</p>
+      <p><b>第二层：Agent Teams（代理团队）</b></p>
+      <p>独立 Claude 实例，Team Lead + Teammates</p>
+      <p>共享任务列表 · 邮筒消息系统 · 计划审批</p>
+      <p class="highlight">队友间可直接通信、挑战彼此发现</p>
+    </div>
+    <div class="arch-box">
+      <div class="single-badge"><p>单层架构</p></div>
+      <p class="arch-box-title">Codex CLI 多代理体系</p>
+      <p><b>多代理模型（Multi-agents）</b></p>
+      <p>由主 Agent 编排，并行子代理执行</p>
+      <p>TOML 配置定义角色和模型</p>
+      <p>model_reasoning_effort 推理力度控制</p>
+      <p class="highlight">max_threads 并发限制 · 自动并行</p>
+      <p><b>无代理间直接通信</b></p>
+      <p>子代理仅向父级汇报结果</p>
+      <p>扇出并行 → 汇总返回 模式</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

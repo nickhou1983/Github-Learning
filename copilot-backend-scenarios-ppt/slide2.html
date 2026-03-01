@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #0098FF; padding: 15pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 22pt; margin: 0; font-weight: bold; }
+.content { padding: 15pt 40pt; flex: 1; }
+.intro-text { color: #1E1E1E; font-size: 12pt; line-height: 1.4; margin-bottom: 12pt; }
+.categories { display: flex; gap: 12pt; }
+.category { flex: 1; background: white; padding: 10pt; border-radius: 6pt; box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1); border-left: 3pt solid #0098FF; }
+.cat-title { color: #0098FF; font-size: 12pt; font-weight: bold; margin-bottom: 6pt; }
+.cat-list { color: #424242; font-size: 9pt; line-height: 1.5; margin: 0; padding-left: 12pt; }
+.cat-list li { margin-bottom: 2pt; }
+.highlight { color: #238636; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">场景分类概览</h1>
+</div>
+<div class="content">
+  <p class="intro-text">GitHub Copilot 作为 AI 编程助手，可以全面覆盖后端开发的 <span class="highlight">15个核心场景</span>，分为三大类别：</p>
+  <div class="categories">
+    <div class="category">
+      <h3 class="cat-title">📝 代码生成与补全</h3>
+      <ul class="cat-list">
+        <li>需求生成设计文档</li>
+        <li>生成完整API项目</li>
+        <li>生成系统框架类</li>
+        <li>生成数据库表结构</li>
+        <li>生成数据实体类</li>
+        <li>单表/多表增删改查</li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3 class="cat-title">🔄 代码优化与重构</h3>
+      <ul class="cat-list">
+        <li>代码质量审查</li>
+        <li>SQL语句优化</li>
+        <li>旧代码语言改写</li>
+        <li>修复Fortify扫描漏洞</li>
+        <li>业务逻辑代码生成</li>
+      </ul>
+    </div>
+    <div class="category">
+      <h3 class="cat-title">📚 文档与注释</h3>
+      <ul class="cat-list">
+        <li>增加/省代码注释</li>
+        <li>自动生成API文档</li>
+        <li>代码可读性提升</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #68217A; padding: 20pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 24pt; margin: 0; font-weight: bold; }
+.content { padding: 18pt 40pt; flex: 1; display: flex; gap: 20pt; }
+.column { flex: 1; background: white; padding: 15pt; border-radius: 8pt; box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); }
+.col-title { color: #1E1E1E; font-size: 14pt; font-weight: bold; margin-bottom: 12pt; text-align: center; }
+.row { display: flex; margin-bottom: 8pt; }
+.label { color: #424242; font-size: 10pt; width: 55pt; font-weight: bold; }
+.value { color: #424242; font-size: 10pt; flex: 1; }
+.skills { color: #0098FF; }
+.instructions { color: #68217A; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">Agent Skills vs Custom Instructions</h1>
+</div>
+<div class="content">
+  <div class="column">
+    <h2 class="col-title skills">Agent Skills</h2>
+    <div class="row"><p class="label">目的</p><p class="value">教授专业能力和工作流</p></div>
+    <div class="row"><p class="label">可移植性</p><p class="value">跨 VS Code、CLI、coding agent</p></div>
+    <div class="row"><p class="label">内容</p><p class="value">指令、脚本、示例、资源</p></div>
+    <div class="row"><p class="label">范围</p><p class="value">任务特定，按需加载</p></div>
+    <div class="row"><p class="label">标准</p><p class="value">开放标准 (agentskills.io)</p></div>
+  </div>
+  <div class="column">
+    <h2 class="col-title instructions">Custom Instructions</h2>
+    <div class="row"><p class="label">目的</p><p class="value">定义编码标准和指南</p></div>
+    <div class="row"><p class="label">可移植性</p><p class="value">仅 VS Code 和 GitHub.com</p></div>
+    <div class="row"><p class="label">内容</p><p class="value">仅指令</p></div>
+    <div class="row"><p class="label">范围</p><p class="value">始终应用或 glob 模式</p></div>
+    <div class="row"><p class="label">标准</p><p class="value">VS Code 特定</p></div>
+  </div>
+</div>
+</body>
+</html>

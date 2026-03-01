@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0d1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #0ea5e9; padding: 14pt 40pt;
+}
+h1 { color: #ffffff; font-size: 22pt; margin: 0; }
+.content {
+  padding: 16pt 40pt; display: flex; gap: 18pt;
+}
+.card {
+  flex: 1; background: #161b22; padding: 14pt; border-radius: 6pt;
+}
+.card h3 { color: #38bdf8; font-size: 12pt; margin: 0 0 8pt 0; }
+.card p { color: #8b949e; font-size: 9pt; line-height: 1.3; margin: 0 0 6pt 0; }
+.provider { background: #21262d; padding: 5pt 8pt; margin-bottom: 4pt; border-radius: 4pt; }
+.provider p { color: #c9d1d9; font-size: 9pt; margin: 0; }
+.new { color: #238636; font-size: 8pt; font-weight: bold; }
+.feature h4 { color: #c9d1d9; font-size: 9pt; margin: 0 0 3pt 0; }
+.feature p { color: #8b949e; font-size: 8pt; margin: 0 0 8pt 0; }
+.note { background: #21262d; padding: 8pt; border-radius: 4pt; }
+.note p { color: #8b949e; font-size: 9pt; margin: 0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>BYOK · 自带密钥增强</h1>
+</div>
+<div class="content">
+  <div class="card">
+    <h3>新增提供商支持</h3>
+    <p>企业可使用自己的 API 密钥连接更多 LLM 提供商</p>
+    <div class="provider"><p>OpenAI</p></div>
+    <div class="provider"><p>Anthropic (Claude)</p></div>
+    <div class="provider"><p>Microsoft Foundry</p></div>
+    <div class="provider"><p>xAI (Grok)</p></div>
+    <div class="provider"><p>AWS Bedrock <span class="new">[NEW]</span></p></div>
+    <div class="provider"><p>Google AI Studio <span class="new">[NEW]</span></p></div>
+    <div class="provider"><p>OpenAI-Compatible <span class="new">[NEW]</span></p></div>
+  </div>
+  <div class="card">
+    <h3>新功能特性</h3>
+    <div class="feature">
+      <h4>Responses API 支持</h4>
+      <p>启用结构化输出和更丰富的多模态交互</p>
+    </div>
+    <div class="feature">
+      <h4>最大上下文窗口配置</h4>
+      <p>管理员可定义上下文窗口大小，平衡成本与性能</p>
+    </div>
+    <div class="feature">
+      <h4>流式响应</h4>
+      <p>实时显示生成内容，无需等待完成</p>
+    </div>
+    <div class="note">
+      <p><b>适用范围：</b>GitHub Enterprise 和 Business 客户。在企业或组织设置中配置 API 密钥即可使用</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #e94560; padding: 15pt 35pt; }
+.header-title { color: #FFFFFF; font-size: 22pt; margin: 0; font-weight: bold; }
+.content { padding: 15pt 35pt; flex: 1; }
+.structure { display: flex; gap: 8pt; flex-wrap: wrap; }
+.box { background: white; padding: 10pt; border-radius: 5pt; width: 115pt; }
+.box-title { color: #e94560; font-size: 9pt; font-weight: bold; margin: 0 0 4pt 0; }
+.box-text { color: #333333; font-size: 8pt; margin: 0; line-height: 1.3; }
+.note { color: #666666; font-size: 8pt; margin-top: 8pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">Skill 的标准结构</h1>
+</div>
+<div class="content">
+  <div class="structure">
+    <div class="box">
+      <p class="box-title">SKILL.md（必需）</p>
+      <p class="box-text">核心指令文档，元数据和工作流程</p>
+    </div>
+    <div class="box">
+      <p class="box-title">Scripts/</p>
+      <p class="box-text">预写的程序脚本，Agent 可直接调用</p>
+    </div>
+    <div class="box">
+      <p class="box-title">Reference/</p>
+      <p class="box-text">参考文档，格式解析指南</p>
+    </div>
+    <div class="box">
+      <p class="box-title">Assets/</p>
+      <p class="box-text">可用资源，模板素材文件</p>
+    </div>
+    <div class="box">
+      <p class="box-title">Sub-Skills</p>
+      <p class="box-text">子技能文档，按需加载</p>
+    </div>
+  </div>
+  <p class="note">只有 SKILL.md 是必需的，其他均为可选</p>
+</div>
+</body>
+</html>

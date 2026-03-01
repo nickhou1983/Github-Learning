@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #FFFFFF;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1C2833;
+  padding: 15pt 30pt;
+}
+.header-title {
+  color: #FFFFFF;
+  font-size: 20pt;
+  font-weight: bold;
+  margin: 0;
+}
+.content {
+  display: flex;
+  flex-direction: row;
+  padding: 15pt 30pt;
+  gap: 20pt;
+  flex: 1;
+}
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.card {
+  background: #F4F6F6;
+  border-radius: 6pt;
+  padding: 12pt;
+}
+.card-title {
+  font-size: 10pt;
+  font-weight: bold;
+  color: #1C2833;
+  margin: 0 0 8pt 0;
+}
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5pt;
+}
+.metric-label {
+  font-size: 9pt;
+  color: #666666;
+  margin: 0;
+}
+.metric-value {
+  font-size: 14pt;
+  font-weight: bold;
+  margin: 0;
+}
+.openai-val { color: #277884; }
+.anthropic-val { color: #FE4447; }
+.winner-tag {
+  background: #5EA8A7;
+  color: #FFFFFF;
+  padding: 2pt 6pt;
+  border-radius: 8pt;
+  font-size: 7pt;
+  font-weight: bold;
+}
+.winner-text {
+  font-size: 7pt;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin: 0;
+}
+.price-card {
+  background: #1C2833;
+  border-radius: 6pt;
+  padding: 12pt;
+}
+.price-title {
+  font-size: 10pt;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin: 0 0 8pt 0;
+}
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4pt 0;
+  border-bottom: 1pt solid #2E4053;
+}
+.price-row-last {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4pt 0;
+}
+.price-label {
+  font-size: 9pt;
+  color: #AAB7B8;
+  margin: 0;
+}
+.price-openai {
+  font-size: 11pt;
+  font-weight: bold;
+  color: #5EA8A7;
+  margin: 0;
+}
+.price-anthropic {
+  font-size: 11pt;
+  font-weight: bold;
+  color: #FE4447;
+  margin: 0;
+}
+.chart-area {
+  background: #F4F6F6;
+  border-radius: 6pt;
+  flex: 1;
+}
+.summary-box {
+  background: #E8F6F6;
+  border-left: 3pt solid #5EA8A7;
+  padding: 10pt;
+  border-radius: 0 6pt 6pt 0;
+}
+.summary-text {
+  font-size: 9pt;
+  color: #333333;
+  margin: 0;
+  line-height: 1.4;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-title">性能与价格对比</p>
+</div>
+<div class="content">
+  <div class="col">
+    <div class="card">
+      <p class="card-title">输出速度 (Tokens/秒)</p>
+      <div class="metric-row">
+        <p class="metric-label">GPT-5.2 Codex</p>
+        <p class="metric-value openai-val">137</p>
+        <div class="winner-tag"><p class="winner-text">更快</p></div>
+      </div>
+      <div class="metric-row">
+        <p class="metric-label">Claude Opus 4.5</p>
+        <p class="metric-value anthropic-val">84</p>
+      </div>
+    </div>
+    <div class="card">
+      <p class="card-title">端到端响应时间</p>
+      <div class="metric-row">
+        <p class="metric-label">GPT-5.2 Codex</p>
+        <p class="metric-value openai-val">28.2s</p>
+        <div class="winner-tag"><p class="winner-text">更快</p></div>
+      </div>
+      <div class="metric-row">
+        <p class="metric-label">Claude Opus 4.5</p>
+        <p class="metric-value anthropic-val">31.5s</p>
+      </div>
+    </div>
+    <div class="price-card">
+      <p class="price-title">API 定价 (USD / 1M Tokens)</p>
+      <div class="price-row">
+        <p class="price-label">输入价格</p>
+        <p class="price-openai">$1.75</p>
+        <p class="price-anthropic">$14.00</p>
+      </div>
+      <div class="price-row-last">
+        <p class="price-label">输出价格</p>
+        <p class="price-openai">$5.00</p>
+        <p class="price-anthropic">$25.00</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div id="chart" class="placeholder chart-area"></div>
+    <div class="summary-box">
+      <p class="summary-text">GPT-5.2 Codex 速度快 63%，价格约为 Claude 的一半，性价比优势明显。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

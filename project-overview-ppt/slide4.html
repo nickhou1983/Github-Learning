@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #161B22; padding: 15pt 30pt;
+  border-bottom: 2pt solid #30363D;
+}
+.header h1 {
+  color: #B165FB; font-size: 22pt; margin: 0;
+}
+.content {
+  flex: 1; padding: 20pt 30pt;
+}
+.intro {
+  color: #8B949E; font-size: 12pt; margin: 0 0 20pt 0; line-height: 1.5;
+}
+.feature-grid {
+  display: flex; flex-wrap: wrap; gap: 15pt;
+}
+.feature {
+  width: 200pt; background: #161B22; border-radius: 8pt;
+  padding: 15pt; border-top: 3pt solid #B165FB;
+}
+.feature h3 {
+  color: #FFFFFF; font-size: 12pt; margin: 0 0 8pt 0;
+}
+.feature p {
+  color: #8B949E; font-size: 9pt; margin: 0; line-height: 1.4;
+}
+.feature2 { border-top-color: #40695B; }
+.feature3 { border-top-color: #58A6FF; }
+.feature4 { border-top-color: #F78166; }
+.feature5 { border-top-color: #3FB950; }
+.feature6 { border-top-color: #FFA657; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Copilot Memory 核心功能</h1>
+</div>
+<div class="content">
+  <p class="intro">GitHub Copilot 正在构建跨代理记忆系统，让 AI 代理能够在整个开发生命周期中学习和改进。</p>
+  <div class="feature-grid">
+    <div class="feature">
+      <h3>累积知识库</h3>
+      <p>从孤立交互转向持久记忆，每次使用都让 Copilot 更了解代码库</p>
+    </div>
+    <div class="feature feature2">
+      <h3>即时验证</h3>
+      <p>通过代码引用实时验证存储的记忆，确保信息准确性</p>
+    </div>
+    <div class="feature feature3">
+      <h3>支持的代理</h3>
+      <p>Copilot coding agent、CLI、code review 均支持记忆功能</p>
+    </div>
+    <div class="feature feature4">
+      <h3>工具调用创建</h3>
+      <p>记忆作为工具实现，代理发现有价值内容时自动调用</p>
+    </div>
+    <div class="feature feature5">
+      <h3>隐私保护</h3>
+      <p>默认关闭，完全可选，用户可在设置中启用</p>
+    </div>
+    <div class="feature feature6">
+      <h3>处理复杂场景</h3>
+      <p>支持代码变更、分支切换、矛盾信息等复杂情况</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

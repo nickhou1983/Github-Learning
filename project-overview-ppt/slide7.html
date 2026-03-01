@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #161B22; padding: 15pt 30pt;
+  border-bottom: 2pt solid #30363D;
+}
+.header h1 {
+  color: #3498DB; font-size: 22pt; margin: 0;
+}
+.content {
+  flex: 1; padding: 20pt 30pt; display: flex; gap: 20pt;
+}
+.rule-card {
+  flex: 1; background: #161B22; border-radius: 10pt; padding: 18pt;
+}
+.rule-card h2 {
+  color: #3498DB; font-size: 14pt; margin: 0 0 12pt 0;
+}
+.rule-card ul {
+  margin: 0; padding-left: 16pt;
+}
+.rule-card li {
+  color: #C9D1D9; font-size: 10pt; margin-bottom: 10pt; line-height: 1.5;
+}
+.highlight {
+  color: #3FB950;
+}
+.warning {
+  color: #F78166;
+}
+.rule-card2 h2 { color: #238636; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>GitHub 保护分支与状态检查</h1>
+</div>
+<div class="content">
+  <div class="rule-card">
+    <h2>保护分支规则</h2>
+    <ul>
+      <li><b>要求 Pull Request</b><br/>禁止直接推送到保护分支</li>
+      <li><b>代码审查要求</b><br/>设置最少审查人数</li>
+      <li><b>签名提交</b><br/>要求 GPG 签名验证</li>
+      <li><b>线性历史</b><br/>保持清晰的提交历史</li>
+      <li><b>管理员限制</b><br/>规则对管理员同样生效</li>
+    </ul>
+  </div>
+  <div class="rule-card rule-card2">
+    <h2>状态检查配置</h2>
+    <ul>
+      <li><b>必需状态检查</b><br/>合并前必须通过的检查项</li>
+      <li><b>CI/CD 集成</b><br/>GitHub Actions 自动化测试</li>
+      <li><b>代码质量检查</b><br/>Linting、格式化验证</li>
+      <li><b>安全扫描</b><br/>依赖项漏洞检测</li>
+      <li><b>分支同步</b><br/>要求与基准分支保持最新</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>

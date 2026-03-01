@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACP 通信流程</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .slide {
+            width: 1200px;
+            height: 675px;
+            padding: 40px 50px;
+            position: relative;
+        }
+        h2 {
+            font-size: 44px;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .flow-container {
+            display: flex;
+            justify-content: space-between;
+            height: 520px;
+        }
+        .phase {
+            width: 350px;
+            padding: 25px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .phase-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .phase-number {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            font-weight: 700;
+        }
+        .phase-title {
+            font-size: 22px;
+            font-weight: 600;
+        }
+        .step {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 12px;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            border-left: 3px solid transparent;
+        }
+        .step.client { border-left-color: #00d4ff; }
+        .step.agent { border-left-color: #7c3aed; }
+        .step.bidirectional { border-left-color: #ffa500; }
+        
+        .step-icon {
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+        .step-content {
+            flex: 1;
+        }
+        .step-method {
+            font-size: 12px;
+            font-family: 'Monaco', 'Consolas', monospace;
+            color: #00d4ff;
+            background: rgba(0, 212, 255, 0.1);
+            padding: 2px 8px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+        .step-desc {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.4;
+        }
+        .arrow-down {
+            text-align: center;
+            padding: 8px 0;
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 16px;
+        }
+        .legend {
+            position: absolute;
+            bottom: 25px;
+            left: 50px;
+            display: flex;
+            gap: 30px;
+            font-size: 13px;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .legend-color {
+            width: 16px;
+            height: 4px;
+            border-radius: 2px;
+        }
+        .legend-client { background: #00d4ff; }
+        .legend-agent { background: #7c3aed; }
+        .legend-bidirectional { background: #ffa500; }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h2>🔄 ACP 通信流程</h2>
+        
+        <div class="flow-container">
+            <!-- Phase 1: 初始化 -->
+            <div class="phase">
+                <div class="phase-header">
+                    <div class="phase-number">1</div>
+                    <div class="phase-title">初始化阶段</div>
+                </div>
+                
+                <div class="step client">
+                    <span class="step-icon">💻</span>
+                    <div class="step-content">
+                        <div class="step-method">initialize</div>
+                        <div class="step-desc">Client 发送协议版本和支持的能力</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step agent">
+                    <span class="step-icon">🤖</span>
+                    <div class="step-content">
+                        <div class="step-method">initialize response</div>
+                        <div class="step-desc">Agent 返回支持的能力和认证方式</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step client">
+                    <span class="step-icon">🔐</span>
+                    <div class="step-content">
+                        <div class="step-method">authenticate</div>
+                        <div class="step-desc">可选：进行身份认证</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step client">
+                    <span class="step-icon">📂</span>
+                    <div class="step-content">
+                        <div class="step-method">session/new</div>
+                        <div class="step-desc">创建新会话，配置工作目录和 MCP 服务器</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Phase 2: Prompt 轮次 -->
+            <div class="phase">
+                <div class="phase-header">
+                    <div class="phase-number">2</div>
+                    <div class="phase-title">Prompt 轮次</div>
+                </div>
+                
+                <div class="step client">
+                    <span class="step-icon">💬</span>
+                    <div class="step-content">
+                        <div class="step-method">session/prompt</div>
+                        <div class="step-desc">用户发送消息（文本、图片、文件等）</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step agent">
+                    <span class="step-icon">🧠</span>
+                    <div class="step-content">
+                        <div class="step-method">session/update</div>
+                        <div class="step-desc">Agent 返回计划、消息块、工具调用</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step bidirectional">
+                    <span class="step-icon">⚡</span>
+                    <div class="step-content">
+                        <div class="step-method">session/request_permission</div>
+                        <div class="step-desc">Agent 请求工具执行权限</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step agent">
+                    <span class="step-icon">✅</span>
+                    <div class="step-content">
+                        <div class="step-method">tool_call_update</div>
+                        <div class="step-desc">执行工具并报告状态和结果</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Phase 3: 客户端能力 -->
+            <div class="phase">
+                <div class="phase-header">
+                    <div class="phase-number">3</div>
+                    <div class="phase-title">Client 能力</div>
+                </div>
+                
+                <div class="step bidirectional">
+                    <span class="step-icon">📄</span>
+                    <div class="step-content">
+                        <div class="step-method">fs/read_text_file</div>
+                        <div class="step-desc">Agent 读取客户端文件内容</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step bidirectional">
+                    <span class="step-icon">✏️</span>
+                    <div class="step-content">
+                        <div class="step-method">fs/write_text_file</div>
+                        <div class="step-desc">Agent 写入文件到客户端</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step bidirectional">
+                    <span class="step-icon">🖥️</span>
+                    <div class="step-content">
+                        <div class="step-method">terminal/*</div>
+                        <div class="step-desc">Agent 执行终端命令</div>
+                    </div>
+                </div>
+                
+                <div class="arrow-down">↓</div>
+                
+                <div class="step client">
+                    <span class="step-icon">🛑</span>
+                    <div class="step-content">
+                        <div class="step-method">session/cancel</div>
+                        <div class="step-desc">用户可随时取消当前操作</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color legend-client"></div>
+                <span>Client → Agent</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color legend-agent"></div>
+                <span>Agent → Client</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color legend-bidirectional"></div>
+                <span>双向请求</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #FFFFFF;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #1C2833;
+  padding: 15pt 30pt;
+}
+.header-title {
+  color: #FFFFFF;
+  font-size: 20pt;
+  font-weight: bold;
+  margin: 0;
+}
+.content {
+  display: flex;
+  flex-direction: row;
+  padding: 12pt 30pt;
+  gap: 20pt;
+  flex: 1;
+}
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8pt;
+}
+.section-header {
+  background: #5EA8A7;
+  border-radius: 4pt;
+  padding: 6pt 10pt;
+}
+.section-title {
+  font-size: 11pt;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin: 0;
+}
+.card {
+  background: #F4F6F6;
+  border-radius: 6pt;
+  padding: 10pt;
+}
+.card-title {
+  font-size: 10pt;
+  font-weight: bold;
+  color: #333333;
+  margin: 0 0 8pt 0;
+}
+.compare-row {
+  display: flex;
+  gap: 10pt;
+}
+.compare-box {
+  flex: 1;
+  text-align: center;
+  padding: 8pt;
+  border-radius: 4pt;
+}
+.openai-box {
+  background: #E8F6F6;
+  border: 1pt solid #5EA8A7;
+}
+.anthropic-box {
+  background: #FFEBEB;
+  border: 1pt solid #FE4447;
+}
+.box-label {
+  font-size: 8pt;
+  color: #666666;
+  margin: 0 0 3pt 0;
+}
+.box-value {
+  font-size: 18pt;
+  font-weight: bold;
+  margin: 0 0 2pt 0;
+}
+.openai-text { color: #277884; }
+.anthropic-text { color: #FE4447; }
+.box-note {
+  font-size: 7pt;
+  color: #666666;
+  margin: 0;
+}
+.token-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4pt 0;
+}
+.token-label {
+  font-size: 9pt;
+  color: #666666;
+  margin: 0;
+}
+.token-value {
+  font-size: 9pt;
+  font-weight: bold;
+  margin: 0;
+}
+.cost-card {
+  background: #1C2833;
+  border-radius: 6pt;
+  padding: 10pt;
+  flex: 1;
+}
+.cost-title {
+  font-size: 10pt;
+  font-weight: bold;
+  color: #FFFFFF;
+  margin: 0 0 5pt 0;
+}
+.cost-subtitle {
+  font-size: 8pt;
+  color: #AAB7B8;
+  margin: 0 0 8pt 0;
+}
+.cost-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6pt 0;
+  border-bottom: 1pt solid #2E4053;
+}
+.cost-row-last {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6pt 0;
+}
+.cost-label {
+  font-size: 9pt;
+  color: #AAB7B8;
+  margin: 0;
+}
+.cost-openai {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #5EA8A7;
+  margin: 0;
+}
+.cost-anthropic {
+  font-size: 14pt;
+  font-weight: bold;
+  color: #FE4447;
+  margin: 0;
+}
+.note-box {
+  background: #F4F6F6;
+  border-radius: 4pt;
+  padding: 8pt;
+}
+.note-text {
+  font-size: 8pt;
+  color: #666666;
+  margin: 0;
+  line-height: 1.3;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-title">上下文窗口与运行成本</p>
+</div>
+<div class="content">
+  <div class="col">
+    <div class="section-header">
+      <p class="section-title">上下文窗口</p>
+    </div>
+    <div class="card">
+      <p class="card-title">最大 Token 容量</p>
+      <div class="compare-row">
+        <div class="compare-box openai-box">
+          <p class="box-label">GPT-5.2 Codex</p>
+          <p class="box-value openai-text">400K</p>
+          <p class="box-note">约 600 页 A4</p>
+        </div>
+        <div class="compare-box anthropic-box">
+          <p class="box-label">Claude Opus 4.5</p>
+          <p class="box-value anthropic-text">200K</p>
+          <p class="box-note">约 300 页 A4</p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <p class="card-title">智能指数测试 Token 消耗</p>
+      <div class="token-row">
+        <p class="token-label">GPT-5.2 Codex</p>
+        <p class="token-value openai-text">200M + 29M</p>
+      </div>
+      <div class="token-row">
+        <p class="token-label">Claude Opus 4.5</p>
+        <p class="token-value anthropic-text">200M + 22M</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="section-header">
+      <p class="section-title">运行成本</p>
+    </div>
+    <div class="cost-card">
+      <p class="cost-title">智能指数测试成本</p>
+      <p class="cost-subtitle">含输入/输出/推理 Token</p>
+      <div class="cost-row">
+        <p class="cost-label">GPT-5.2 Codex</p>
+        <p class="cost-openai">$3,244</p>
+      </div>
+      <div class="cost-row-last">
+        <p class="cost-label">Claude Opus 4.5</p>
+        <p class="cost-anthropic">$2,777</p>
+      </div>
+    </div>
+    <div class="note-box">
+      <p class="note-text">GPT-5.2 Codex 上下文窗口是 Claude 的 2 倍，更适合处理大型代码库和长文档。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

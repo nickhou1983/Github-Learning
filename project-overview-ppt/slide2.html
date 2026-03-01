@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #161B22; padding: 15pt 30pt;
+  border-bottom: 2pt solid #30363D;
+}
+.header h1 {
+  color: #58A6FF; font-size: 22pt; margin: 0;
+}
+.content {
+  flex: 1; padding: 20pt 30pt; display: flex; gap: 20pt;
+}
+.category {
+  flex: 1; background: #161B22; border-radius: 10pt;
+  padding: 15pt; border-left: 4pt solid #3FB950;
+}
+.category h2 {
+  color: #3FB950; font-size: 14pt; margin: 0 0 12pt 0;
+}
+.category ul {
+  margin: 0; padding-left: 16pt;
+}
+.category li {
+  color: #C9D1D9; font-size: 10pt; margin-bottom: 8pt; line-height: 1.4;
+}
+.highlight {
+  color: #58A6FF; font-weight: bold;
+}
+.category2 { border-left-color: #58A6FF; }
+.category2 h2 { color: #58A6FF; }
+.category3 { border-left-color: #F78166; }
+.category3 h2 { color: #F78166; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>项目分类概览</h1>
+</div>
+<div class="content">
+  <div class="category">
+    <h2>GitHub Copilot 功能</h2>
+    <ul>
+      <li><b>copilot-memory-ppt</b><br/>介绍 Copilot 的跨代理记忆系统</li>
+      <li><b>copilot-cli-ppt</b><br/>Copilot CLI 终端助手功能详解</li>
+      <li><b>copilot-privacy-ppt</b><br/>代码补全模式的隐私安全机制</li>
+    </ul>
+  </div>
+  <div class="category category2">
+    <h2>VS Code Agent Skills</h2>
+    <ul>
+      <li><b>agent-skills-ppt</b><br/>agentskills.io 开放标准介绍</li>
+      <li><b>vscode-agent-skills-ppt</b><br/>为 Copilot 定制专业能力</li>
+      <li><b>skills-summary-ppt</b><br/>Claude Agent 技能全景图</li>
+    </ul>
+  </div>
+  <div class="category category3">
+    <h2>AI 模型与工具对比</h2>
+    <ul>
+      <li><b>model-comparison-ppt</b><br/>GPT-5.2 Codex vs Claude Opus 4.5</li>
+      <li><b>coding-agent-comparison-ppt</b><br/>Claude Code vs Codex CLI 企业集成</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>

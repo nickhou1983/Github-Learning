@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #1E1E1E; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { padding: 40pt 40pt 20pt; }
+.header-title { color: #FFFFFF; font-size: 30pt; margin: 0; font-weight: bold; text-align: center; }
+.content { padding: 0 40pt 30pt; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.summary-container { display: flex; gap: 20pt; justify-content: center; }
+.summary-item { background: #2D2D2D; padding: 18pt; border-radius: 10pt; text-align: center; width: 140pt; }
+.summary-icon { font-size: 28pt; margin-bottom: 8pt; }
+.summary-text { color: #FFFFFF; font-size: 11pt; line-height: 1.4; }
+.footer { padding: 20pt 40pt; text-align: center; }
+.footer-text { color: #0098FF; font-size: 14pt; font-weight: bold; }
+.sub-text { color: #888888; font-size: 10pt; margin-top: 8pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">总结</h1>
+</div>
+<div class="content">
+  <div class="summary-container">
+    <div class="summary-item">
+      <p class="summary-icon">📁</p>
+      <p class="summary-text">技能是包含指令和资源的文件夹</p>
+    </div>
+    <div class="summary-item">
+      <p class="summary-icon">📝</p>
+      <p class="summary-text">SKILL.md 定义技能的元数据和内容</p>
+    </div>
+    <div class="summary-item">
+      <p class="summary-icon">🔄</p>
+      <p class="summary-text">三级加载机制按需激活技能</p>
+    </div>
+    <div class="summary-item">
+      <p class="summary-icon">🌍</p>
+      <p class="summary-text">项目级和个人级灵活存储</p>
+    </div>
+  </div>
+</div>
+<div class="footer">
+  <p class="footer-text">开始创建你的第一个 Agent Skill！</p>
+  <p class="sub-text">文档来源: code.visualstudio.com/docs/copilot/copilot-customization</p>
+</div>
+</body>
+</html>

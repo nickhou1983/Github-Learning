@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 18pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 { color: #FFFFFF; font-size: 20pt; margin: 0; }
+.header-num { color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0; }
+.content {
+  flex: 1; padding: 14pt 28pt 10pt 28pt; display: flex; flex-direction: column;
+}
+.subtitle {
+  color: #8B949E; font-size: 10pt; margin: 0 0 10pt 0;
+}
+.table-wrap {
+  flex: 1; display: flex; flex-direction: column;
+}
+.row {
+  display: flex; border-bottom: 1pt solid rgba(255,255,255,0.06);
+}
+.row-header {
+  display: flex; background: #161B22; border-bottom: 2pt solid rgba(0,201,167,0.3);
+}
+.cell-label { width: 160pt; padding: 6pt 10pt; }
+.cell { flex: 1; padding: 6pt 10pt; }
+.cell-label p { color: #8B949E; font-size: 8.5pt; margin: 0; }
+.cell p { color: #C9D1D9; font-size: 8.5pt; margin: 0; line-height: 1.35; }
+.row-header .cell-label p { color: #00C9A7; font-size: 9pt; margin: 0; }
+.row-header .cell p { color: #00C9A7; font-size: 9pt; margin: 0; text-align: center; }
+.yes { color: #00C9A7; }
+.no { color: #FF6B6B; }
+.partial { color: #FFA500; }
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">06</p>
+  <h2>多代理关键特性对比表</h2>
+</div>
+<div class="content">
+  <p class="subtitle">子代理配置丰富度与协作模式的详细差异</p>
+  <div class="table-wrap">
+    <div class="row-header">
+      <div class="cell-label"><p>对比维度</p></div>
+      <div class="cell"><p>Claude Code</p></div>
+      <div class="cell"><p>Codex CLI</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-label"><p>定义方式</p></div>
+      <div class="cell"><p>Markdown + YAML frontmatter</p></div>
+      <div class="cell"><p>TOML 配置文件</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-label"><p>Skills 注入子代理</p></div>
+      <div class="cell"><p class="yes">支持，skills 字段自动注入</p></div>
+      <div class="cell"><p class="no">不支持，独立功能</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-label"><p>Hooks 生命周期</p></div>
+      <div class="cell"><p class="yes">支持 6+ 种钩子事件</p></div>
+      <div class="cell"><p class="no">无独立 Hooks</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-label"><p>持久化记忆</p></div>
+      <div class="cell"><p class="yes">user / project / local 作用域</p></div>
+      <div class="cell"><p class="no">不支持</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-label"><p>Worktree 隔离</p></div>
+      <div class="cell"><p class="yes">isolation: worktree</p></div>
+      <div class="cell"><p class="no">不支持</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-label"><p>专属 MCP 服务器</p></div>
+      <div class="cell"><p class="yes">子代理可配专属 MCP</p></div>
+      <div class="cell"><p class="no">未在角色中提及</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-label"><p>代理间直接通信</p></div>
+      <div class="cell"><p class="yes">Agent Teams 支持</p></div>
+      <div class="cell"><p class="no">仅向父级汇报</p></div>
+    </div>
+    <div class="row">
+      <div class="cell-label"><p>推理力度控制</p></div>
+      <div class="cell"><p class="partial">通过模型选择隐含</p></div>
+      <div class="cell"><p class="yes">high / medium / low</p></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

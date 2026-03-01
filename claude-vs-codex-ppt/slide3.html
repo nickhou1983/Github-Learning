@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 18pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 { color: #FFFFFF; font-size: 20pt; margin: 0; }
+.header-num { color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0; }
+.content {
+  display: flex; flex: 1; padding: 10pt 28pt 6pt 28pt; gap: 16pt;
+}
+.col { flex: 1; display: flex; flex-direction: column; }
+.col-header {
+  background: rgba(0,201,167,0.1); border: 1pt solid rgba(0,201,167,0.3);
+  border-radius: 6pt; padding: 5pt 12pt; margin-bottom: 6pt; text-align: center;
+}
+.col-header p { color: #00C9A7; font-size: 13pt; margin: 0; }
+.card {
+  background: #161B22; border: 1pt solid rgba(255,255,255,0.08);
+  border-radius: 8pt; padding: 7pt 12pt; margin-bottom: 5pt;
+}
+.card-title { color: #00C9A7; font-size: 10pt; margin: 0 0 5pt 0; letter-spacing: 0.5pt; }
+.card p { color: #C9D1D9; font-size: 9pt; margin: 0 0 3pt 0; line-height: 1.4; }
+.highlight { color: #58A6FF; font-size: 9pt; margin: 0; }
+.tag-yes {
+  background: rgba(0,201,167,0.15); color: #00C9A7; font-size: 8pt;
+  padding: 2pt 6pt; border-radius: 3pt; display: inline-block; margin: 0;
+}
+.tag-no {
+  background: rgba(255,75,75,0.15); color: #FF4B4B; font-size: 8pt;
+  padding: 2pt 6pt; border-radius: 3pt; display: inline-block; margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">02</p>
+  <h2>Agent 子代理能力对比</h2>
+</div>
+<div class="content">
+  <div class="col">
+    <div class="col-header"><p>Claude Code 子代理</p></div>
+    <div class="card">
+      <p class="card-title">内置角色</p>
+      <p>Explore（Haiku 快速只读搜索）</p>
+      <p>Plan（规划模式）</p>
+      <p>General-purpose（通用子代理）</p>
+    </div>
+    <div class="card">
+      <p class="card-title">自定义定义</p>
+      <p>Markdown 文件 + YAML frontmatter</p>
+      <p>.claude/agents/xxx.md 多级目录</p>
+      <p class="highlight">系统提示 = Markdown 正文，极其灵活</p>
+    </div>
+    <div class="card">
+      <p class="card-title">高级特性</p>
+      <p>5 种权限模式 · 工具 allowlist/denylist</p>
+      <p>前台/后台运行 · Worktree 隔离</p>
+      <p>持久化记忆 · 子代理恢复 · 上下文压缩</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="col-header"><p>Codex CLI 多代理</p></div>
+    <div class="card">
+      <p class="card-title">内置角色</p>
+      <p>default（默认执行者）</p>
+      <p>worker（工作代理）</p>
+      <p>explorer（探索代理）</p>
+    </div>
+    <div class="card">
+      <p class="card-title">自定义定义</p>
+      <p>TOML 配置 config.toml [agents.name]</p>
+      <p>用户级或项目级 .codex/ 目录</p>
+      <p class="highlight">developer_instructions 文本字段</p>
+    </div>
+    <div class="card">
+      <p class="card-title">高级特性</p>
+      <p>Sandbox 模式继承 · 推理力度控制</p>
+      <p>max_threads 并发限制</p>
+      <p>自动并行执行 · 结果汇总返回</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

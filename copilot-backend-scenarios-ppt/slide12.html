@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #24292E; padding: 12pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 20pt; margin: 0; font-weight: bold; }
+.content { padding: 12pt 40pt; flex: 1; }
+.row { display: flex; gap: 10pt; margin-bottom: 8pt; }
+.card { flex: 1; background: white; padding: 10pt; border-radius: 5pt; box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1); }
+.card-title { color: #24292E; font-size: 11pt; font-weight: bold; margin-bottom: 4pt; }
+.card-desc { color: #6A737D; font-size: 9pt; line-height: 1.3; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">Copilot 核心能力总结</h1>
+</div>
+<div class="content">
+  <div class="row">
+    <div class="card">
+      <h3 class="card-title">💬 自然语言理解</h3>
+      <p class="card-desc">用中文描述需求，自动转化为代码</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">📁 项目上下文感知</h3>
+      <p class="card-desc">@workspace 理解项目结构</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">🔄 多文件批量编辑</h3>
+      <p class="card-desc">Agent Mode 自动修改相关文件</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">🛡️ 安全漏洞检测</h3>
+      <p class="card-desc">识别SQL注入、XSS等风险</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="card">
+      <h3 class="card-title">🌐 多语言支持</h3>
+      <p class="card-desc">C#、Java、Python、JS 等</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">⚡ 智能代码补全</h3>
+      <p class="card-desc">实时预测，提升编码效率</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">📝 文档自动生成</h3>
+      <p class="card-desc">/doc 生成规范注释</p>
+    </div>
+    <div class="card">
+      <h3 class="card-title">🔧 代码重构优化</h3>
+      <p class="card-desc">智能建议，提升可维护性</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

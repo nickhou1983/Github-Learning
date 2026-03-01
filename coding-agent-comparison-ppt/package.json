@@ -1,0 +1,14 @@
+{
+  "name": "coding-agent-comparison-ppt",
+  "version": "1.0.0",
+  "description": "AI Coding Agent集成方案对比PPT",
+  "main": "create-pptx.js",
+  "scripts": {
+    "build": "node create-pptx.js"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0",
+    "pptxgenjs": "^3.12.0",
+    "sharp": "^0.33.5"
+  }
+}

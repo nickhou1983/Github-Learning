@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0d1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #6366f1; padding: 16pt 40pt;
+}
+h1 { color: #ffffff; font-size: 24pt; margin: 0; }
+.content {
+  padding: 20pt 40pt;
+}
+.subtitle { color: #8b949e; font-size: 11pt; margin: 0 0 16pt 0; }
+.grid {
+  display: flex; gap: 16pt;
+}
+.card {
+  flex: 1; background: #161b22; padding: 16pt; border-radius: 6pt;
+}
+.card h3 { color: #a78bfa; font-size: 12pt; margin: 0 0 10pt 0; }
+.card p { color: #8b949e; font-size: 10pt; line-height: 1.4; margin: 0 0 8pt 0; }
+.card ul { color: #c9d1d9; font-size: 9pt; margin: 0; padding-left: 14pt; }
+.card li { margin-bottom: 4pt; }
+.code { color: #58a6ff; font-family: monospace; font-size: 9pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Copilot SDK · 技术预览</h1>
+</div>
+<div class="content">
+  <p class="subtitle">为 GitHub Copilot CLI 提供程序化访问的多语言 SDK</p>
+  <div class="grid">
+    <div class="card">
+      <h3>支持的编程语言</h3>
+      <ul>
+        <li>Node.js / TypeScript</li>
+        <li>Python</li>
+        <li>Go</li>
+        <li>.NET</li>
+      </ul>
+      <p class="code">npm: @github/copilot-cli-sdk</p>
+      <p class="code">pip: copilot</p>
+      <p class="code">go: github.com/github/copilot-cli-sdk-go</p>
+      <p class="code">nuget: GitHub.Copilot.SDK</p>
+    </div>
+    <div class="card">
+      <h3>核心功能</h3>
+      <ul>
+        <li>多轮对话：维护会话历史获取上下文感知交互</li>
+        <li>工具执行：定义模型可在对话中调用的自定义工具</li>
+        <li>全生命周期控制：程序化管理客户端和会话</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>使用场景</h3>
+      <ul>
+        <li>构建自定义 AI 开发工具</li>
+        <li>集成到现有开发流程</li>
+        <li>自动化代码生成任务</li>
+        <li>创建团队特定的 AI 助手</li>
+      </ul>
+      <p class="code">github.com/github/copilot-sdk/cookbook</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

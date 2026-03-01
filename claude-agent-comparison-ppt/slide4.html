@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #D96932;
+  padding: 20pt 40pt;
+}
+.header h1 {
+  color: #FFFFFF;
+  font-size: 28pt;
+  margin: 0;
+  font-weight: bold;
+}
+.content {
+  flex: 1;
+  padding: 30pt 40pt;
+  display: flex;
+  gap: 20pt;
+}
+.mode-card {
+  flex: 1;
+  background: #161B22;
+  border-radius: 10pt;
+  padding: 20pt;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.mode-icon {
+  width: 50pt;
+  height: 50pt;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15pt;
+}
+.mode-icon p {
+  color: #FFFFFF;
+  font-size: 20pt;
+  margin: 0;
+}
+.mode-title {
+  color: #FFFFFF;
+  font-size: 16pt;
+  font-weight: bold;
+  margin: 0 0 10pt 0;
+}
+.mode-desc {
+  color: #AAB7B8;
+  font-size: 11pt;
+  line-height: 1.5;
+  margin: 0;
+}
+.mode-en {
+  color: #666666;
+  font-size: 9pt;
+  margin: 8pt 0 0 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Claude Agent 权限模式</h1>
+</div>
+<div class="content">
+  <div class="mode-card">
+    <div class="mode-icon" style="background: #27AE60;">
+      <p>⚡</p>
+    </div>
+    <p class="mode-title">自动编辑</p>
+    <p class="mode-en">Edit Automatically</p>
+    <p class="mode-desc">Claude Agent 自主对工作区进行修改，无需逐一确认。适合信任代理的高效工作场景。</p>
+  </div>
+  <div class="mode-card">
+    <div class="mode-icon" style="background: #F39C12;">
+      <p>✓</p>
+    </div>
+    <p class="mode-title">请求批准</p>
+    <p class="mode-en">Request Approval</p>
+    <p class="mode-desc">在对工作区进行修改前请求用户审查和确认。适合需要严格控制的场景。</p>
+  </div>
+  <div class="mode-card">
+    <div class="mode-icon" style="background: #3498DB;">
+      <p>📋</p>
+    </div>
+    <p class="mode-title">计划模式</p>
+    <p class="mode-en">Plan</p>
+    <p class="mode-desc">Claude Agent 在开始工作前先展示计划方案。适合复杂任务的前期规划。</p>
+  </div>
+</div>
+</body>
+</html>

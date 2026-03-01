@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0d1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #f59e0b; padding: 16pt 40pt;
+}
+h1 { color: #0d1117; font-size: 24pt; margin: 0; }
+.content {
+  padding: 20pt 40pt; display: flex; gap: 20pt;
+}
+.main {
+  flex: 2; background: #161b22; padding: 18pt; border-radius: 6pt;
+  border-top: 3pt solid #f59e0b;
+}
+.main h3 { color: #f59e0b; font-size: 15pt; margin: 0 0 12pt 0; }
+.main p { color: #8b949e; font-size: 11pt; line-height: 1.5; margin: 0 0 12pt 0; }
+.feature { background: #21262d; padding: 10pt; margin-bottom: 8pt; border-radius: 4pt; }
+.feature h4 { color: #c9d1d9; font-size: 10pt; margin: 0 0 4pt 0; }
+.feature p { color: #8b949e; font-size: 9pt; margin: 0; }
+.side {
+  flex: 1; background: #161b22; padding: 18pt; border-radius: 6pt;
+}
+.side h4 { color: #58a6ff; font-size: 12pt; margin: 0 0 10pt 0; }
+.side p { color: #8b949e; font-size: 10pt; line-height: 1.5; margin: 0 0 8pt 0; }
+.badge { color: #238636; font-size: 10pt; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Agentic Memory · 智能记忆</h1>
+</div>
+<div class="content">
+  <div class="main">
+    <h3>Copilot 现在可以记住你的仓库</h3>
+    <p>Copilot Memory 让 AI 在使用过程中学习并保留仓库的有用细节，随着时间推移持续提升协助质量。</p>
+    <div class="feature">
+      <h4>仓库特定记忆</h4>
+      <p>针对每个仓库验证当前代码库后使用</p>
+    </div>
+    <div class="feature">
+      <h4>跨功能共享</h4>
+      <p>Coding agent 学到的知识可帮助 Code review</p>
+    </div>
+    <div class="feature">
+      <h4>28天自动过期</h4>
+      <p>防止过时信息影响建议质量</p>
+    </div>
+  </div>
+  <div class="side">
+    <h4>如何启用</h4>
+    <p><b>个人用户 (Pro/Pro+):</b> 在个人 Copilot 设置中启用</p>
+    <p><b>组织/企业:</b> 通过策略设置启用</p>
+    <p><b>仓库所有者:</b> Settings → Copilot → Memory 管理</p>
+    <p class="badge">Public Preview</p>
+  </div>
+</div>
+</body>
+</html>

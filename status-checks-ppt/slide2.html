@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F6F8FA; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #0D1117; padding: 20pt 40pt; }
+.header-title { color: #58A6FF; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 20pt 40pt; flex: 1; }
+.intro-text { color: #24292F; font-size: 14pt; line-height: 1.5; margin-bottom: 15pt; }
+.key-points { margin-top: 10pt; }
+.point-item { color: #24292F; font-size: 13pt; margin-bottom: 8pt; line-height: 1.4; }
+.highlight-box { background: #DDF4FF; padding: 12pt; border-radius: 6pt; margin-top: 15pt; }
+.highlight-text { color: #0969DA; font-size: 12pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">什么是状态检查？</h1>
+</div>
+<div class="content">
+  <p class="intro-text">状态检查 (Status Checks) 是基于外部流程（如持续集成构建）的验证机制，会在您每次推送到仓库时运行。</p>
+  <ul class="key-points">
+    <li class="point-item">显示每个提交的 pending（等待中）、passing（通过）或 failing（失败）状态</li>
+    <li class="point-item">拥有仓库写入权限的任何人都可以设置状态检查的状态</li>
+    <li class="point-item">可以在分支页面或 Pull Request 列表中查看最后一次提交的状态</li>
+    <li class="point-item">如果为保护分支设置了必需状态检查，则必须通过后才能合并</li>
+  </ul>
+  <div class="highlight-box">
+    <p class="highlight-text">提示：被跳过的作业会报告为"成功"状态，不会阻止 Pull Request 合并。</p>
+  </div>
+</div>
+</body>
+</html>

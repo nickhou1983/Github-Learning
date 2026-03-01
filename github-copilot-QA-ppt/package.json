@@ -1,0 +1,11 @@
+{
+  "name": "github-copilot-qa-ppt",
+  "version": "1.0.0",
+  "description": "GitHub Copilot 许可管理 Q&A 演示文稿",
+  "main": "create-pptx.js",
+  "scripts": {
+    "build": "node create-pptx.js"
+  },
+  "author": "GitHub Copilot",
+  "license": "MIT"
+}

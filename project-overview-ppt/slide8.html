@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #0D1117; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header {
+  background: #161B22; padding: 15pt 30pt;
+  border-bottom: 2pt solid #30363D;
+}
+.header h1 {
+  color: #4A90D9; font-size: 22pt; margin: 0;
+}
+.content {
+  flex: 1; padding: 20pt 30pt;
+}
+.intro {
+  color: #8B949E; font-size: 12pt; margin: 0 0 20pt 0;
+}
+.privacy-grid {
+  display: flex; gap: 15pt;
+}
+.privacy-card {
+  flex: 1; background: #161B22; border-radius: 10pt;
+  padding: 15pt; border-left: 4pt solid #4A90D9;
+}
+.privacy-card h3 {
+  color: #FFFFFF; font-size: 12pt; margin: 0 0 10pt 0;
+}
+.privacy-card ul {
+  margin: 0; padding-left: 14pt;
+}
+.privacy-card li {
+  color: #AAB7B8; font-size: 9pt; margin-bottom: 6pt; line-height: 1.4;
+}
+.privacy-card2 { border-left-color: #3FB950; }
+.privacy-card3 { border-left-color: #F78166; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>Copilot 隐私与安全机制</h1>
+</div>
+<div class="content">
+  <p class="intro">GitHub Copilot 代码补全模式的数据保护措施，确保代码安全与隐私合规。</p>
+  <div class="privacy-grid">
+    <div class="privacy-card">
+      <h3>数据传输保护</h3>
+      <ul>
+        <li>TLS 1.3 加密传输</li>
+        <li>端到端加密通信</li>
+        <li>代码片段临时处理</li>
+        <li>不存储用户代码</li>
+      </ul>
+    </div>
+    <div class="privacy-card privacy-card2">
+      <h3>企业级控制</h3>
+      <ul>
+        <li>组织级策略管理</li>
+        <li>内容过滤选项</li>
+        <li>审计日志记录</li>
+        <li>合规性报告</li>
+      </ul>
+    </div>
+    <div class="privacy-card privacy-card3">
+      <h3>用户隐私选项</h3>
+      <ul>
+        <li>可选遥测数据</li>
+        <li>代码片段排除</li>
+        <li>公开代码匹配过滤</li>
+        <li>个人数据删除请求</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>

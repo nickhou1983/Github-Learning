@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F3F3F3; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #e94560; padding: 15pt 35pt; }
+.header-title { color: #FFFFFF; font-size: 22pt; margin: 0; font-weight: bold; }
+.content { padding: 12pt 35pt; flex: 1; }
+.scenario { display: flex; align-items: flex-start; gap: 10pt; background: white; padding: 10pt; border-radius: 5pt; border-left: 2pt solid #e94560; margin-bottom: 8pt; }
+.scenario-num { color: #e94560; font-size: 16pt; font-weight: bold; }
+.scenario-box { flex: 1; }
+.scenario-title { color: #333333; font-size: 10pt; font-weight: bold; margin: 0 0 3pt 0; }
+.scenario-text { color: #666666; font-size: 8pt; margin: 0; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">什么时候应该用 Skills？</h1>
+</div>
+<div class="content">
+  <div class="scenario">
+    <p class="scenario-num">1</p>
+    <div class="scenario-box">
+      <p class="scenario-title">发现自己在向 AI 反复解释同一件事</p>
+      <p class="scenario-text">每次完成任务都要不断解释规则、格式、流程</p>
+    </div>
+  </div>
+  <div class="scenario">
+    <p class="scenario-num">2</p>
+    <div class="scenario-box">
+      <p class="scenario-title">任务需要特定知识、模板、材料</p>
+      <p class="scenario-text">通用 Agent + 垂直知识的典型场景</p>
+    </div>
+  </div>
+  <div class="scenario">
+    <p class="scenario-num">3</p>
+    <div class="scenario-box">
+      <p class="scenario-title">一个任务要多个流程协同完成</p>
+      <p class="scenario-text">复杂任务需要组合多个环节</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

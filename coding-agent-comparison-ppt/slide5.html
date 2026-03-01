@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #FFFFFF; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #181B24;
+  padding: 14pt 30pt;
+  display: flex;
+  align-items: center;
+}
+.header-accent {
+  width: 5pt;
+  height: 26pt;
+  background: #B165FB;
+  border-radius: 2pt;
+  margin-right: 12pt;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 18pt;
+  margin: 0;
+  font-weight: bold;
+}
+.main {
+  flex: 1;
+  padding: 15pt 25pt;
+}
+.table-row {
+  display: flex;
+  border-bottom: 1pt solid #E0E0E0;
+}
+.table-header {
+  background: #181B24;
+}
+.header-cell {
+  flex: 1;
+  padding: 8pt 10pt;
+  text-align: center;
+}
+.header-cell p {
+  color: #FFFFFF;
+  font-size: 10pt;
+  margin: 0;
+  font-weight: bold;
+}
+.header-cell-dim {
+  flex: 0.7;
+  padding: 8pt 10pt;
+}
+.header-cell-dim p {
+  color: #FFFFFF;
+  font-size: 10pt;
+  margin: 0;
+  font-weight: bold;
+}
+.dim-cell {
+  flex: 0.7;
+  padding: 7pt 10pt;
+  background: #F8F9FA;
+}
+.dim-cell p {
+  color: #181B24;
+  font-size: 9pt;
+  margin: 0;
+  font-weight: bold;
+}
+.val-cell {
+  flex: 1;
+  padding: 7pt 10pt;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.val-cell p {
+  color: #555555;
+  font-size: 9pt;
+  margin: 0;
+  text-align: center;
+}
+.purple-bg {
+  background: rgba(177, 101, 251, 0.08);
+}
+.green-bg {
+  background: rgba(64, 105, 91, 0.08);
+}
+.dot-green {
+  width: 8pt;
+  height: 8pt;
+  background: #40695B;
+  border-radius: 50%;
+  margin-right: 6pt;
+}
+.dot-yellow {
+  width: 8pt;
+  height: 8pt;
+  background: #F0AD4E;
+  border-radius: 50%;
+  margin-right: 6pt;
+}
+.dot-red {
+  width: 8pt;
+  height: 8pt;
+  background: #D9534F;
+  border-radius: 50%;
+  margin-right: 6pt;
+}
+.rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.purple-header {
+  background: #B165FB;
+}
+.green-header {
+  background: #40695B;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-accent"></div>
+  <h1>方案对比总结</h1>
+</div>
+<div class="main">
+  <div class="table-row table-header">
+    <div class="header-cell-dim"><p>对比维度</p></div>
+    <div class="header-cell purple-header"><p>Claude Code + Databricks</p></div>
+    <div class="header-cell green-header"><p>Codex CLI + Azure OpenAI</p></div>
+  </div>
+  <div class="table-row">
+    <div class="dim-cell"><p>集成复杂度</p></div>
+    <div class="val-cell purple-bg">
+      <div class="rating"><div class="dot-yellow"></div><p>中等</p></div>
+    </div>
+    <div class="val-cell green-bg">
+      <div class="rating"><div class="dot-green"></div><p>简单</p></div>
+    </div>
+  </div>
+  <div class="table-row">
+    <div class="dim-cell"><p>成本</p></div>
+    <div class="val-cell purple-bg">
+      <div class="rating"><div class="dot-red"></div><p>较高（需 Databricks）</p></div>
+    </div>
+    <div class="val-cell green-bg">
+      <div class="rating"><div class="dot-green"></div><p>灵活（按需/PTU）</p></div>
+    </div>
+  </div>
+  <div class="table-row">
+    <div class="dim-cell"><p>模型能力</p></div>
+    <div class="val-cell purple-bg"><p>长上下文、复杂推理</p></div>
+    <div class="val-cell green-bg"><p>多模态、成熟稳定</p></div>
+  </div>
+  <div class="table-row">
+    <div class="dim-cell"><p>企业支持</p></div>
+    <div class="val-cell purple-bg">
+      <div class="rating"><div class="dot-yellow"></div><p>通过 Databricks</p></div>
+    </div>
+    <div class="val-cell green-bg">
+      <div class="rating"><div class="dot-green"></div><p>Azure 原生支持</p></div>
+    </div>
+  </div>
+  <div class="table-row">
+    <div class="dim-cell"><p>区域可用性</p></div>
+    <div class="val-cell purple-bg">
+      <div class="rating"><div class="dot-yellow"></div><p>有限</p></div>
+    </div>
+    <div class="val-cell green-bg">
+      <div class="rating"><div class="dot-green"></div><p>广泛</p></div>
+    </div>
+  </div>
+  <div class="table-row">
+    <div class="dim-cell"><p>认证方式</p></div>
+    <div class="val-cell purple-bg"><p>API Token</p></div>
+    <div class="val-cell green-bg"><p>Entra ID / API Key</p></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F6F8FA; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #CF222E; padding: 25pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; display: flex; gap: 25pt; }
+.section { flex: 1; }
+.section-title { color: #0D1117; font-size: 15pt; font-weight: bold; margin-bottom: 15pt; }
+.code-block { background: #0D1117; padding: 12pt; border-radius: 6pt; margin-bottom: 12pt; }
+.code-text { color: #7EE787; font-family: Courier New, monospace; font-size: 10pt; line-height: 1.4; }
+.desc { color: #57606A; font-size: 11pt; line-height: 1.4; margin-bottom: 15pt; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">跳过和请求检查</h1>
+</div>
+<div class="content">
+  <div class="section">
+    <h2 class="section-title">跳过检查 (Skip Checks)</h2>
+    <p class="desc">在提交消息末尾添加以下内容可跳过该提交的检查：</p>
+    <div class="code-block">
+      <p class="code-text">git commit -m "Update README</p>
+      <p class="code-text"></p>
+      <p class="code-text">skip-checks: true"</p>
+    </div>
+    <p class="desc">适用于文档更新、配置微调等不需要运行完整 CI 的场景。</p>
+  </div>
+  <div class="section">
+    <h2 class="section-title">请求检查 (Request Checks)</h2>
+    <p class="desc">在提交消息末尾添加以下内容可请求运行检查：</p>
+    <div class="code-block">
+      <p class="code-text">git commit -m "Refactor tests</p>
+      <p class="code-text"></p>
+      <p class="code-text">request-checks: true"</p>
+    </div>
+    <p class="desc">适用于仓库未自动请求检查但需要验证代码的场景。</p>
+  </div>
+</div>
+</body>
+</html>

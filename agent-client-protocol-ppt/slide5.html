@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>能力协商机制</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .slide {
+            width: 1200px;
+            height: 675px;
+            padding: 40px 50px;
+            position: relative;
+        }
+        h2 {
+            font-size: 44px;
+            margin-bottom: 35px;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .capabilities-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            height: calc(100% - 100px);
+        }
+        .capability-section {
+            padding: 25px;
+            border-radius: 16px;
+        }
+        .client-capabilities {
+            background: linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(0, 212, 255, 0.02));
+            border: 1px solid rgba(0, 212, 255, 0.3);
+        }
+        .agent-capabilities {
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(124, 58, 237, 0.02));
+            border: 1px solid rgba(124, 58, 237, 0.3);
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .section-icon {
+            font-size: 32px;
+        }
+        .section-title {
+            font-size: 22px;
+            font-weight: 600;
+        }
+        .client-capabilities .section-title { color: #00d4ff; }
+        .agent-capabilities .section-title { color: #a78bfa; }
+        
+        .capability-group {
+            margin-bottom: 18px;
+        }
+        .group-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .capability-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 14px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        .capability-item code {
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 12px;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: #00d4ff;
+        }
+        .capability-status {
+            font-size: 16px;
+        }
+        .capability-desc {
+            color: rgba(255, 255, 255, 0.8);
+            flex: 1;
+        }
+        .code-block {
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 12px;
+            padding: 15px;
+            font-family: 'Monaco', 'Consolas', monospace;
+            font-size: 11px;
+            color: #e0e0e0;
+            line-height: 1.5;
+            overflow: hidden;
+            margin-top: auto;
+        }
+        .code-block .key { color: #00d4ff; }
+        .code-block .value { color: #7c3aed; }
+        .code-block .bool { color: #22c55e; }
+    </style>
+</head>
+<body>
+    <div class="slide">
+        <h2>⚙️ 能力协商机制</h2>
+        
+        <div class="capabilities-grid">
+            <div class="capability-section client-capabilities">
+                <div class="section-header">
+                    <span class="section-icon">💻</span>
+                    <span class="section-title">Client Capabilities</span>
+                </div>
+                
+                <div class="capability-group">
+                    <div class="group-name">📁 文件系统</div>
+                    <div class="capability-item">
+                        <span class="capability-status">✅</span>
+                        <code>readTextFile</code>
+                        <span class="capability-desc">读取文本文件</span>
+                    </div>
+                    <div class="capability-item">
+                        <span class="capability-status">✅</span>
+                        <code>writeTextFile</code>
+                        <span class="capability-desc">写入文本文件</span>
+                    </div>
+                </div>
+                
+                <div class="capability-group">
+                    <div class="group-name">🖥️ 终端</div>
+                    <div class="capability-item">
+                        <span class="capability-status">✅</span>
+                        <code>terminal</code>
+                        <span class="capability-desc">执行 Shell 命令</span>
+                    </div>
+                </div>
+                
+                <div class="code-block">
+<span class="key">"clientCapabilities"</span>: {
+  <span class="key">"fs"</span>: {
+    <span class="key">"readTextFile"</span>: <span class="bool">true</span>,
+    <span class="key">"writeTextFile"</span>: <span class="bool">true</span>
+  },
+  <span class="key">"terminal"</span>: <span class="bool">true</span>
+}
+                </div>
+            </div>
+            
+            <div class="capability-section agent-capabilities">
+                <div class="section-header">
+                    <span class="section-icon">🤖</span>
+                    <span class="section-title">Agent Capabilities</span>
+                </div>
+                
+                <div class="capability-group">
+                    <div class="group-name">💬 Prompt 能力</div>
+                    <div class="capability-item">
+                        <span class="capability-status">🖼️</span>
+                        <code>image</code>
+                        <span class="capability-desc">支持图片输入</span>
+                    </div>
+                    <div class="capability-item">
+                        <span class="capability-status">🔊</span>
+                        <code>audio</code>
+                        <span class="capability-desc">支持音频输入</span>
+                    </div>
+                    <div class="capability-item">
+                        <span class="capability-status">📎</span>
+                        <code>embeddedContext</code>
+                        <span class="capability-desc">支持嵌入式上下文</span>
+                    </div>
+                </div>
+                
+                <div class="capability-group">
+                    <div class="group-name">🔌 MCP 能力</div>
+                    <div class="capability-item">
+                        <span class="capability-status">🌐</span>
+                        <code>http</code>
+                        <span class="capability-desc">HTTP 传输</span>
+                    </div>
+                    <div class="capability-item">
+                        <span class="capability-status">📡</span>
+                        <code>sse</code>
+                        <span class="capability-desc">Server-Sent Events</span>
+                    </div>
+                </div>
+                
+                <div class="code-block">
+<span class="key">"agentCapabilities"</span>: {
+  <span class="key">"loadSession"</span>: <span class="bool">true</span>,
+  <span class="key">"promptCapabilities"</span>: {
+    <span class="key">"image"</span>: <span class="bool">true</span>,
+    <span class="key">"embeddedContext"</span>: <span class="bool">true</span>
+  }
+}
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

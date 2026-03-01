@@ -1,0 +1,12 @@
+{
+  "name": "vscode-agent-skills-ppt",
+  "version": "1.0.0",
+  "description": "VS Code Agent Skills 介绍 PPT",
+  "main": "create-ppt.js",
+  "scripts": {
+    "build": "node create-ppt.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #FFFFFF; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #40695B;
+  padding: 14pt 30pt;
+  display: flex;
+  align-items: center;
+}
+.badge {
+  background: #FFFFFF;
+  color: #40695B;
+  font-size: 10pt;
+  padding: 4pt 10pt;
+  border-radius: 12pt;
+  margin-right: 12pt;
+  font-weight: bold;
+}
+.badge p {
+  margin: 0;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 18pt;
+  margin: 0;
+  font-weight: bold;
+}
+.main {
+  flex: 1;
+  padding: 15pt 30pt;
+  display: flex;
+  gap: 18pt;
+}
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10pt;
+}
+.feature-card {
+  background: #F8F9FA;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+  border: 1pt solid #E0E0E0;
+}
+.feature-card h3 {
+  color: #40695B;
+  font-size: 10pt;
+  margin: 0 0 5pt 0;
+  font-weight: bold;
+}
+.feature-card p {
+  color: #555555;
+  font-size: 9pt;
+  margin: 0;
+  line-height: 1.4;
+}
+.config-box {
+  background: #181B24;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+}
+.config-box h3 {
+  color: #40695B;
+  font-size: 9pt;
+  margin: 0 0 6pt 0;
+  font-weight: bold;
+}
+.config-box p {
+  color: #AAAAAA;
+  font-size: 8pt;
+  margin: 2pt 0;
+  font-family: Courier New, monospace;
+}
+.model-grid {
+  display: flex;
+  gap: 8pt;
+  flex-wrap: wrap;
+}
+.model-tag {
+  background: #40695B;
+  color: #FFFFFF;
+  padding: 5pt 10pt;
+  border-radius: 4pt;
+}
+.model-tag p {
+  font-size: 9pt;
+  margin: 0;
+}
+.highlight {
+  background: #181B24;
+  border-radius: 6pt;
+  padding: 12pt;
+  text-align: center;
+}
+.highlight h3 {
+  color: #FFFFFF;
+  font-size: 9pt;
+  margin: 0 0 5pt 0;
+}
+.stat {
+  color: #40695B;
+  font-size: 24pt;
+  margin: 0;
+  font-weight: bold;
+}
+.stat-label {
+  color: #AAAAAA;
+  font-size: 8pt;
+  margin: 3pt 0 0 0;
+}
+.success-card {
+  background: #D4EDDA;
+  border: 1pt solid #C3E6CB;
+  border-radius: 6pt;
+  padding: 10pt 12pt;
+}
+.success-card h3 {
+  color: #155724;
+  font-size: 10pt;
+  margin: 0 0 5pt 0;
+  font-weight: bold;
+}
+.success-card p {
+  color: #155724;
+  font-size: 9pt;
+  margin: 0;
+  line-height: 1.4;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="badge"><p>方案二</p></div>
+  <h1>Codex CLI + Azure OpenAI 模型</h1>
+</div>
+<div class="main">
+  <div class="col">
+    <div class="feature-card">
+      <h3>模型能力</h3>
+      <p>GPT-4o 多模态、o1/o3 强推理，代码生成成熟稳定</p>
+    </div>
+    <div class="feature-card">
+      <h3>集成方式</h3>
+      <p>Codex CLI 原生支持 Azure OpenAI，配置简单开箱即用</p>
+    </div>
+    <div class="feature-card">
+      <h3>可用模型</h3>
+      <div class="model-grid">
+        <div class="model-tag"><p>GPT-4o</p></div>
+        <div class="model-tag"><p>GPT-4</p></div>
+        <div class="model-tag"><p>o1</p></div>
+        <div class="model-tag"><p>o3</p></div>
+      </div>
+    </div>
+    <div class="config-box">
+      <h3>配置示例</h3>
+      <p>export AZURE_OPENAI_ENDPOINT="..."</p>
+      <p>codex config set provider azure</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="highlight">
+      <h3>上下文窗口</h3>
+      <p class="stat">128K</p>
+      <p class="stat-label">tokens</p>
+    </div>
+    <div class="feature-card">
+      <h3>成本模式</h3>
+      <p>PTU（预置吞吐量）或按需付费，成本可预测</p>
+    </div>
+    <div class="success-card">
+      <h3>核心优势</h3>
+      <p>支持 Entra ID 认证 | Azure 全球区域覆盖 | PTU 保证吞吐量</p>
+    </div>
+    <div class="feature-card">
+      <h3>适用场景</h3>
+      <p>日常开发、快速迭代、已使用 Azure 服务的团队</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

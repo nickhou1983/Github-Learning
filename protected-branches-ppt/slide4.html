@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #27AE60; padding: 25pt 40pt; }
+.header-title { color: #F4F6F6; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; }
+.description { color: #2E4053; font-size: 14pt; line-height: 1.5; margin-bottom: 20pt; }
+.features { display: flex; gap: 20pt; margin-top: 15pt; }
+.feature-box { flex: 1; background: white; padding: 15pt; border-radius: 6pt; border-left: 4pt solid #27AE60; }
+.feature-title { color: #1C2833; font-size: 14pt; font-weight: bold; margin-bottom: 8pt; }
+.feature-desc { color: #2E4053; font-size: 12pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">1. 要求 Pull Request 审查</h1>
+</div>
+<div class="content">
+  <p class="description">在合并 Pull Request 之前，要求获得指定数量的审批。这确保代码在进入保护分支之前经过同行评审。</p>
+  <div class="features">
+    <div class="feature-box">
+      <h3 class="feature-title">审批数量</h3>
+      <p class="feature-desc">可设置需要的最低审批人数，拥有仓库写入权限的人员可进行审批</p>
+    </div>
+    <div class="feature-box">
+      <h3 class="feature-title">过期审批处理</h3>
+      <p class="feature-desc">当有新提交时自动废弃旧的审批，确保审查者审核的是最新代码</p>
+    </div>
+    <div class="feature-box">
+      <h3 class="feature-title">代码所有者审批</h3>
+      <p class="feature-desc">可要求影响特定代码的 PR 必须由代码所有者批准</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

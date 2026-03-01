@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F4F6F6; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #C0392B; padding: 25pt 40pt; }
+.header-title { color: #F4F6F6; font-size: 26pt; margin: 0; font-weight: bold; }
+.content { padding: 25pt 40pt; flex: 1; display: flex; gap: 25pt; }
+.section { flex: 1; }
+.section-title { color: #1C2833; font-size: 15pt; font-weight: bold; margin-bottom: 12pt; padding-bottom: 6pt; }
+.item { color: #2E4053; font-size: 12pt; margin-bottom: 10pt; line-height: 1.4; }
+.warning { background: #FADBD8; padding: 12pt; border-radius: 4pt; margin-top: 15pt; }
+.warning-text { color: #922B21; font-size: 11pt; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">5. 访问控制设置</h1>
+</div>
+<div class="content">
+  <div class="section">
+    <h2 class="section-title">限制推送权限</h2>
+    <ul>
+      <li class="item">只有被授权的用户、团队或应用可以推送到保护分支</li>
+      <li class="item">可限制创建匹配规则的新分支</li>
+      <li class="item">即使有推送权限，状态检查失败时仍无法合并</li>
+    </ul>
+  </div>
+  <div class="section">
+    <h2 class="section-title">强制推送与删除</h2>
+    <ul>
+      <li class="item">默认禁止强制推送和分支删除</li>
+      <li class="item">可选择性启用，限定特定人员或团队</li>
+    </ul>
+    <div class="warning">
+      <p class="warning-text">警告：强制推送可能导致协作者的工作丢失，造成合并冲突或损坏的 PR</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

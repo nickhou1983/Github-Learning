@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #FFFFFF; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.header {
+  background: #181B24;
+  padding: 15pt 30pt;
+  display: flex;
+  align-items: center;
+}
+.header-accent {
+  width: 5pt;
+  height: 28pt;
+  background: #B165FB;
+  border-radius: 2pt;
+  margin-right: 12pt;
+}
+h1 {
+  color: #FFFFFF;
+  font-size: 20pt;
+  margin: 0;
+  font-weight: bold;
+}
+.main {
+  flex: 1;
+  padding: 18pt 30pt;
+  display: flex;
+  gap: 20pt;
+}
+.left-col {
+  flex: 1;
+}
+.right-col {
+  flex: 1;
+}
+.intro {
+  color: #333333;
+  font-size: 11pt;
+  margin: 0 0 15pt 0;
+  line-height: 1.5;
+}
+.solution-card {
+  background: #F8F9FA;
+  border-left: 4pt solid #B165FB;
+  padding: 10pt 12pt;
+  border-radius: 0 6pt 6pt 0;
+  margin-bottom: 12pt;
+}
+.solution-card h3 {
+  color: #181B24;
+  font-size: 11pt;
+  margin: 0 0 5pt 0;
+  font-weight: bold;
+}
+.solution-card p {
+  color: #666666;
+  font-size: 9pt;
+  margin: 0;
+}
+.solution-card2 {
+  background: #F8F9FA;
+  border-left: 4pt solid #40695B;
+  padding: 10pt 12pt;
+  border-radius: 0 6pt 6pt 0;
+}
+.solution-card2 h3 {
+  color: #181B24;
+  font-size: 11pt;
+  margin: 0 0 5pt 0;
+  font-weight: bold;
+}
+.solution-card2 p {
+  color: #666666;
+  font-size: 9pt;
+  margin: 0;
+}
+.arch-box {
+  background: #181B24;
+  border-radius: 8pt;
+  padding: 15pt;
+  height: 100%;
+  box-sizing: border-box;
+}
+.arch-title {
+  color: #FFFFFF;
+  font-size: 11pt;
+  margin: 0 0 12pt 0;
+  text-align: center;
+  font-weight: bold;
+}
+.arch-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10pt;
+}
+.arch-item {
+  background: #B165FB;
+  color: #FFFFFF;
+  padding: 6pt 10pt;
+  border-radius: 5pt;
+  text-align: center;
+}
+.arch-item p {
+  font-size: 8pt;
+  margin: 0;
+}
+.arch-item2 {
+  background: #40695B;
+  color: #FFFFFF;
+  padding: 6pt 10pt;
+  border-radius: 5pt;
+  text-align: center;
+}
+.arch-item2 p {
+  font-size: 8pt;
+  margin: 0;
+}
+.arch-item3 {
+  background: #2C3E50;
+  color: #FFFFFF;
+  padding: 6pt 10pt;
+  border-radius: 5pt;
+  text-align: center;
+}
+.arch-item3 p {
+  font-size: 8pt;
+  margin: 0;
+}
+.arrow {
+  color: #AAAAAA;
+  font-size: 12pt;
+  margin: 0 8pt;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="header-accent"></div>
+  <h1>方案概述</h1>
+</div>
+<div class="main">
+  <div class="left-col">
+    <p class="intro">本分析对比两种主流的 AI Coding Agent 与 Azure 云服务集成方案，帮助企业选择最适合的技术栈。</p>
+    <div class="solution-card">
+      <h3>方案一：Claude Code + Azure Databricks</h3>
+      <p>通过 Databricks 托管 Anthropic Claude 模型，适合数据密集型开发场景</p>
+    </div>
+    <div class="solution-card2">
+      <h3>方案二：Codex CLI + Azure OpenAI</h3>
+      <p>OpenAI 官方 CLI 工具与 Azure OpenAI 服务原生集成，快速部署</p>
+    </div>
+  </div>
+  <div class="right-col">
+    <div class="arch-box">
+      <p class="arch-title">架构示意图</p>
+      <div class="arch-row">
+        <div class="arch-item"><p>Claude Code</p></div>
+        <p class="arrow">→</p>
+        <div class="arch-item2"><p>Databricks</p></div>
+        <p class="arrow">→</p>
+        <div class="arch-item3"><p>Claude</p></div>
+      </div>
+      <div class="arch-row">
+        <div class="arch-item"><p>Codex CLI</p></div>
+        <p class="arrow">→</p>
+        <div class="arch-item2"><p>Azure OpenAI</p></div>
+        <p class="arrow">→</p>
+        <div class="arch-item3"><p>GPT-4o</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

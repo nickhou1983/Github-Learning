@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.top-bar {
+  background: #00C9A7; height: 6pt; width: 100%;
+}
+.main {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  flex: 1; padding: 40pt;
+}
+.badge {
+  background: rgba(0, 201, 167, 0.15); border: 1.5pt solid #00C9A7;
+  border-radius: 20pt; padding: 6pt 20pt; margin-bottom: 20pt;
+}
+.badge p {
+  color: #00C9A7; font-size: 11pt; margin: 0; text-align: center;
+}
+h1 {
+  color: #FFFFFF; font-size: 36pt; margin: 0 0 12pt 0; text-align: center;
+  letter-spacing: 1pt;
+}
+.subtitle {
+  color: #8B949E; font-size: 16pt; margin: 0 0 30pt 0; text-align: center;
+}
+.brands {
+  display: flex; gap: 40pt; align-items: center;
+}
+.brand-box {
+  background: rgba(255,255,255,0.05); border: 1pt solid rgba(255,255,255,0.1);
+  border-radius: 10pt; padding: 16pt 30pt; text-align: center;
+}
+.brand-name {
+  color: #FFFFFF; font-size: 18pt; margin: 0 0 4pt 0; text-align: center;
+}
+.brand-company {
+  color: #8B949E; font-size: 11pt; margin: 0; text-align: center;
+}
+.vs-text {
+  color: #00C9A7; font-size: 22pt; margin: 0;
+}
+.date-line {
+  color: #484F58; font-size: 10pt; margin: 0; text-align: center;
+  position: absolute; bottom: 20pt; width: 100%;
+}
+</style>
+</head>
+<body>
+<div class="top-bar"></div>
+<div class="main">
+  <div class="badge"><p>AI Coding Agent Deep Dive</p></div>
+  <h1>Claude Code vs Codex CLI</h1>
+  <p class="subtitle">核心功能 · 多代理架构 · 成本定价 全面对比</p>
+  <div class="brands">
+    <div class="brand-box">
+      <p class="brand-name">Claude Code</p>
+      <p class="brand-company">Anthropic</p>
+    </div>
+    <p class="vs-text">VS</p>
+    <div class="brand-box">
+      <p class="brand-name">Codex CLI</p>
+      <p class="brand-company">OpenAI</p>
+    </div>
+  </div>
+</div>
+<p class="date-line">2026 February</p>
+</body>
+</html>

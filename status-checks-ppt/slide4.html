@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #ffffff; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  background: #F6F8FA; font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+.header { background: #0969DA; padding: 20pt 40pt; }
+.header-title { color: #FFFFFF; font-size: 24pt; margin: 0; font-weight: bold; }
+.content { padding: 20pt 40pt; flex: 1; }
+.desc { color: #24292F; font-size: 13pt; line-height: 1.4; margin-bottom: 15pt; }
+.status-grid { display: flex; flex-wrap: wrap; gap: 10pt; }
+.status-box { background: white; padding: 10pt 14pt; border-radius: 6pt; width: 200pt; }
+.status-name { font-family: Courier New, monospace; font-size: 11pt; font-weight: bold; margin-bottom: 4pt; }
+.status-desc { color: #57606A; font-size: 10pt; line-height: 1.2; }
+.completed { color: #238636; }
+.pending { color: #BF8700; }
+.running { color: #0969DA; }
+.queued { color: #8250DF; }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1 class="header-title">检查状态 (Check Statuses)</h1>
+</div>
+<div class="content">
+  <p class="desc">检查可以有多种状态，描述从创建到完成的整个生命周期。</p>
+  <div class="status-grid">
+    <div class="status-box">
+      <p class="status-name completed">completed</p>
+      <p class="status-desc">检查运行已完成并有结论</p>
+    </div>
+    <div class="status-box">
+      <p class="status-name running">in_progress</p>
+      <p class="status-desc">检查正在运行中</p>
+    </div>
+    <div class="status-box">
+      <p class="status-name queued">queued</p>
+      <p class="status-desc">检查已排队等待执行</p>
+    </div>
+    <div class="status-box">
+      <p class="status-name pending">pending</p>
+      <p class="status-desc">在队列前端但达到并发限制</p>
+    </div>
+    <div class="status-box">
+      <p class="status-name pending">waiting</p>
+      <p class="status-desc">等待部署保护规则满足</p>
+    </div>
+    <div class="status-box">
+      <p class="status-name pending">expected</p>
+      <p class="status-desc">等待报告状态</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

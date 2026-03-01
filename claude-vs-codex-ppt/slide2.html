@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+html { background: #0D1117; }
+body {
+  width: 720pt; height: 405pt; margin: 0; padding: 0;
+  font-family: Arial, sans-serif;
+  display: flex; flex-direction: column;
+  background: #0D1117;
+}
+.header {
+  background: #161B22; padding: 18pt 36pt; display: flex; align-items: center;
+  border-bottom: 2pt solid #00C9A7;
+}
+.header h2 {
+  color: #FFFFFF; font-size: 20pt; margin: 0;
+}
+.header-num {
+  color: #00C9A7; font-size: 14pt; margin: 0 12pt 0 0;
+}
+.content {
+  display: flex; flex: 1; padding: 10pt 28pt 8pt 28pt; gap: 16pt;
+}
+.col {
+  flex: 1; display: flex; flex-direction: column;
+}
+.card {
+  background: #161B22; border: 1pt solid rgba(255,255,255,0.08);
+  border-radius: 8pt; padding: 7pt 12pt; margin-bottom: 5pt;
+}
+.card-title {
+  color: #00C9A7; font-size: 10pt; margin: 0 0 6pt 0;
+  letter-spacing: 0.5pt;
+}
+.col-header {
+  background: rgba(0,201,167,0.1); border: 1pt solid rgba(0,201,167,0.3);
+  border-radius: 6pt; padding: 5pt 12pt; margin-bottom: 6pt; text-align: center;
+}
+.col-header p {
+  color: #00C9A7; font-size: 13pt; margin: 0;
+}
+.card p {
+  color: #C9D1D9; font-size: 8.5pt; margin: 0 0 2pt 0; line-height: 1.3;
+}
+.highlight {
+  color: #58A6FF; font-size: 9pt; margin: 0;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <p class="header-num">01</p>
+  <h2>交互模式对比</h2>
+</div>
+<div class="content">
+  <div class="col">
+    <div class="col-header"><p>Claude Code</p></div>
+    <div class="card">
+      <p class="card-title">REPL 交互模式</p>
+      <p>默认终端交互，直接对话编码</p>
+      <p>支持 /commands 快捷命令</p>
+    </div>
+    <div class="card">
+      <p class="card-title">PRINT 无头模式 (-p)</p>
+      <p>单次执行并退出，适合 CI/CD 管道</p>
+      <p>输出格式：text / json / stream-json</p>
+    </div>
+    <div class="card">
+      <p class="card-title">会话管理</p>
+      <p>--continue / --resume 恢复会话</p>
+      <p>/rename 命名、/rewind 回退检查点</p>
+    </div>
+    <div class="card">
+      <p class="card-title">远程/Web 模式</p>
+      <p>--remote 创建 claude.ai Web 会话</p>
+      <p class="highlight">Agent SDK 编程式调用</p>
+    </div>
+  </div>
+  <div class="col">
+    <div class="col-header"><p>Codex CLI</p></div>
+    <div class="card">
+      <p class="card-title">交互模式</p>
+      <p>终端内对话式编码开发</p>
+      <p>支持 /commands 和 profile 切换</p>
+    </div>
+    <div class="card">
+      <p class="card-title">--full-auto 全自动模式</p>
+      <p>无需确认，完全自主执行任务</p>
+      <p>非交互模式适配 CI 场景</p>
+    </div>
+    <div class="card">
+      <p class="card-title">会话管理</p>
+      <p>会话持久化，支持恢复</p>
+      <p>/status 查看状态和剩余用量</p>
+    </div>
+    <div class="card">
+      <p class="card-title">多平台接入</p>
+      <p>Codex Cloud 托管隔离容器</p>
+      <p class="highlight">Codex SDK (TypeScript) + macOS App</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
